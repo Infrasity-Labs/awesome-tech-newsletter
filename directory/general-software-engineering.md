@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **249 newsletters**
+[← Back to the directory](../README.md) · **250 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -189,6 +189,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **SQLite error "no such column": usually missing quotes, plus 4 other causes** | [↗](https://craftstack.hashnode.dev) | You want the visitors who went into the room called Vault, so you write: SELECT name FROM visitors... | Varies |
 | **tech job drop 🌎 🚀** | [↗](https://farath.substack.com) | Discover fresh, cool tech jobs 🦄 | Varies |
 | **Telegram is becoming my control plane for vibe coding** | [↗](https://shreyshahh.substack.com) | The IDE is where code changes. Telegram is where the loops run. Telegram is becoming the control... | Varies |
+| **The "Ghost Memory" Bug in Modern Browsers: How Hidden RAM Leaks Silently Slow Down Your Web Apps (And How to Fix It)** | [↗](https://agdenethmihiranga.hashnode.dev) | Have you ever noticed that a web application slows down after prolonged use? This is often caused by... | Varies |
 | **The 5-Layer Stack Behind Agents That Ship** | [↗](https://practicalainotes.substack.com) | Originally published on my site:... | Varies |
 | **The Average Is Nobody's Result** | [↗](https://harryfloyd.substack.com) | Computer-aided detection changed nothing on average. Split the readers and it helped the weak and hurt the best. Averages are mixtures, not effects. | Varies |
 | **The Checker Cannot Be the Doer: Why Financial Operations Needs Independent Proof** | [↗](https://sherifkozman.substack.com) | For twenty five years, I have worked on the plumbing of technology. From dial up networks to... | Varies |

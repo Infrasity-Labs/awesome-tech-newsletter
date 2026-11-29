@@ -2,7 +2,7 @@
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.
 
-[← Back to the directory](../README.md) · **241 newsletters**
+[← Back to the directory](../README.md) · **245 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -119,6 +119,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **Mohamed Mohamed** | [↗](https://medium.com/@midoblgsm) | Read writing from Mohamed Mohamed on Medium. | Varies |
 | **Monthly Python Data Engineering** | [↗](https://alessandromolina.substack.com) | The Python newsletter for people that build data analytics platforms | Varies |
 | **Most-watched Kotlin conference talks of 2024** | [↗](https://www.techtalksweekly.io/p/tech-talks-weekly-extra-9-all-kotlin) | A huge compilation of all Kotlin talks published in 2024! | Varies |
+| **Navigating the Rust vs. Go Debate and Unveiling Alacritty** | [↗](https://rust-trends.com/newsletter/navigating-the-rust-vs-go-debate/) | Explore the latest edition of Rust Trends, where we delve into the Rust vs Go debate, introduce you to Alacritty—a high-performance terminal emulator built in Rust, and keep you updated on the latest in the Rust ecosystem. | Varies |
 | **Newsletter for Swift developers** | [↗](http://swiftmonthly.com/issues/latest/?ref=aprhn) | Newsletter for Swift developers | Varies |
 | **One Python script for government tenders from SAM.gov, TED, the UK, Canada and the World Bank** | [↗](https://rabroubx.hashnode.dev) | If you sell to governments, the work starts with finding the tender. Then you find out every country... | Varies |
 | **Only 33 More Signups and I will have 10,000 for my swift Newsletter** | [↗](http://swiftmonthly.com/) | Only 33 More Signups and I will have 10,000 for my swift Newsletter | Varies |
@@ -237,6 +238,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **Vulnerability in sodiumoxide: generichash::Digest::eq always returns true** | [↗](https://www.reddit.com/r/rust/comments/dguqt3/vulnerability_in_sodiumoxide_generichashdigesteq/) | Vulnerability in sodiumoxide: generichash::Digest::eq always returns true | Varies |
 | **Wall-Safe Room Labels, Fixture-Tag Collision Avoidance, and Vector Door Geometry in pdf-lib (TypeScript)** | [↗](https://plancaliber.hashnode.dev) | Generating a CAD floor plan PDF with pdf-lib is easy on a single 24' × 18' open-concept studio. The... | Varies |
 | **We've hit 10,000 subscribers for PHP Weekly** | [↗](http://phpweekly.com/archive/2014-06-19.html) | Archive. June 19, 2014. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
+| **Weekly newsletter about various topics (Rust, Zig, Compsci, etc.)** | [↗](https://discu.eu/weekly/) | Weekly newsletter about various topics (Rust, Zig, Compsci, etc.) | Varies |
 | **Weekly PHP** | [↗](https://weeklyphp.substack.com) | Improve as a developer by effortlessly keeping up to date with everything around PHP, Laravel, Symfony and more. | Varies |
 | **Weekly Python News: 01/28/2011** | [↗](http://www.blog.pythonlibrary.org/2011/01/28/weekly-python-news-01282011/) | It’s almost the end of January already and PyCon USA 2011 is just around the corner. In this edition, we cover a wide variety of topics, from Python 2.7 – 3.x. We’ve got sprints, new books, web-related projects and good old recursion articles. Come one, come all! Read the news of the week! eWeek reports […] | Varies |
 | **Weekly Python News: 02/04/2011** | [↗](http://www.blog.pythonlibrary.org/2011/02/04/weekly-python-news-02042011/) | It’s time for your weekly dose of Python news. What happened in the last week? Or what did I find that I thought was newsy? Lots of stuff, it turns out. This week, you can learn about the controversy of PyPI, Tablib, a “fireside” chat with Python’s founder that’s coming up next month at PyCon […] | Varies |
@@ -246,4 +248,6 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **What is the easiest way to make a C++ program crash?** | [↗](http://stackoverflow.com/questions/8481783/what-is-the-easiest-way-to-make-a-c-program-crash?newsletter=1&nlcode=8503%7c4bcb) | What is the easiest way to make a C++ program crash? | Varies |
 | **What Taylor Swift can teach us about your users' notification experience** | [↗](https://novu.co/blog/digest-notifications-best-practices-example/) | Explore how to enhance user experience and avoid notification overload with digest notifications, using real-world examples like Taylor Swift's... | Varies |
 | **Winter Planning for the Spring Garden (2013)** | [↗](http://statebystategardening.com/state.php/newsletters/stories/winter_planning_for_the_spring_garden/) | Winter Planning for the Spring Garden (2013) | Varies |
+| **wsrv 1.1: Laravel Echo on a C++ WebSocket daemon** | [↗](https://dimathjayasinghe.hashnode.dev) | A WebSocket server that your PHP application talks to over a socket, now with Laravel Echo support,... | Varies |
 | **You Only Realize Its Value Once It's Gone – Fatbobman's Swift Weekly #090** | [↗](https://weekly.fatbobman.com/p/fatbobmans-swift-weekly-090) | You Only Realize Its Value Once It’s Gone | Varies |
+| **Zero to Production #2: Learn Rust by Building an Email Newsletter** | [↗](https://www.lpalmieri.com/posts/2020-06-21-zero-to-production-2-learn-by-building-an-email-newsletter/) | Hands-on technical leader, Rust expert. | Varies |

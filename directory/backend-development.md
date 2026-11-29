@@ -2,7 +2,7 @@
 
 Servers, APIs and databases, and the languages and frameworks behind them.
 
-[← Back to the directory](../README.md) · **215 newsletters**
+[← Back to the directory](../README.md) · **217 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -69,6 +69,7 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **Hacker Newsletter** | [↗](https://duckduckgo.com/?q=!ducky+%22Hacker+Newsletter%22+newsletter) | The best articles on startups, technology, programming, and more. | Varies |
 | **Hacker Newsletter** | [↗](https://duckduckgo.com/?q=!ducky+"Hacker+Newsletter"+newsletter) | The best articles on startups, technology, programming, and more. | Varies |
 | **Hadoop Fans: Enter to win some cool prizes** | [↗](http://www.nosqlweekly.com/giveaway/) | Hadoop Fans: Enter to win some cool prizes | Varies |
+| **Handling a shard-key lookup across two databases** | [↗](https://rahuljain638223.substack.com) | I wanted to build a lightweight database proxy that supports both MySQL and PostgreSQL. I was... | Varies |
 | **HashBang Weekly. A weekly newsletter on all things GraphQL, ReactJS, and Meteor** | [↗](http://hashbangweekly.okgrow.com/) | HashBang Weekly. A weekly newsletter on all things GraphQL, ReactJS, and Meteor | Varies |
 | **How I Choose a Library Before Adding It to a Project** | [↗](https://aleksandradudkina.hashnode.dev) | Downloads, maintenance, framework support, API, styling and the one thing I really don't want to do -... | Varies |
 | **How I Used Aggregation Pipelines to Fix No-Op Updates and Keep Error Clarity in Axion** | [↗](https://eidcoder.hashnode.dev) | Hey friends! 👋🏻 I wanted to share a cool backend fix I implemented while adding the comments editing... | Varies |
@@ -140,6 +141,7 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **not_afraid** | [↗](https://medium.com/@not-afraid) | Read writing from not_afraid on Medium. Software Engineer passionate about Backend, PostgreSQL, infra & web security. | Varies |
 | **not_afraid** | [↗](https://not-afraid.medium.com) | Read writing from not_afraid on Medium. Software Engineer passionate about Backend, PostgreSQL, infra & web security. | Varies |
 | **Ntennah's Weekly Node.js Newsletter** | [↗](https://www.ntennah.com/issue/node) | Ntennah's Weekly Node.js Newsletter | Varies |
+| **Offline-first business software: why accounting apps should keep working without internet** | [↗](https://rbterp.hashnode.dev) | Most new business software is built cloud-first. The browser talks to an API, the API talks to a... | Varies |
 | **Optimising Django Database Performance** | [↗](http://blueprintforge.com/blog/2012/01/24/measuring-optimising-database-performance-in-django/?utm_source=Python+Weekly+Newsletter&utm_campaign=daf70a523d-Python_Weekly_Issue_19_January_26_2012&utm_medium=email) | Database performance is a crucial factor in web application performance, and can mean the difference between a responsive web application and a slow … | Varies |
 | **Per-customer limits in a Python API: DRF's auth order and LiteLLM's token counts** | [↗](https://usagerail.hashnode.dev) | In a 40-line API key and rate limit middleware for Hono, the handler already knows which customer is... | Varies |
 | **Picking the Right Version (So Your Database Doesn't Hate You)** | [↗](https://yasir323.hashnode.dev) | I used to type uuid.uuid4() for years without giving it a second thought. It works, it's unique, ship... | Varies |

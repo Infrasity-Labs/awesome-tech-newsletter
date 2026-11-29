@@ -2,7 +2,7 @@
 
 Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 
-[← Back to the directory](../README.md) · **212 newsletters**
+[← Back to the directory](../README.md) · **213 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -26,6 +26,7 @@ Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 | **AWS Weekly: ECS Available in 5 More Regions, DDoS Resiliency Whitepaper,** | [↗](https://cloudonaut.io/aws-weekly-2016-33/) | A quick summary of what happened in the AWS universe last week. Monday, August 15 Authorizing everything: Ben Ready (Author o... | Varies |
 | **AWS Weekly: ECS Supports Docker Compose, Serverless CI, IoT Device SDKs, ...** | [↗](https://cloudonaut.io/aws-weekly-2016-27/) | A quick summary of what happened in the AWS universe last week. Monday, July 4 Selling software: AWS Marketplace supports IS... | Varies |
 | **Aymen El Amri** | [↗](https://medium.com/@eon01) | Read writing from Aymen El Amri on Medium. Polymath, Author, Software Engineer, Entrepreneur, www.faun.dev | Varies |
+| **Azure Private Endpoint Not Working? 8 Causes, and Most Are DNS** | [↗](https://azurecloudinaminute.substack.com) | Prefer video? The full walkthrough is at the top of this post, and the most common cases have... | Varies |
 | **Big News in Databases: Clouds raining off winand.at** | [↗](https://winand.at/newsletter/2024-01/clouds-bring-rain) | High-grade AWS services are too expensive—even for Amazon. Traditional deployments save money and improve performance. | Varies |
 | **Bootstrapping the open-source Sandbox on top of Docker** | [↗](http://blog.dotcloud.com/bootstrapping-the-open-source-sandbox-on-top-of-docker?utm_source=DotCloud+Monthly+Newsletter&utm_campaign=8c590c258e-Bootstrapping_the_andbox_on_top_of_Docker5_22_2013&utm_medium=email&utm_term=0_fd39123620-8c590c258e-235454877) | Bootstrapping the open-source Sandbox on top of Docker | Varies |
 | **Build Newsletter: Containers, Mobile Apps, App Design, Data and Scale–December '14** | [↗](http://blog.pivotal.io/cloud-foundry-pivotal/features/build-newsletter-containers-mobile-apps-app-design-data-scale-december-2014) | Build Newsletter: Containers, Mobile Apps, App Design, Data and Scale–December '14 | Varies |
