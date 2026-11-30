@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **250 newsletters**
+[← Back to the directory](../README.md) · **251 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -108,6 +108,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **I got tired of writing form backends, so I built Backforms** | [↗](https://backforms-blog.hashnode.dev) | Let me guess how your last "simple" contact form went. You finish the landing page. The design looks... | Varies |
 | **I put SSO in front of eleven self-hosted services — then locked myself out of all of them** | [↗](https://souveraenes-homelab.beehiiv.com) | Eleven self-hosted services. Eleven logins. And — being honest here — at least four of them had a... | Varies |
 | **I Rewrote One Exam Question Fifty Ways. First, the Answer Key Was Wrong.** | [↗](https://ramses203.substack.com) | Two readers said the same thing. Under the 3x-price comparison, Vinh said the next experiment should... | Varies |
+| **I Scored 1,000 Cold Leads and Only 40 Were Worth a Reply — Here's the Signal That Separated Them** | [↗](https://wuki.beehiiv.com) | P.S. If you want more sales-and-growth workflows like this one delivered to your inbox every week,... | Varies |
 | **IAM Roles and Temporary Credentials for EC2** | [↗](https://sishodiarobin.hashnode.dev) | On Day 2 I wrote a least-privilege policy for one S3 bucket. The next question is who gets to use it.... | Varies |
 | **In multi-agent systems, the skill is the abstraction level — not the agent count** | [↗](https://hariph.hashnode.dev) | Everyone building multi-agent systems knows the starting pattern by now: a router reads the request,... | Varies |
 | **ISO 20022 Address Migration Is a Data-Lineage Problem** | [↗](https://dmytronasyrov.substack.com) | A six-gate runbook for address provenance, party binding, rule versions and adapter checks, with the deferred migration timeline explained. | Varies |
