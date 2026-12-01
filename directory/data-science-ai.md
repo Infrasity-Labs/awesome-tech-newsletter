@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **443 newsletters**
+[← Back to the directory](../README.md) · **444 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -253,6 +253,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Physical AI** | [↗](https://physical-ai.ghost.io) | We’re documenting the rise of intelligence in the physical world - The Physical AI Newsletter | Varies |
 | **Planning an AI Health Surveillance System** | [↗](https://ayushtech.hashnode.dev) | The Smart India Hackathon (SIH) problem statements is based on real life problems actually faced by... | Varies |
 | **Plenty of Room** | [↗](https://plentyofroom.beehiiv.com) | Stay ahead in AI protein design, DNA nanotech & synthetic biology. Under 10 minutes a week. Read by 577 people shaping biotech! | Varies |
+| **Hacked Self** | [↗](https://hackedself.com) | Evidence-first biohacking and longevity newsletter: sauna and Zone 2 protocols with explicit doses, supplement evidence audits, and cost-per-session math on gear and recovery. | Varies |
 | **Product Hunt Daily** | [↗](https://duckduckgo.com/?q=!ducky+%22Product+Hunt+Daily%22+newsletter) | The best of Product Hunt, created by your friends. | Varies |
 | **Product Hunt Daily** | [↗](https://duckduckgo.com/?q=!ducky+"Product+Hunt+Daily"+newsletter) | The best of Product Hunt, created by your friends. | Varies |
 | **Ramansharma** | [↗](https://ramansharma.substack.com) | Technology for the sake of technology | Varies |
