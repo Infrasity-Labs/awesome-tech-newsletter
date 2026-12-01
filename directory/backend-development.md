@@ -2,7 +2,7 @@
 
 Servers, APIs and databases, and the languages and frameworks behind them.
 
-[← Back to the directory](../README.md) · **217 newsletters**
+[← Back to the directory](../README.md) · **219 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -44,6 +44,7 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **Djangoweek.ly - a weekly Django newsletter** | [↗](http://djangoweek.ly) | Djangoweek.ly - a weekly Django newsletter | Varies |
 | **DN Tech** | [↗](https://medium.com/@wdn0612) | Read writing from DN Tech on Medium. Backend Software Engineer who shares about my daily work bits | Varies |
 | **Engineering At Scale** | [↗](https://engineeringatscale.substack.com) | Weekly column simplifying databases, system design, architecture, and engineering careers with easy explanations, valuable insights, and expert advice. | Varies |
+| **Firebird SQL Project Newsletter Issue number 3** | [↗](http://dfp.firebirdsql.org/en/newsletter/15504/) | Firebird SQL Project Newsletter Issue number 3 | Varies |
 | **Firebird SQL Project Newsletter, Issue 2** | [↗](http://www.firebirdnews.org/?p=6646) | Yesterday the second issue of Firebird SQL Project newsletter was delivered to all subscribers. This issue includes announcements of official Firebird channels at YouTube and SlideShare, the full list of materials from Firebird Conference 2011, and also digest of recent community news. You can read the second issue online. We strongly encourage you to subscribe to Firebird SQL project newsletter in order to receive new issues | Varies |
 | **FLUX.3 Image Klein: a 5.6B open-weight image model that fits on an 8GB GPU — and what BFL's numbers mean for your pipeline** | [↗](https://decodingaitools.substack.com) | Image models used to come with one of two taxes: an API bill that scales with every render, or a 24GB... | Varies |
 | **Free open API of weekly resale sold-price medians** | [↗](https://www.aiplannermail.com/free-resale-price-api/) | Free JSON and CSV resale prices with no key or signup: sold medians, sample sizes, per-platform payouts. Examples for curl, Python, JavaScript and Google Sheets. | Varies |
@@ -223,3 +224,4 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **When someone leaves, their API keys stay: how to offboard the access people create** | [↗](https://nurankhan.substack.com) | Most offboarding checklists stop at the same point: disable the login, collect the laptop, remove the... | Varies |
 | **Who will dominate NoSQL land?** | [↗](http://jobs.nosqlweekly.com/blog/who-will-dominate-nosql-land/) | Who will dominate NoSQL land? | Varies |
 | **Why Developer Utilities Should Process Sensitive Data in Your Browser** | [↗](https://khembuilds.hashnode.dev) | Developers paste surprisingly sensitive information into online utilities every day: API responses,... | Varies |
+| **Your backend doesn't slow down. It falls off a cliff.** | [↗](https://bugpit.hashnode.dev) | Most of us run some version of the same backend: a load balancer, a couple of app servers, Redis in... | Varies |

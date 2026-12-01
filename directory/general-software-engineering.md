@@ -2,11 +2,12 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **251 newsletters**
+[← Back to the directory](../README.md) · **254 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
 | **'World Models' Will Be the Next Buzzword. The Man Saying That Just Raised $1B to Build One** | [↗](https://aiguide.substack.com) | In March, the CEO of a research lab with zero products closed a $1.03 billion seed round — the... | Varies |
+| **1,200 Requests Through a Limit of 100: Building a Distributed Rate Limiter in Go** | [↗](https://rimazsaththar.hashnode.dev) | TL;DR Rate limiting with an in-memory counter stops working the moment you run more than one... | Varies |
 | **29 pack-size changes in a week: what a shrinkflation scan of 71,000 UK grocery products found** | [↗](https://yappman.substack.com) | Shrinkflation is easy to suspect and hard to prove: a pack gets smaller, the price stays put, and the... | Varies |
 | **3AM Files: Merged Before Coffee** | [↗](https://honeykiran.substack.com) | Hypothetical Tuesday. None of this happened — which is exactly why it keeps happening. Nothing... | Varies |
 | **5 Essential Substack Newsletters for Every Developer to Subscribe To 💌** | [↗](https://careercutler.substack.com) | I love reading newsletters. But let's be honest, many are just a waste of time. If you want to... | Varies |
@@ -139,6 +140,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **One Dev, Four Specialists: My Agent Team for OpenCode 🧑‍💻** | [↗](https://domenicotenace.substack.com) | Overview Hey everyone 👋 For a long time my OpenCode workflow was one agent, one giant... | Varies |
 | **One MCP server, five auth shapes: per-seat door credentials when a client can't send a header** | [↗](https://liminaljermo.substack.com) | Here's a problem I didn't expect to be the blocker. I had three model seats — ChatGPT, Gemini,... | Varies |
 | **One outage email per account, listing its affected services** | [↗](https://vainamoinenpulsedmedia.substack.com) | Service notices sent per service give a customer with several services several near-identical emails. Group by account after the checks, and list each service. | Varies |
+| **Only 1.4% of junior job ads tell you the salary. I measured 19,072 of them** | [↗](https://remotenotamerica.substack.com) | Job ads almost never state pay before you apply. Measured across 19,072 postings: juniors see a number 1.4% of the time versus 17.3% for seniors, 'competitive salary' appears in 22.6% of ads, and the real predictor of pay transparency is which ATS the company happens to run. | Varies |
 | **Open Source Watch** | [↗](https://opensourcewatch.beehiiv.com) | What's what with open-source news. | Varies |
 | **Our reply matching ignored what the customer actually wrote. Jev fixed it for $0.00027.** | [↗](https://chatrail.hashnode.dev) | I haven't written about how ChatRail gets built before. This is the first one, and it starts with a... | Varies |
 | **Pagination SEO in 2026: rel=next is dead, and these 5 checks matter instead** | [↗](https://seottohq.substack.com) | Google stopped using rel=next/prev years ago, but pagination still breaks indexing. Five checks for paginated archives and listings, with a script to test them. | Varies |
@@ -163,6 +165,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **SE Daily** | [↗](https://medium.com/@softwareengineeringdaily) | Read writing from SE Daily on Medium. Daily podcast about software: http://softwareengineeringdaily.com | Varies |
 | **SES Returned 200. The Email Never Arrived.** | [↗](https://thedevelopercodes.substack.com) | Last week my signup flow worked perfectly and the verification email never arrived. Form validated.... | Varies |
 | **SKILL.md is not a compiler** | [↗](https://apparatusappello861559.substack.com) | If you use Cursor long enough, you will watch it ignore a rule you wrote down. You add a SKILL.md.... | Varies |
+| **Sleep Mode: The One State Every System Wants and No On Call Human Gets** | [↗](https://deploydaydigest.beehiiv.com) | Every machine we work with knows how to rest. Laptops close and sleep. Phones dim and sleep. Servers... | Varies |
 | **Smaller Context, Recoverable History: Inside an Agent Memory Handoff** | [↗](https://badbat4560.hashnode.dev) | A memory handoff replaces a large conversation window while keeping retained source segments... | Varies |
 | **Snowflake IDs Will Blow Your Mind 🤯** | [↗](https://marcosmendess.substack.com) | Subscribe for FREE in my blog: https://marcosmendess.substack.com/ Twitter (X) created Snowflake in... | Varies |
 | **Software 2.0 - Lessons learned building ML products** | [↗](https://karimfanous.substack.com) | A newsletter for heads of engineering at startups. I cover the joys and challenges of running software engineering organizations at fast-paced startups. | Varies |

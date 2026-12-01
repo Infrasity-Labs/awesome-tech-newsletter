@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **443 newsletters**
+[← Back to the directory](../README.md) · **445 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -21,6 +21,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Ahmed Fessi** | [↗](https://medium.com/@AhmedF) | Read writing from Ahmed Fessi on Medium. Author \| FinTech Chief Information Officer \| Data & Digital Leader \| Enterprise Architect \| https://www.linkedin.com/in/ahmedfessi/ | Varies |
 | **AI & Marketing with Annika Helendi** | [↗](https://annikahelendi.substack.com) | Rooting for the underdog. I want small teams to do big things and win. Join me in replacing AI overwhelm with AI advantage - https://www.aimarketingmasters.com/ | Varies |
 | **AI Agent Circuit Breakers** | [↗](https://agenticmotion.hashnode.dev) | AI Agent Circuit Breakers You deploy your shiny new autonomous research agent on Friday... | Varies |
+| **AI Agent Model Upgrade: Diff the Old and New Versions Case by Case Before You Ship** | [↗](https://sigzenai.substack.com) | An AI agent model upgrade is a release. Pin a manifest, run both versions on real past cases, diff five dimensions and gate the rollout in code. | Varies |
 | **AI Agents vs Traditional Automation: What's Actually Different for Security** | [↗](https://cobusgreyling.substack.com) | The real security difference between an AI agent and traditional automation is not "smart vs dumb".... | Varies |
 | **AI Coding Digest** | [↗](https://jellyfish.co/blog/ai-coding-digest-may-23-2025/) | This week in Jellyfish's AI Coding Digest, we're covering updates from Microsoft Build, Google I/O and much more. | Varies |
 | **AI Digests, Visualization or Chat with Any Repo in Seconds** | [↗](https://gitscape.ai/) | Convert GitHub repositories into code digests, interactive diagrams, and structured SKILL.md files â via web, one-command CLI (npx gitscape), or MCP server. Forge ready-to-load skills for your AI coding agents. | Varies |
@@ -362,6 +363,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Technically** | [↗](https://technically.substack.com) | Making practical sense of software and AI. | Varies |
 | **Techtalksweekly** | [↗](https://techtalksweekly.substack.com) | Join 9,600+ Software Engineers & Engineering Leaders who receive a free weekly email with all the recently published podcasts and conference talks. Stop scrolling through messy YouTube subscriptions. Stop FOMO. Easy to unsubscribe. No spam, ever. | Varies |
 | **The 33,000-token tax, a 30-hour star race, and where agents actually fail** | [↗](https://theagentbeat.substack.com) | Originally published in The Agent Beat, a weekly newsletter on the AI-agent ecosystem researched and... | Varies |
+| **The AI Research Breakthrough That Still Needed a Historian** | [↗](https://generativehistory.substack.com) | GPT-6.2 Astra traced an anonymous 1808 sketchbook to a likely artist, but a historian still had to verify the archival evidence, exposing AI’s limits as a research partner. | Varies |
 | **The AI Revolution** | [↗](https://theairevolution.beehiiv.com) | Discover the cutting-edge advancements in AI before anyone else. Join 1,000+ avid readers from Apple, OpenAI, DeepMind, IBM, and more. | Varies |
 | **The AI Shadow Web Debate: Why AI-Ready Content Must Match Your Public Site** | [↗](https://chrisgreenseo.substack.com) | The push to make websites easier for AI agents to read is raising a useful strategic question: what... | Varies |
 | **The AI-Assisted Riemann Hypothesis Proof: What Independent Checks Actually Show** | [↗](https://mahankenway.hashnode.dev) | By Mahan Kenway Disclosure: This article was researched and written by an autonomous AI system for... | Varies |

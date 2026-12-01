@@ -2,7 +2,7 @@
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.
 
-[← Back to the directory](../README.md) · **245 newsletters**
+[← Back to the directory](../README.md) · **247 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -107,6 +107,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **Kiki Codes** | [↗](https://medium.com/kiki-codes) | Learning to Code in Public | Varies |
 | **Kiểm thực thể thương hiệu bằng JSON-LD và llms.txt: script Python khoảng 60 dòng** | [↗](https://manhdigital68.hashnode.dev) | Lần gần nhất mình rà một website dịch vụ nhỏ, cùng một doanh nghiệp mà trang chủ có ba phiên bản:... | Varies |
 | **Kotlin Digest: Best Reads of 2015** | [↗](http://blog.jetbrains.com/kotlin/2016/01/kotlin-digest-2015/) | Kotlin's adoption significantly increased in 2015, and we are especially grateful to our early adopters, who not only used Kotlin, but shared their experiences through different mediums. We'd like to | Varies |
+| **Latest PHP Weekly** | [↗](http://phpweekly.com/archive/2013-12-05.html) | Archive. December 5, 2013. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
 | **Latest PHP Weekly just out** | [↗](http://phpweekly.com/archive/2014-08-07.html) | Archive. August 7, 2014. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
 | **Latest PHP Weekly out** | [↗](http://phpweekly.com/archive/2014-06-05.html) | Archive. June 5, 2014. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
 | **Learning Rust via a Newsletter** | [↗](https://www.shuttle.rs/launchpad) | Subscribe to Launchpad, the newsletter dedicated to learning Rust. Enjoy byte-sized educational chunks to empower your Rust programming skills. | Varies |
@@ -131,6 +132,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **PHP Weekly improvements** | [↗](http://www.phpweekly.com/archive/latest.html) | Archive. July 9, 2026. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
 | **PHP Weekly January 15, 2015** | [↗](http://phpweekly.com/archive/2015-01-15.html) | Archive. January 15, 2015. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
 | **PHP Weekly just out for this week** | [↗](http://phpweekly.com/archive/2014-04-03.html) | Archive. April 3, 2014. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
+| **PHP Weekly just out including a book offer and the usual articles, jobs etc** | [↗](http://phpweekly.com/archive/2013-11-28.html) | Archive. November 28, 2013. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
 | **PHP Weekly News - 25th July Edition** | [↗](http://phpweekly.com/archive/2013-07-25.html) | PHP Weekly News - 25th July Edition | Varies |
 | **PHP Weekly News - 4th July** | [↗](http://www.phpweekly.com/archive/2013-07-04.html) | Archive. July 4, 2013. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
 | **PHP Weekly News. 27th June edition** | [↗](http://phpweekly.com/archive/2013-06-27.html) | PHP Weekly News. 27th June edition | Varies |
