@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **254 newsletters**
+[← Back to the directory](../README.md) · **259 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -57,6 +57,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **CISA KEV catalog: a working sysadmin's guide to actually using it** | [↗](https://the-patch-window.beehiiv.com) | Most enterprise teams know the CISA Known Exploited Vulnerabilities catalog the same way they know... | Varies |
 | **Common Web Application Technologies** | [↗](https://zeroprotocolcyber.substack.com) | Introduction Modern web applications are rarely built with a single technology. A typical... | Varies |
 | **Computer Things** | [↗](https://buttondown.email/hillelwayne) | Hi, I'm Hillel. This is the newsletter version of my website. I post all website updates here. I also post weekly content just for the newsletter, on topics like Formal MethodsSoftware History and CultureFringetech and exotic toolingThe philosophy and theory of software engineering You can see the archive of all public essays here. | Varies |
+| **Continuous Batching and PagedAttention** | [↗](https://inferencenotesai.substack.com) | At the end of Part 6 we had a worksheet that said one H100 fits 54 people chatting at once with Llama... | Varies |
 | **Convert STEP to GLB and enforce a 3D asset budget** | [↗](https://m1chlcz.hashnode.dev) | A CAD file is useful for manufacturing. A web page needs a mesh it can download and display. Between... | Varies |
 | **Copilot Fusion Is GA: 2 Points Behind Claude Code at Half the Cost, by GitHub's Count** | [↗](https://theaieconomy.substack.com) | HydraFusion left preview as Copilot Fusion on October 28, on every Copilot plan. You pick an effort level, it picks the models, and each model bills you. | Varies |
 | **creative coding space** | [↗](https://medium.com/creative-coding-space) | generating art from code // playgrd.com // instagram.com/playgrdstar/ | Varies |
@@ -107,6 +108,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **I Built Five Self-Improving Loops in One Evening. They All Had the Same Bug.** | [↗](https://ruthwikarepelly.hashnode.dev) | Quick disclosure up front, because it matters for how much weight to put on anything below: this was... | Varies |
 | **I Built Kafka From Scratch to Understand how it actually works** | [↗](https://engineeringlair.hashnode.dev) | But Why?? I had used Kafka enough to know the terminology: topics, partitions, producers,... | Varies |
 | **I got tired of writing form backends, so I built Backforms** | [↗](https://backforms-blog.hashnode.dev) | Let me guess how your last "simple" contact form went. You finish the landing page. The design looks... | Varies |
+| **I listened to 200 Hausa recordings before training a voice on them** | [↗](https://bgod.hashnode.dev) | I am building a Hausa text-to-speech model for my MSc at Usmanu Danfodiyo University, Sokoto. Before... | Varies |
 | **I put SSO in front of eleven self-hosted services — then locked myself out of all of them** | [↗](https://souveraenes-homelab.beehiiv.com) | Eleven self-hosted services. Eleven logins. And — being honest here — at least four of them had a... | Varies |
 | **I Rewrote One Exam Question Fifty Ways. First, the Answer Key Was Wrong.** | [↗](https://ramses203.substack.com) | Two readers said the same thing. Under the 3x-price comparison, Vinh said the next experiment should... | Varies |
 | **I Scored 1,000 Cold Leads and Only 40 Were Worth a Reply — Here's the Signal That Separated Them** | [↗](https://wuki.beehiiv.com) | P.S. If you want more sales-and-growth workflows like this one delivered to your inbox every week,... | Varies |
@@ -129,6 +131,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Measuring the Tea Break** | [↗](https://sethorell.substack.com) | I am not a fan of pull requests (PRs). I've written about them, lost bloody battles over them (Hi,... | Varies |
 | **Mnky9800N** | [↗](https://mnky9800n.substack.com) | Description unavailable (Blocked by Cloudflare). | Varies |
 | **Model Deletion Orders Require Training-Data Lineage** | [↗](https://krshah3.substack.com) | In May 2021, the FTC finalized its order against Everalbum, the company behind the Ever photo app.... | Varies |
+| **Monorepos are a mistake when we work together and with coding agents** | [↗](https://0x8bu.substack.com) | I used to think monorepos were the only sensible choice. Put everything in one place. One commit... | Varies |
 | **MVC in WordPress: The Pattern Everyone Learns, Few Truly Apply** | [↗](https://4wp.hashnode.dev) | Model · View · Controller mapped to real WordPress code: hooks, REST, CPTs, templates and Gutenberg blocks. | Varies |
 | **My Exact Cognizant GenC Interview Experience & Hiring Process (2025–2026)** | [↗](https://rajdivyanshu.hashnode.dev) | Well, if you are preparing for Cognizant On-Campus drive, chances are that you already know that it’s... | Varies |
 | **My model scored perfect and that was the problem** | [↗](https://davidmashiahletter.substack.com) | A perfect held-out score measured one thing: whether the model could repeat what it had seen. Of 30 cross-family tests, 20 fell below a crude baseline. | Varies |
@@ -229,6 +232,8 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **TOCTOU in Payment Systems: When Validation Becomes Stale Before Commit** | [↗](https://emmanuelvalverderamos.substack.com) | The formal problem: CWE-367 Time-of-check to time-of-use (TOCTOU) is a formally catalogued class... | Varies |
 | **Transfer Orbit Newsletter** | [↗](https://transfer-orbit.ghost.io) | A newsletter about science fiction, books, and the future | Varies |
 | **Tres proyectos, tres formas distintas de romperme la cabeza** | [↗](https://gmarinelly.hashnode.dev) | Publicado originalmente en mi blog. Soy estudiante de Ingeniería en Computación y desarrollador.... | Varies |
+| **Trying Inkling 2 Mini and Bonsai 2 27B on my laptop** | [↗](https://bretkerr.substack.com) | I set up two open-weight models on my MacBook Pro in a few minutes, then ran speed tests and three coding tasks. | Varies |
+| **Two read-only open-source tools from SolWhale Labs** | [↗](https://solwhalelabs.hashnode.dev) | SolWhale Labs has published two new open-source command-line tools. Both are read-only. They do not... | Varies |
 | **Técnicas de resiliência: o que realmente segura o sistema quando algo quebra** | [↗](https://alexpimenta.hashnode.dev) | Sistema distribuído falha. A pergunta útil não é se vai falhar. É o que acontece quando... | Varies |
 | **Utsav Shah** | [↗](https://medium.com/@utsavpshah) | Read writing from Utsav Shah on Medium. Curious \| Reader \| Maker | Varies |
 | **Utsav Shah** | [↗](https://utsavpshah.medium.com) | Read writing from Utsav Shah on Medium. Curious \| Reader \| Maker | Varies |

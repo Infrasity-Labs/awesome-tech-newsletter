@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **445 newsletters**
+[← Back to the directory](../README.md) · **446 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -256,6 +256,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Plenty of Room** | [↗](https://plentyofroom.beehiiv.com) | Stay ahead in AI protein design, DNA nanotech & synthetic biology. Under 10 minutes a week. Read by 577 people shaping biotech! | Varies |
 | **Product Hunt Daily** | [↗](https://duckduckgo.com/?q=!ducky+%22Product+Hunt+Daily%22+newsletter) | The best of Product Hunt, created by your friends. | Varies |
 | **Product Hunt Daily** | [↗](https://duckduckgo.com/?q=!ducky+"Product+Hunt+Daily"+newsletter) | The best of Product Hunt, created by your friends. | Varies |
+| **Prompt Engineering Explained: From "Just Ask AI" to Mastering the Art of Prompts 🚀** | [↗](https://rishikesh-vedpathak.hashnode.dev) | Most guides on prompt engineering throw a list of terms at you: zero-shot, few-shot,... | Varies |
 | **Ramansharma** | [↗](https://ramansharma.substack.com) | Technology for the sake of technology | Varies |
 | **Reactdevelopment** | [↗](https://reactdevelopment.substack.com) | Advanced React, TypeScript patterns, scalable UI architecture, performance deep dives, and real-world engineering insights — without fluff. | Varies |
 | **Readers flag LLM-drafted posts by tell density: count yours** | [↗](https://matthewvollmer.substack.com) | Readers on r/AgentsOfAI answered an LLM-style comment with \"Okay, Claude.\" Word bans miss it: measure tells per 1,000 words against your pre-LLM baseline. | Varies |

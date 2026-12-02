@@ -2,7 +2,7 @@
 
 Go-to-market for technical products: positioning, sales, growth and revenue.
 
-[← Back to the directory](../README.md) · **123 newsletters**
+[← Back to the directory](../README.md) · **125 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -42,6 +42,7 @@ Go-to-market for technical products: positioning, sales, growth and revenue.
 | **Hand Curated Insights on Startup Metrics, Milestones and Momentum** | [↗](http://www.startupgrowth.co/weekly/) | Hand Curated Insights on Startup Metrics, Milestones and Momentum | Varies |
 | **Hidden Costs That Engineers Ignore** | [↗](http://www.theeffectiveengineer.com/blog/hidden-costs-that-engineers-ignore?utm_source=Founder+Weekly+Newsletter&utm_campaign=1a5eed15d1-Founder_Weekly_Issue_163_December_31_2014&utm_medium=email&utm_term=0_286b01fd3e-1a5eed15d1-331306269) | “It’ll only take me a few hours to implement the feature,” we sometimes say. But after finishing, we find that every few weeks, we’re either fixing a bug with the feature, explaining it to another eng | Varies |
 | **How a developer on mini-retirement built a viral newsletter on trends** | [↗](https://www.buildinpublic.xyz/interviews/how-dru-built-trends-vc-into-the-most-valuable-weekly-report-for-3-500-people) | How a developer on mini-retirement built a viral newsletter on trends | Varies |
+| **How I built a scratch card that feels real, in plain canvas** | [↗](https://fluri.hashnode.dev) | Scratch cards are one of the oldest tricks in marketing, and for a good reason: people can’t leave... | Varies |
 | **How to Get Promoted as a Marketer** | [↗](https://www.gtmdigest.com/post/how-to-get-promoted-as-a-marketer) | How to Get Promoted as a Marketer | Varies |
 | **How to go-to-market for B2B founders and teams** | [↗](https://www.gtmdigest.com/post/how-to-go-to-market-for-b2b-founders) | How to go-to-market for B2B founders and teams | Varies |
 | **How to vet a startup when you're interviewing there** | [↗](https://www.gtmdigest.com/post/17-questions-to-help-you-choose-the-right-gtm-role) | How to vet a startup when you're interviewing there | Varies |
@@ -87,6 +88,7 @@ Go-to-market for technical products: positioning, sales, growth and revenue.
 | **Show HN: Meeting Waste Calculator – See the Real Cost of Your Meetings** | [↗](https://gitdigest.ai/meeting-waste) | Calculate how much your company wastes on pointless meetings. Spoiler: It's more than your CFO's espresso machine. | Varies |
 | **Show HN: Notes from building a startup, shared openly** | [↗](https://www.chiefletter.com/) | Show HN: Notes from building a startup, shared openly | Varies |
 | **Show HN: Playmaker – Vibe marketing, powered by deep-research** | [↗](https://www.tryplaymaker.io/) | Show HN: Playmaker – Vibe marketing, powered by deep-research | Varies |
+| **Show HN: Pump Up – Build agentic workflows to grow your startup** | [↗](https://pumpup.com) | Describe an idea you want to automate. Pump Up turns it into a workflow which agents run and improve over time. | Varies |
 | **Show HN: Receive new startup leads every month** | [↗](https://www.getvcdeals.com/) | Show HN: Receive new startup leads every month | Varies |
 | **Show HN: Startup Marketing Case Studies** | [↗](https://newsletter.saastrek.co/) | Show HN: Startup Marketing Case Studies | Varies |
 | **Show HN: StartupInsider - A free weekly newsletter for founders...** | [↗](http://www.getstartupinsider.com) | Show HN: StartupInsider - A free weekly newsletter for founders... | Varies |

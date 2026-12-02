@@ -2,7 +2,7 @@
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.
 
-[← Back to the directory](../README.md) · **247 newsletters**
+[← Back to the directory](../README.md) · **248 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -234,6 +234,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **This weeks PHP Weekly. Hope you enjoy** | [↗](http://phpweekly.com/archive/2013-08-15.html) | Archive. August 15, 2013. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
 | **Tom Smykowski** | [↗](https://medium.com/@tomaszs2) | Read writing from Tom Smykowski on Medium. Founding Engineer \| Staff Engineer \| Engineering Partner for SaaS Founders & CTOs \| Product • UX • Full-Stack | Varies |
 | **Tom Smykowski** | [↗](https://tomaszs2.medium.com) | Read writing from Tom Smykowski on Medium. Founding Engineer \| Staff Engineer \| Engineering Partner for SaaS Founders & CTOs \| Product • UX • Full-Stack | Varies |
+| **Track What the Top Substack Newsletters in Your Niche Publish (Posts, Paywall Share, Likes and Comments in pandas)** | [↗](https://michaeljburry.substack.com) | Export a Substack category leaderboard, the recent posts of the top newsletters and their comments to JSON or CSV, then compare posting rhythm, paywall share and engagement in Python. | Varies |
 | **Trusted Value** | [↗](https://helitharupasinghe.hashnode.dev) | Always open to learning and working with any web technology. 🔥 | Varies |
 | **TypeScript Migrates to Go: What's Behind That 10x Performance Claim?** | [↗](https://www.architecture-weekly.com/p/typescript-migrates-to-go-whats-really) | JavaScript is slow!!! You could get that from the announcement with a 10x performance increase after migrating the TypeScript compiler to Go. The real story? Node.js works well at I/O but struggles with CPU-intensive tasks like compilation. Read more to learn in detail why and what you can learn from it for your systems design! | Varies |
 | **TypeScript Newsletter Form with Effect and ConvertKit** | [↗](https://www.sandromaglione.com/articles/how-to-implement-a-custom-newsletter-form-with-convertkit-and-effect) | Learn how to use Effect and Typescript to perform a request to subscribe a user to your newsletter on ConvertKit | Varies |

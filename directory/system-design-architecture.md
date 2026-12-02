@@ -2,7 +2,7 @@
 
 Distributed systems, scalability and software architecture, from first principles to real-world case studies.
 
-[← Back to the directory](../README.md) · **75 newsletters**
+[← Back to the directory](../README.md) · **76 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -41,6 +41,7 @@ Distributed systems, scalability and software architecture, from first principle
 | **Lambda vs. Kappa Architecture** | [↗](https://www.newsletter.swirlai.com/p/sai-13-lambda-vs-kappa-architecture) | Lambda vs. Kappa Architecture, MLOps Maturity Model: Level 1. | Varies |
 | **Medium** | [↗](https://medium.com/@securityshenaningans) | No description available. | Varies |
 | **Medium** | [↗](https://securityshenaningans.medium.com) | No description available. | Varies |
+| **Modern front-ends are distributed systems** | [↗](https://digest.browsertech.com/archive/determinism-is-webassemblys-hidden-superpower/) | Modern front-ends are distributed systems | Varies |
 | **Musings on computer systems** | [↗](https://buttondown.email/nelhage) | This is my occasional newsletter, for my thoughts and explanations on assorted topics in software engineering and computer systems. It also receives notifications about new blog posts from my blog. Content clusters around my areas of expertise and interest in computer systems engineering, including testing, performance, and engineering system architecture and organization design, but I also wander further afield from time to time. In addition to my blog, I aspire to use this newsletter as a place to work through thoughts in a rougher form, and flesh out work-in-progress ideas; in practice, much of the time it just gets the blog posts links. | Varies |
 | **My thoughts on Vertical Slices, CQRS, Semantic Diffusion and other fancy words** | [↗](https://www.architecture-weekly.com/p/my-thoughts-on-vertical-slices-cqrs) | Vertical Slices in software architecture are pictured right now as the best thing since sliced bread. I won’t try to hide that, like it. I've written about CQRS and Vertical Slices over the years - how to slice the codebase effectively, shown examples, and explained why generic doesn't mean simple, yet…I still get questions about Vertical Slices Architecture (VSA). After a recent Discord discussion, I want to share some additional thoughts on how I see Vertical Slices Architecture, how it relates to CQRS, what different slicing strategies are, and (of course) the tradeoffs. | Varies |
 | **Nodestonanoseconds** | [↗](https://nodestonanoseconds.substack.com) | Description unavailable (Blocked by Cloudflare). | Varies |
