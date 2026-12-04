@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **446 newsletters**
+[← Back to the directory](../README.md) · **448 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -148,6 +148,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Grbsh** | [↗](https://grbsh.substack.com) | Speculation on LLMs, software engineering, the future | Varies |
 | **Gretel.ai Engineering and Data Science** | [↗](https://medium.com/gretel-ai) | Creative engineers and data scientists working to make data safe and useful. https://gretel.ai | Varies |
 | **Grid Engine to Speak Mesos? Why? What about UX?** | [↗](http://www.univa.com/about/news/news_2015/platfom04212015.php?utm_source=Newsletter+List&utm_campaign=ae61c80b22-April_2015_Newsletter&utm_medium=email&utm_term=0_6abbda7b94-ae61c80b22-267752957) | Empower innovation with versatile HPC and cloud solutions, boosting AI, EDA, CFD, FEA and data-heavy workloads for faster, smarter performance | Varies |
+| **GTA 6 PC port hits a snag after dev admits "burned" their company's AI limit** | [↗](https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/) | The dev says it's time to "figure out the mess I'm in" | Varies |
 | **Guide to AI** | [↗](https://nathanbenaich.substack.com) | Guide to AI is a tech newsletter from Nathan Benaich covering artificial intelligence, AI, startups, politics for technology professionals, founders, builders, product teams, developers, and tech-curious readers. | Monthly |
 | **Gustavo Gawryszewski** | [↗](https://medium.com/@gawry) | Read writing from Gustavo Gawryszewski on Medium. AI/Software Engineer with a background in Economics with expertise in Fintechs and Cyber Security | Varies |
 | **Hacker News AI newsletter #2** | [↗](https://eomail4.com/web-version?p=89a7bff8-a4de-11f0-9fb9-3b1dedb94660&pt=campaign&t=1760007654&s=1cd51946ef0a9432fefc2ff91c1104d14144e85a7261d7b2e07f2ebbfe81662a) | Trying to figure out if this is something you would like to receive on a weekly basis | Varies |
@@ -448,6 +449,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Why Do AI Models Need High-Dimensional Embeddings?** | [↗](https://karamsayed.substack.com) | A language model transforms words into context-rich representations that capture the meaning of each... | Varies |
 | **Www** | [↗](https://www.lennysnewsletter.com) | No description available. | Varies |
 | **XAI News – New Artificial Intelligence Newsletter** | [↗](https://xai.news) | XAI News – New Artificial Intelligence Newsletter | Varies |
+| **Your AI Agent Isn't Failing Because of the Model—It's Failing Because of the Harness** | [↗](https://albesf.substack.com) | What ShellBench's 10M+ real-world interactions reveal about why harness architecture, deterministic guards, and pass^k evals matter more than chasing frontier leaderboards. | Varies |
 | **Your AI visibility number is lying to you** | [↗](https://dariadovzhikova.substack.com) | I ran 1,790 measurements across five AI engines — for my own company and for a devtools category with... | Varies |
 | **Your first AI SRE: I gave the worst hour of on-call to a team of agents, and they diagnosed the incident, scored their own confidence, and opened the fix.** | [↗](https://sayok.hashnode.dev) | The most dreaded, most mechanical part of on-call is the first hour of root-cause analysis. Turns out... | Varies |
 | **Zyngaengineering** | [↗](https://zyngaengineering.substack.com) | Zynga is a leading developer of the world's most popular social games that are played by millions of people around the world each day. | Varies |

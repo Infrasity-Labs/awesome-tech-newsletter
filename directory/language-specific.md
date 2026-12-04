@@ -2,7 +2,7 @@
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.
 
-[← Back to the directory](../README.md) · **248 newsletters**
+[← Back to the directory](../README.md) · **249 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -84,6 +84,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **How Uber Is Measuring Engineering Productivity** | [↗](https://newsletter.pragmaticengineer.com/p/uber-eng-productivity) | Inside Uber’s launch of the Eng Dashboard. How do engineers and managers feel about this new tool, and which metrics does it track? | Varies |
 | **How we built a Zero-Dependency, Air-Gapped SDK suite (Go, TypeScript, Python, Java) for Real-Time Financial Reconciliation** | [↗](https://omnesight.hashnode.dev) | In enterprise infrastructure—specifically across commercial banks, telecom operators, and payment... | Varies |
 | **https://bhayanak.hashnode.dev/swiftload-downloader-fast-modern-download-manager-in-go-swift** | [↗](https://bhayanak.hashnode.dev) | bhayanak.hashnode.dev | Varies |
+| **I added one server to my cache and 80% of the keys moved** | [↗](https://mannietech.hashnode.dev) | Adding a 5th server with hash % N moved 80% of cache keys. A hash ring moved 17%. Real numbers from a runnable Python demo, and the fix. | Varies |
 | **Igor Mandrigin** | [↗](https://medium.com/@mandrigin) | Read writing from Igor Mandrigin on Medium. independent developer & security researcher with passion for blockchain: https://ffconsulting.org | Varies |
 | **Import Python Weekly Issue 83** | [↗](http://importpython.com/newsletter/no/83/) | Discover the Power of Python | Varies |
 | **Import Python Weekly Newsletter – Issue No 17** | [↗](http://importpython.com/newsletter/no/17/) | Discover the Power of Python | Varies |

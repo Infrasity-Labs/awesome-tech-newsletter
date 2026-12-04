@@ -2,7 +2,7 @@
 
 Servers, APIs and databases, and the languages and frameworks behind them.
 
-[← Back to the directory](../README.md) · **219 newsletters**
+[← Back to the directory](../README.md) · **220 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -214,6 +214,7 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **Trying to start a new Golang Newsletter – check it out** | [↗](https://gocodecloud.com/GolangNewsFeed/) | Trying to start a new Golang Newsletter – check it out | Varies |
 | **Two Buyers, One Seat: Shipping a Reliable Python Ticketing Backend with FastAPI, PostgreSQL and Celery** | [↗](https://imsachinshah.hashnode.dev) | The problem: everyone clicks at the same moment Selling tickets looks like basic CRUD. A... | Varies |
 | **Use your filesystem as your database** | [↗](https://thekevinscott.substack.com) | If you’re like me, you generate a lot of markdown files with your agents. Maybe they’re things like... | Varies |
+| **Using a third-party text API in a background job: what I check before writing the client** | [↗](https://jackmarlow.hashnode.dev) | A key that works on my laptop can still fail in a worker. Before I write the client, I test the key... | Varies |
 | **Validando CPF dentro do PostgreSQL: função, CHECK constraint e domínio** | [↗](https://cpfhub.hashnode.dev) | Transparência: sou fundador da CPFHub, citada no final. O conteúdo é puramente SQL e não depende de... | Varies |
 | **Web server backend of known online portals (Updated weekly)** | [↗](http://blog.unixy.net/2010/09/web-server-backend-of-known-online-portals-updated-weekly/) | Web server backend of known online portals (Updated weekly) | Varies |
 | **Weekly API Security newsletter and feed** | [↗](https://apisecurity.io) | API Security is a community website with API security articles and news of API security breaches, vulnerabilities, regulations, technology and best practices | Varies |

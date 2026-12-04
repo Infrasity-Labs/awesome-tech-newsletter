@@ -2,7 +2,7 @@
 
 Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser platform news.
 
-[← Back to the directory](../README.md) · **269 newsletters**
+[← Back to the directory](../README.md) · **270 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -194,6 +194,7 @@ Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser 
 | **Subscribe for best JavaScript articles weekly** | [↗](http://www.fullscalejs.com/) | Subscribe for best JavaScript articles weekly | Varies |
 | **Technology in Africa – 2014 Digest (Harvard University, Belfer Center)** | [↗](http://belfercenter.ksg.harvard.edu/publication/23874/technology_in_africa2014_digest.html) | Technology in Africa – 2014 Digest (Harvard University, Belfer Center) | Varies |
 | **Ten JavaScript articles every Friday (Newsletter)** | [↗](https://tenjs.news/) | Ten JavaScript articles every Friday (Newsletter) | Varies |
+| **Test Like a User: React Testing Library in One Button** | [↗](https://ravindrarajpoot9454.hashnode.dev) | You rename one CSS class. You click around the app and everything works. Then you run your tests, and... | Varies |
 | **The (Unofficial) Svelte JS Newsletter** | [↗](https://svelte.substack.com) | Monthly coverage of the latest changes, projects and uses for Svelte JS | Varies |
 | **The 5 best newsletters for front-end developers** | [↗](http://blog.jobety.com/newsletters-for-front-end-developers/) | The 5 best newsletters for front-end developers | Varies |
 | **The Battle Royale: Atom vs. Sublime** | [↗](http://web-design-weekly.com/2015/07/30/atom-vs-sublime/) | For most developers, text editors are just as sacred as discussing the proper way to say “gif.” Sublime Text has been the heavy hitter for some time and for good reason. As an avid Sublime user I decided to see where Atom stood since I last looked; the time of early beta stages. What follows is my experience during a period of five days using the Open Source code editor from GitHub told through the perspective of a seasoned Sublime user. | Varies |
