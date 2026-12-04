@@ -2,7 +2,7 @@
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.
 
-[← Back to the directory](../README.md) · **249 newsletters**
+[← Back to the directory](../README.md) · **250 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -113,6 +113,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **Latest PHP Weekly out** | [↗](http://phpweekly.com/archive/2014-06-05.html) | Archive. June 5, 2014. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
 | **Learning Rust via a Newsletter** | [↗](https://www.shuttle.rs/launchpad) | Subscribe to Launchpad, the newsletter dedicated to learning Rust. Enjoy byte-sized educational chunks to empower your Rust programming skills. | Varies |
 | **LeoNagano** | [↗](https://before90s.substack.com) | Honest writings about life, tech, business...also burnout, meaningless life, etc | Varies |
+| **Manage Rust on servers with Python** | [↗](https://reemote.hashnode.dev) | Cargo is Rust's package manager and build tool: it resolves dependencies, compiles crates and... | Varies |
 | **March issue: SwiftMonthly the newsletter for swift devs** | [↗](http://swiftmonthly.com/issues/latest/?i=m16) | March issue: SwiftMonthly the newsletter for swift devs | Varies |
 | **Medium** | [↗](https://medium.com/@JoeKreydt) | No description available. | Varies |
 | **Medium** | [↗](https://nf-x.medium.com) | No description available. | Varies |

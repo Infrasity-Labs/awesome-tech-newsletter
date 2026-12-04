@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **260 newsletters**
+[← Back to the directory](../README.md) · **264 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -19,6 +19,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **A Case for Monolith** | [↗](https://charlesfonseca.substack.com) | I write because I can't stop. Systems, Programming, Database, Cloud. | Varies |
 | **A Go test that passed 40,000 times, then lost a write under load** | [↗](https://hmdsefi.hashnode.dev) | Say a client writes a value and gets a success back. Later, the value is gone. It happens once in... | Varies |
 | **A hacker got inside 1Password through one employee's GitHub account** | [↗](https://vxsure.hashnode.dev) | 1Password's 25 Nov 2026 update, read closely: how the attacker got in, what was copied, why... | Varies |
+| **A live patch can load, report enabled and still not run its fix** | [↗](https://kazuru.hashnode.dev) | In an earlier post we watched the transition that a Linux live patch goes through before it is fully... | Varies |
 | **A Microsoft 365 Outage Poisoned 15 Hotel Guests With Chlorine. The Email Was Never the Problem.** | [↗](https://outputmode.hashnode.dev) | A Microsoft 365 outage poisoned 15 hotel guests with chlorine. It sounds like a joke. It isn't. Last... | Varies |
 | **A minus sign before an SCSS interpolation that Biome read as math** | [↗](https://ashokramsi.hashnode.dev) | Why Biome turned a list of negative SCSS interpolations into a subtraction, and the small parser check that fixed it. | Varies |
 | **A nightly-build handoff checklist for Unreal teams split between India and Europe or the US** | [↗](https://juegostudiosofficial.substack.com) | When part of an Unreal Engine team sits in India and the rest sits in London, Austin or Toronto, the... | Varies |
@@ -69,6 +70,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Day 2 of Demolishing my Stack of Unfinished Projects** | [↗](https://codenificient.hashnode.dev) | Published on Jul 13th, 2022 As they say, another day, another dollar Today was a good day... | Varies |
 | **Designing an Item Master for eTIMS: Item Codes, Product Types, Unit Conversions and Stock Movement Types** | [↗](https://isaacmuthui.substack.com) | How to model a food factory item master for Kenya's eTIMS: unique item codes, product types, unit conversions, tax types and stock movement types, plus a 12-point checklist. | Varies |
 | **Devshot** | [↗](https://devshot.co) | Coding news, tools, frameworks, and engineering reads for developers. | Varies |
+| **Don't ask your coding agent if it worked** | [↗](https://zlareb1.hashnode.dev) | The Claude sabotage study graded agents with a harness, not their word. Three checks from Loom's code that treat 'I couldn't check' as its own answer. | Varies |
 | **DynamoDB vector search without embeddings** | [↗](https://serverlessadvocate.substack.com) | Vector indexes are not only for embeddings. Project a latitude and longitude onto the unit sphere and Euclidean distance gives you the true great-circle ordering, which is more than a geohash manages anywhere near a cell boundary. | Varies |
 | **Erik Engheim** | [↗](https://medium.com/@erik-engheim) | Read writing from Erik Engheim on Medium. Geek dad, living in Oslo, Norway with passion for UX, Julia programming, science, teaching, reading and writing. | Varies |
 | **Erik Engheim** | [↗](https://erik-engheim.medium.com) | Read writing from Erik Engheim on Medium. Geek dad, living in Oslo, Norway with passion for UX, Julia programming, science, teaching, reading and writing. | Varies |
@@ -162,6 +164,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Recomendo** | [↗](https://duckduckgo.com/?q=!ducky+%22Recomendo%22+newsletter) | 6 brief recommendations of cool stuff | Varies |
 | **Recomendo** | [↗](https://duckduckgo.com/?q=!ducky+"Recomendo"+newsletter) | 6 brief recommendations of cool stuff | Varies |
 | **Recording Two Tick Feeds on One Clock: The Setup Behind a Latency Arbitrage Study** | [↗](https://hft-latency-arbitrage.hashnode.dev) | Originally published on my Hashnode blog. "Latency arbitrage windows in retail FX are 50–200 ms" is... | Varies |
+| **Rent a GPU by the Second: A vLLM Runbook With a Hard Spend Ceiling (2026)** | [↗](https://signalsilicon.substack.com) | Inference on rented GPUs has a billing shape most tutorials leave out, and it is not the per-second... | Varies |
 | **Reverse Engineering Netflix: What Actually Happens When We Click Play?** | [↗](https://sravanyadev.hashnode.dev) | Why I Started This A few days ago, while watching Netflix, I caught myself wondering about... | Varies |
 | **Richard Artoul** | [↗](https://medium.com/@richardartoul) | Read writing from Richard Artoul on Medium. Distributed Storage Engineer | Varies |
 | **Running OxiPNG, SVGO, rembg and FFmpeg in a browser tab: what actually worked** | [↗](https://onemilliontools.hashnode.dev) | A lot of the best file tools are command-line programs. OxiPNG shrinks PNGs losslessly, SVGO minifies... | Varies |
@@ -241,6 +244,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **validateHttp() Has No Async Machinery: A Trace From Signal Forms Down to fetch() 🔍🚀** | [↗](https://ggalassi.substack.com) | Let's be honest: async validation is the part of any forms library where you brace yourself.... | Varies |
 | **Vasu’s Newsletter** | [↗](https://vasupasupuleti.substack.com) | I write about technology, leadership, and career growth. Deep dives into things I'm genuinely working through. | Varies |
 | **Vertical Models Just Stole the Inference Stack** | [↗](https://gradientflow.substack.com) | Timestral, CERN Flare, and Kronos prove domain-specific models restructure deployment, not just benchmarks. | Varies |
+| **Voice-agent orchestration without speculative side effects** | [↗](https://iamdgarcia.substack.com) | A design walkthrough of voice-agent preparation, authorized lookups, obsolete evidence and verified completion. Pseudocode, not a latency benchmark. | Varies |
 | **What 6 Months in Production Taught Me About Biometric Gate Control: Race Conditions, Ghost Fingerprints, and Building a System That Actually Works** | [↗](https://imlakshay08-complete-ruby-on-rails.hashnode.dev) | A follow-up to my previous two posts on connecting a ZK fingerprint device to Rails. This one is... | Varies |
 | **What Actually Happens When You UPDATE a Row in PostgreSQL?** | [↗](https://guidetodevelopment.hashnode.dev) | Most developers think of a PostgreSQL table like this: users id \| age 1 \|... | Varies |
 | **What an anonymous feedback inbox should store — and what it should not** | [↗](https://plopino.hashnode.dev) | A practical account of rate limits, safe rendering, permissions, and deliberate data omissions in a small anonymous feedback inbox. | Varies |

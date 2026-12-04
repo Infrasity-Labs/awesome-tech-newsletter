@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **448 newsletters**
+[← Back to the directory](../README.md) · **450 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -157,6 +157,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Has Artificial Intelligence Co-Opted the Sparkle Emoji?** | [↗](https://www.bloomberg.com/news/newsletters/2024-07-10/openai-google-adobe-and-more-have-embraced-the-sparkle-emoji-for-ai) | Has Artificial Intelligence Co-Opted the Sparkle Emoji? | Varies |
 | **Hasen** | [↗](https://hasen.substack.com) | Computer and Web Programming | Varies |
 | **He Says He Co-Invented ChatGPT. His New AI, Jev, Won't Write a Word** | [↗](https://anthonymaio.substack.com) | Jev answers with typed decisions and probabilities, never text. The TypeScript API, and the catch hiding inside 'zero hallucinations'. | Varies |
+| **Highest listed pay vs typical pay in AI training jobs** | [↗](https://aitrainingpay.substack.com) | News stories about AI training work keep quoting rates like $400 an hour. Those rates are real. I... | Varies |
 | **HN AI Newsletter** | [↗](https://hn-ai-newsletter.beehiiv.com) | Stay informed with a weekly AI-curated digest of the most popular AI related stories from Hacker News | Varies |
 | **Ho messo un LLM dentro il mio sito. Gira nel browser di chi lo visita, e risponde solo sul mio CV** | [↗](https://smzstudio.substack.com) | L’idea era semplice da enunciare ma insidiosa da realizzare: sulla mia pagina about volevo una chat a... | Varies |
 | **How AI Agents Actually Work: The Loop Behind Tools, Memory and Planning** | [↗](https://xiaohongshudownloader.hashnode.dev) | How AI Agents Actually Work: The Loop Behind Tools, Memory and Planning Most people meet a... | Varies |
@@ -315,6 +316,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Show HN: I built free Slack app that remembers every incident for on-call heroes** | [↗](https://www.robinrelay.ai) | AI on-call copilot for Slack that cuts MTTR by 75%. Reduce alert noise, recall past incident fixes, and save thousands of engineering hours yearly. | Varies |
 | **Show HN: I made an AI that turn live lecture into structured notes,mind-maps,PDF** | [↗](https://www.notorium.app) | Show HN: I made an AI that turn live lecture into structured notes,mind-maps,PDF | Varies |
 | **Show HN: I made an AI-digested news to help you survive information overload** | [↗](https://tailored.news) | Show HN: I made an AI-digested news to help you survive information overload | Varies |
+| **Show HN: I made Dailygram so you stop social-media doomscrolling** | [↗](https://dailygram.me?via=hn) | Track any Instagram, TikTok, X or LinkedIn profile and get a daily email digest. Monitor influencers, brands or competitors — AI summarizes every post so you never miss an update. | Varies |
 | **Show HN: I started an AI prompt newsletter to get inspiration** | [↗](https://promptmonthly.com/) | Discover the power of AI generated images! Get monthly prompts for inspiration delivered straight to your inbox. | Varies |
 | **Show HN: I use AI to send myself personalized weekly recaps from my saved links** | [↗](https://tryeyeball.com/) | You've saved 2,783,937 things. Can you find them? | Varies |
 | **Show HN: If you don't want to wait for ChatGPT Pro, we built an alternative** | [↗](https://www.gptpremium.com/auth) | Show HN: If you don't want to wait for ChatGPT Pro, we built an alternative | Varies |

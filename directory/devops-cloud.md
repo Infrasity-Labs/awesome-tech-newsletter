@@ -2,7 +2,7 @@
 
 Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 
-[← Back to the directory](../README.md) · **213 newsletters**
+[← Back to the directory](../README.md) · **214 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -66,6 +66,7 @@ Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 | **Dig3st** | [↗](https://medium.com/dig3st) | Digestible OSINT. 3-minute reads + data viz = Byt3s. | Varies |
 | **Docker Alternatives in 2026: What to Use Instead (and When You Actually Need To)** | [↗](https://smithchloe.hashnode.dev) | TL;DR "Docker" is three layers: the runtime, the engine/CLI, and Docker Desktop. Most people only... | Varies |
 | **Docker Alternatives in 2026: What to Use Instead (and When You Don't Need a Container at All)** | [↗](https://sarah-dyne.hashnode.dev) | TL;DR "Docker" is four things: a desktop app, an engine, a build tool, and the OCI standard. Most... | Varies |
+| **Docker Compose 5.8: Scheduled Jobs, a Round of Fixes and What to Check Before Upgrading** | [↗](https://weeklysignalnotes.substack.com) | Originally published on The Weekly Signal. Docker Compose v5.8.0 was published on GitHub on... | Varies |
 | **Docker Security Dispatch — Issue 8: Two Shells, 17,000 CVEs, and No Time to Patch 🐚** | [↗](https://fyka.hashnode.dev) | In December 2021, Log4Shell gave the security industry a shocking Christmas present. Five years... | Varies |
 | **Docker's never-ending, thankless quest to make money hits a roadblock** | [↗](https://www.protocol.com/newsletters/protocol-enterprise/docker-desktop-subscriptions-containers) | Docker's never-ending, thankless quest to make money hits a roadblock | Varies |
 | **Docker's never-ending, thankless quest to make money hits a roadblock** | [↗](https://www.protocol.com/newsletters/protocol-enterprise/docker-desktop-subscriptions-containers?) | Docker's never-ending, thankless quest to make money hits a roadblock | Varies |

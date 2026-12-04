@@ -2,7 +2,7 @@
 
 Go-to-market for technical products: positioning, sales, growth and revenue.
 
-[← Back to the directory](../README.md) · **125 newsletters**
+[← Back to the directory](../README.md) · **126 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -116,6 +116,7 @@ Go-to-market for technical products: positioning, sales, growth and revenue.
 | **The ovary doesn't retire after menopause** | [↗](https://news.northwestern.edu/stories/2026/10/the-ovary-doesnt-retire-after-menopause?fj=1&utm_source=join1440&utm_medium=email&utm_placement=newsletter&user_id=66c4bf745d78644b3aa57b08) | Contrary to popular belief, the postmenopausal ovary is not defunct. In a new, paradigm-shifting study in ovaries from 28 women, scientists at Northwestern University and the Buck Institute for Research on Aging found in the decades well past menopause, the ovary remains biologically active and continues to remodel with age, showing increased inflammation and changes in tissue structure. <br /> | Varies |
 | **The Rise of the Craft Brewer Venture Capital Firm** | [↗](https://www.cbinsights.com/blog/craft-brewer-venture-capital/?utm_source=CB+Insights+Newsletter&utm_campaign=6bcc443617-EarlyStage2015March4_12_2015&utm_medium=email&utm_term=0_9dc0513989-6bcc443617-86288629) | David Beisel of NextView Ventures compares VC firms to brewers, and describes how being in the middle of the spectrum can be dangerous. | Varies |
 | **The Top Line** | [↗](https://meghangill.substack.com) | All about go-to-market | Varies |
+| **ThinkVitamin (Carsonified and FOWA videos) Membership Silver plans for 150$** | [↗](http://www.appsumo.com/?r=ygrk) | Top software deals for entrepreneurs at incredible prices. Discover the latest productivity, marketing, and content tools for your business with no monthly fees. | Varies |
 | **Top Labor And Employment Law Issues When Taking Your Startup Global** | [↗](https://vcexperts.com/buzz_articles/1509?utm_source=The+VC+Expert%27s+Buzz&utm_campaign=49cb629441-VC_Experts_Newsletter05_21_2014&utm_medium=email&utm_term=0_ee0d1cc528-49cb629441-266982125) | Top Labor And Employment Law Issues When Taking Your Startup Global | Varies |
 | **Unevenly Distributed** | [↗](https://derin.substack.com) | A newsletter about the diffusion of technology, entrepreneurship, and venture capital in emerging markets with a focus on Africa, Latin America and Asia. | Varies |
 | **US tech sector pressures Chinese venture capital to divest** | [↗](https://www.ft.com/content/4fb99b07-159f-4539-8e50-e85d66c585e6) | Start-up stakes are being sold to American investors in anticipation of Washington restricting foreign ownership | Varies |

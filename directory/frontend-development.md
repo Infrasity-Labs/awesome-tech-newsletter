@@ -2,7 +2,7 @@
 
 Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser platform news.
 
-[← Back to the directory](../README.md) · **270 newsletters**
+[← Back to the directory](../README.md) · **280 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -106,6 +106,7 @@ Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser 
 | **How to Code HTML Email Newsletters** | [↗](http://articles.sitepoint.com/print/code-html-email-newsletters) | The web's best resource for web developers and designers to keep up-to-date and learn JavaScript, CSS, UX, WordPress, PHP and more | Varies |
 | **How To Design The Perfect HTML Newsletter** | [↗](http://www.hongkiat.com/blog/design-perfect-newsletter/) | Businesses often have product updates, or information on upcoming events that they'd like to share with their clients and one of the best ways to do that | Varies |
 | **How to Revise an Email So That People Will Read It** | [↗](http://blogs.harvardbusiness.org/silverman/2009/04/how-to-revise-an-email-so-that.html?cm_mmc=npv-_-WEEKLY_HOTLIST-_-APR_2009-_-HOTLIST0417) | How to Revise an Email So That People Will Read It | Varies |
+| **How we built print-ready tables in React (without a PDF library)** | [↗](https://tekhx.hashnode.dev) | Real pages, a header row on every page, rows that never split: how we print data tables with only the DOM, CSS and the browser. | Varies |
 | **Humble Book Bundle: Web Design and Development by O'Reilly** | [↗](https://www.humblebundle.com/books/web-design-development-books?linkID=&mcID=102:5affc46c6caf4ecf2ff3f1ce:ot:56e872dd733462ca89ac2742:1&utm_source=Humble+Bundle+Newsletter&utm_medium=email&utm_campaign=2018_05_21_webdesigndevelopment_bookbundle&linkID=&utm_content=cta_button) | Pay what you want for awesome ebooks and support charity! | Varies |
 | **Humble Book Bundle: Web Design and Development by O'Reilly** | [↗](https://www.humblebundle.com/books/web-design-development-books?linkID=&mcID=102:5affc46c6caf4ecf2ff3f1ce:ot:56c3d3b0733462ca893dc786:1&utm_source=Humble+Bundle+Newsletter&utm_medium=email&utm_campaign=2018_05_21_webdesigndevelopment_bookbundle&linkID=&utm_content=cta_button) | Pay what you want for awesome ebooks and support charity! | Varies |
 | **In-browser message digest verification/generation tool** | [↗](https://s3.amazonaws.com/ozan/public/verify-digest.html) | In-browser message digest verification/generation tool | Varies |
@@ -121,6 +122,14 @@ Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser 
 | **JavaScript Weekly: Issue 705** | [↗](https://javascriptweekly.com/issues/705) | JavaScript Weekly — Issue #705 | Varies |
 | **JS Weekly brings you curated JavaScript and Web dev resources every week** | [↗](http://jsweekly.io/) | JS Weekly brings you curated JavaScript and Web dev resources every week | Varies |
 | **June 2025 Baseline monthly digest** | [↗](https://web.dev/blog/baseline-digest-jun-2025) | Read about various happenings with Baseline during June 2025. | Varies |
+| **Junior Front end Development weekly link sharing #10** | [↗](http://blog.mrfrontend.org/2016/05/junior-frontend-development-weekly-link-sharing-10/) | Junior Front end Development weekly link sharing #10 | Varies |
+| **Junior Front end Development weekly link sharing #11** | [↗](http://blog.mrfrontend.org/2016/05/junior-frontend-development-weekly-link-sharing-11/) | Junior Front end Development weekly link sharing #11 | Varies |
+| **Junior Front end Development weekly link sharing #12** | [↗](http://blog.mrfrontend.org/2016/05/junior-frontend-development-weekly-link-sharing-12/) | Junior Front end Development weekly link sharing #12 | Varies |
+| **Junior Front end Development weekly link sharing #13** | [↗](http://blog.mrfrontend.org/2016/05/junior-frontend-development-weekly-link-sharing-13/) | Junior Front end Development weekly link sharing #13 | Varies |
+| **Junior Front end Development weekly link sharing #16** | [↗](http://blog.mrfrontend.org/2016/06/junior-frontend-development-weekly-link-sharing-16/) | Junior Front end Development weekly link sharing #16 | Varies |
+| **Junior Front end Development weekly link sharing #17** | [↗](http://blog.mrfrontend.org/2016/06/junior-frontend-development-weekly-link-sharing-17/) | Junior Front end Development weekly link sharing #17 | Varies |
+| **Junior Front end Development weekly link sharing #19** | [↗](http://blog.mrfrontend.org/2016/07/junior-frontend-development-weekly-link-sharing-19/) | Junior Front end Development weekly link sharing #19 | Varies |
+| **Junior Front end Development weekly link sharing #8** | [↗](http://blog.mrfrontend.org/2016/04/junior-frontend-development-weekly-link-sharing-8/) | Junior Front end Development weekly link sharing #8 | Varies |
 | **Keeping up with Chrome Developer Tools** | [↗](http://web-design-weekly.com/2012/11/20/keeping-up-with-chrome-developer-tools/) | In today's world, as the web evolves so do the tools. Keeping up with what's happening is important in our industry. However, keeping up with everyday development tools is as important, if not more so. The Developer Tools in Chrome have been in rapid development for the last couple of years, and I certainly have not been using them to their fullest potential. Hopefully the resources below will bring you up to speed. | Varies |
 | **Learn JS, React, Angular, Vue – Weekly Newsletter** | [↗](http://www.weekendjs.com/) | Learn JS, React, Angular, Vue – Weekly Newsletter | Varies |
 | **Make Games, Drink Coffee – A weekly podcast about web development** | [↗](https://www.makegamesdrinkcoffee.com/) | Your weekly caffeine-spiked dose of game industry brew. Entertaining and insightful interviews with game developers about their jobs, hobbies, & inspirations. | Varies |
@@ -230,6 +239,7 @@ Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser 
 | **Vue conference and meetup videos from 2018 (Q1 digest)** | [↗](https://blog.meetupfeed.com/vue-conference-and-meetup-videos-from-2018-q1-digest/) | Vue conference and meetup videos from 2018 (Q1 digest) | Varies |
 | **Vue.js Developers Newsletter- Helping devs up their skill and knowledge of Vue** | [↗](https://inboxstash.com/newsletter/vue-js-developers-newsletter/) | Vue.js Developers Newsletter- Helping devs up their skill and knowledge of Vue | Varies |
 | **Vue.js Newsletter: Weekly dose of handpicked Vue.js news** | [↗](http://vue-newsletter.com/) | Vue.js Newsletter: Weekly dose of handpicked Vue.js news | Varies |
+| **Web Design & Dev Community News #5** | [↗](http://www.splashnology.com/article/web-design-dev-community-news-5/1770/) | Web Design & Dev Community News #5 | Varies |
 | **Web Design Weekly – Issue #125** | [↗](http://www.followletter.com/publication/3188-web-design-weekly-issue-125#.UvZZjkT9e2s.hackernews) | Web Design Weekly – Issue #125 | Varies |
 | **Web Design Weekly – Issue #126** | [↗](http://www.followletter.com/publication/3254-web-design-weekly-issue-126#.Uv1LYvBYEKs.hackernews) | Web Design Weekly – Issue #126 | Varies |
 | **Web Design Weekly – Issue #129** | [↗](http://www.followletter.com/publication/3459-web-design-weekly-issue-129#.UxnhPLN1IqY.hackernews) | Web Design Weekly – Issue #129 | Varies |
