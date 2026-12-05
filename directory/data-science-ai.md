@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **450 newsletters**
+[← Back to the directory](../README.md) · **452 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -253,6 +253,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Overnight** | [↗](https://overnightai.substack.com) | AI and China. | Varies |
 | **Paper Digest – AI summarizes academic articles for you** | [↗](https://www.paper-digest.com/) | Paper Digest – AI summarizes academic articles for you | Varies |
 | **Patterns.dev – AI Weekly** | [↗](https://www.patterns.dev/ai/weekly) | A weekly intelligence briefing on AI coding tools, developer experience, and the evolving landscape of software engineering. | Varies |
+| **pgvector in Laravel: 3,072-Dimension Embeddings, a halfvec HNSW Index, and the Query That Never Used It** | [↗](https://touhidun.hashnode.dev) | An AI assistant drafted this article from my project. The code, the EXPLAIN output and the design... | Varies |
 | **Physical AI** | [↗](https://physical-ai.ghost.io) | We’re documenting the rise of intelligence in the physical world - The Physical AI Newsletter | Varies |
 | **Planning an AI Health Surveillance System** | [↗](https://ayushtech.hashnode.dev) | The Smart India Hackathon (SIH) problem statements is based on real life problems actually faced by... | Varies |
 | **Plenty of Room** | [↗](https://plentyofroom.beehiiv.com) | Stay ahead in AI protein design, DNA nanotech & synthetic biology. Under 10 minutes a week. Read by 577 people shaping biotech! | Varies |
@@ -417,6 +418,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Voice AI Stack Weekly** | [↗](https://videosdkweekly.substack.com) | A weekly newsletter that covers everything that has happened in the Voice AI world | Varies |
 | **VSCode.​Email** | [↗](https://duckduckgo.com/?q=!ducky+%22VSCode.%E2%80%8BEmail%22+newsletter) | A weekly newsletter for VS Code users | Varies |
 | **VSCode.​Email** | [↗](https://duckduckgo.com/?q=!ducky+"VSCode.​Email"+newsletter) | A weekly newsletter for VS Code users | Varies |
+| **We let 3 Claude models play Split or Steal for $1,000,000. Haiku lied.** | [↗](https://agentyak.hashnode.dev) | Three AI models, one $1,000,000 pot of game money, and the oldest trust test on television: Split or... | Varies |
 | **We let AI write the code. We just don't let it check its own work.** | [↗](https://lingchong.substack.com) | prompt → context → harness — the word keeps changing, the bar never moved. The actual rules four of us use to ship AI-written code we can stand behind. | Varies |
 | **We Need an FAA for Artificial Intelligence regulation is needed to keep AI safe** | [↗](https://www.bloomberg.com/opinion/newsletters/2025-07-07/the-us-needs-an-faa-for-ai-talent-war-chatbot-safety) | We Need an FAA for Artificial Intelligence regulation is needed to keep AI safe | Varies |
 | **We shipped faster. The debt did too.** | [↗](https://jeelvankhede.hashnode.dev) | AI sped up how fast I ship code. It never sped up how fast I understand it. Six months in, the debt caught up. | Varies |

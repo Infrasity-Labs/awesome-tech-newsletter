@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **264 newsletters**
+[← Back to the directory](../README.md) · **265 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -57,6 +57,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Checklist tối ưu tốc độ WordPress: 9 việc mình luôn làm cho mọi website mới** | [↗](https://muatheme.hashnode.dev) | Một website WordPress chậm thường không chậm vì một nguyên nhân lớn, mà vì nhiều thứ nhỏ cộng lại:... | Varies |
 | **CISA KEV catalog: a working sysadmin's guide to actually using it** | [↗](https://the-patch-window.beehiiv.com) | Most enterprise teams know the CISA Known Exploited Vulnerabilities catalog the same way they know... | Varies |
 | **Claude Code keeps a diary of why your cache broke** | [↗](https://six502.substack.com) | On Monday I told the internet that editing CLAUDE.md makes Claude Code throw its prompt cache away.... | Varies |
+| **Claude Code, Codex and Antigravity passed every test. Then I broke their code 120 times.** | [↗](https://agenticlab.substack.com) | Originally published at... | Varies |
 | **Common Web Application Technologies** | [↗](https://zeroprotocolcyber.substack.com) | Introduction Modern web applications are rarely built with a single technology. A typical... | Varies |
 | **Computer Things** | [↗](https://buttondown.email/hillelwayne) | Hi, I'm Hillel. This is the newsletter version of my website. I post all website updates here. I also post weekly content just for the newsletter, on topics like Formal MethodsSoftware History and CultureFringetech and exotic toolingThe philosophy and theory of software engineering You can see the archive of all public essays here. | Varies |
 | **Continuous Batching and PagedAttention** | [↗](https://inferencenotesai.substack.com) | At the end of Part 6 we had a worksheet that said one H100 fits 54 people chatting at once with Llama... | Varies |

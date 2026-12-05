@@ -2,7 +2,7 @@
 
 Servers, APIs and databases, and the languages and frameworks behind them.
 
-[← Back to the directory](../README.md) · **220 newsletters**
+[← Back to the directory](../README.md) · **221 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -200,6 +200,7 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **Show HN: Trifle – Open-source analytics that stores answers, not events** | [↗](https://trifle.io/) | Track what matters. Skip the infrastructure. Minimal time-series metrics that work with your existing database. | Varies |
 | **Show HN: Useful no-code tools that we used to build 35 startups** | [↗](https://stack.paralect.com/) | Discover the best startup tools to Launch Websites, Grow Audience, Engage Customers, Sell and more. | Varies |
 | **SQL Successor, Cloud Wars, Volcano Model – Big News in Databases** | [↗](https://winand.at/newsletter/2019-12/partiql-microsoft-licenses-volcano-model) | SQL successor “PartiQL”, Microsoft charges extra fees for the option to migrate to the cloud and how an idea from the 1980s is finding new life. | Varies |
+| **Stopping card testing at checkout with one API call** | [↗](https://signetsentry.hashnode.dev) | Card testing floods your checkout with tiny stolen-card charges. Here is how to spot the device and script behind the burst and decide allow, review or deny before you charge, with one server-side call. | Varies |
 | **StrongLoop Weekly Node.js Review** | [↗](http://strongloop.com/strongblog/node-js-weekly-review-may-27-2014/) | At Kyndryl, we design, build, manage and modernize the mission-critical technology systems that the world depends on every day. | Varies |
 | **Subscribe to the Weekly Newsletter on Docker, CoreOS and Microservices** | [↗](http://news.containera.io/) | Subscribe to the Weekly Newsletter on Docker, CoreOS and Microservices | Varies |
 | **tajawal** | [↗](https://medium.com/tech-tajawal) | tajawal tech blog | Varies |
