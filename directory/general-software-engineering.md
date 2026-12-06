@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **265 newsletters**
+[← Back to the directory](../README.md) · **266 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -100,6 +100,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **How to launch on Hacker News: a Show HN playbook for first-time founders** | [↗](https://startupwiki.substack.com) | Everyone talks about launching on Product Hunt. Almost nobody talks about Hacker News, and that's... | Varies |
 | **How We Built the Real-Time Sync Layer for Team App Building** | [↗](https://fami-blog.hashnode.dev) | A Socket.IO server beside Next.js, a two-stage auth handshake, and the tabId envelope that stops a client applying its own echoes. | Varies |
 | **How we deliver voice only to people nearby in a 2D virtual office (SFU subscription permissions, not mixing)** | [↗](https://hotoriplace.hashnode.dev) | In our 2D virtual office, voice reaches only nearby people because the media server refuses to... | Varies |
+| **How we got three WordPress plugins translated into Croatian in one evening** | [↗](https://hiperlinkdigital.hashnode.dev) | We publish three free WordPress plugins: Hiperlink Security, Hiperlink HUB3 Barcode and Hiperlink... | Varies |
 | **I Asked the Same Question to 7 Local LLMs — Speed and Intelligence Didn't Line Up: DGX Spark Benchmarks** | [↗](https://veritastracto194617.substack.com) | Originally published on my Substack. I'm a Microsoft MVP based in Japan, writing in English about the... | Varies |
 | **I Audited My Trading Bot Using a Brier Score. It Had No Skill.** | [↗](https://stfarm.substack.com) | I Audited My Trading Bot Using a Brier Score. It Had No Skill. I ran a weather trading bot... | Varies |
 | **I Built a Filipino Cooking App That Recommends Food Based on the Weather** | [↗](https://justpres.hashnode.dev) | One question gets asked in Filipino households all the time: "Ano ang lulutuin natin?" Sometimes... | Varies |

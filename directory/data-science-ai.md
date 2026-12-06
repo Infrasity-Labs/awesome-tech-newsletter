@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **452 newsletters**
+[← Back to the directory](../README.md) · **453 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -190,6 +190,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Implications of generative AI: answer engines, AI learning by surveilling, more** | [↗](https://www.theatlantic.com/newsletters/archive/2022/12/why-the-rise-of-ai-is-the-most-important-story-of-the-year/672308/) | Robots were once considered capable only of unimaginative, routine work. Today they write articles and create award-winning art. | Varies |
 | **In 75 LLM trading papers, half deduct no trading costs** | [↗](https://blog.aperiodic.io/p/quant-reads-weekly-1-llm-trading-costs) | Quant reads weekly #1: half of 75 LLM trading papers deduct no trading costs, agents find signal in noise, and a fairer auto-deleveraging rule for perps. | Varies |
 | **InboxReads** | [↗](https://medium.com/inboxreads) | We share interesting newsletters in every topic you might be interested in. From startups and cryptocurrency to travel deals and new music. There’s a newsletter for every need in your life. | Varies |
+| **Inductive Logic Programming: Techniques and Applications (1994)** | [↗](http://www-ai.ijs.si/SasoDzeroski/ILPBook/?utm_campaign=Artificial%2BIntelligence%2BWeekly&utm_medium=email&utm_source=Artificial_Intelligence_Weekly_6) | Inductive Logic Programming: Techniques and Applications (1994) | Varies |
 | **Inside a network of AI-generated newsletters targeting "small town America"** | [↗](https://www.niemanlab.org/2025/01/inside-a-network-of-ai-generated-newsletters-targeting-small-town-america/) | Good Daily, which operates in 47 states and 355 towns and cities across the U.S., is run by one person. | Varies |
 | **Intrepidai** | [↗](https://intrepidai.substack.com) | Fueling robotics ambitions. Stories from intrepid developers. | Varies |
 | **Is Meta destroying its engineering organization?** | [↗](https://newsletter.pragmaticengineer.com/p/why-is-meta-destroying-its-engineering) | Leadership at the social media giant has been on an AI-fueled rampage through its engineering org. We report what’s happened | Varies |

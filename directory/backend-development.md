@@ -2,7 +2,7 @@
 
 Servers, APIs and databases, and the languages and frameworks behind them.
 
-[← Back to the directory](../README.md) · **221 newsletters**
+[← Back to the directory](../README.md) · **222 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -10,6 +10,7 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **'How to do great work' by Paul Graham mapped out** | [↗](https://substack.com) | A tech newsletter focused on api and software engineering. | Varies |
 | **5 SQL window-function traps that show up in data engineering interviews (with runnable DuckDB examples)** | [↗](https://itcraftsman.hashnode.dev) | Window functions are the most common SQL topic in data engineering interviews, and most candidates... | Varies |
 | **7 SQL checks I run before UAT sign-off (with queries you can copy)** | [↗](https://prachitparikh.substack.com) | The hour I trust least on any project is the one right before UAT sign-off. The testers have clicked... | Varies |
+| **9 Microservices Patterns Every Backend Engineer Must Articulate - Part 2** | [↗](https://kavita330286.substack.com) | From the 6 timeless distributed systems foundations to the 3 modern patterns dominating today’s... | Varies |
 | **[meteor-weekly] SQL Support, Giteor, New Pull Request Guideline and More** | [↗](http://meteorhacks.com/meteor-weekly-sql-support-giteor-pull-request-guidline.html) | [meteor-weekly] SQL Support, Giteor, New Pull Request Guideline and More | Varies |
 | **A Recipe for Auth Cookies in the Decoupled Front End and Back End Architecture** | [↗](https://nowaycodes.substack.com) | Code and life musings | Varies |
 | **Albert Wong** | [↗](https://medium.com/@atwong) | Read writing from Albert Wong on Medium. #eCommerce #Java #Database #k8s #Automation. Hobbies: #BoardGames #Comics #Skeet #VideoGames #Pinball #Magic #YelpElite #Travel #Candy | Varies |
