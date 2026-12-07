@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **266 newsletters**
+[← Back to the directory](../README.md) · **267 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -231,6 +231,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Thefridaydeploy** | [↗](https://thefridaydeploy.substack.com) | Description unavailable (Blocked by Cloudflare). | Varies |
 | **TheFutureParty** | [↗](https://duckduckgo.com/?q=!ducky+%22TheFutureParty%22+newsletter) | Modern take on business, culture, tech & more | Varies |
 | **TheFutureParty** | [↗](https://duckduckgo.com/?q=!ducky+"TheFutureParty"+newsletter) | Modern take on business, culture, tech & more | Varies |
+| **Thinking Machines' Inkling and Google's Gemma on two Ollama machines, behind one Supabase gateway** | [↗](https://mnemonicaai.substack.com) | oshepherd turns the Ollama servers on your own machines into one shared inference endpoint. Version... | Varies |
 | **Three checks that look like they passed, but validated nothing** | [↗](https://mediaforge-studio.hashnode.dev) | A pg_dump killed mid-pipe leaves a file that exits 0, passes gzip -t, and passes pg_restore -l. Measured, with the one check that catches it. | Varies |
 | **TLDR** | [↗](https://duckduckgo.com/?q=!ducky+%22TLDR%22+newsletter) | Byte sized news for techie folks | Varies |
 | **TLDR** | [↗](https://duckduckgo.com/?q=!ducky+"TLDR"+newsletter) | Byte sized news for techie folks | Varies |

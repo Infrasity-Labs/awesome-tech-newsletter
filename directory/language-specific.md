@@ -2,7 +2,7 @@
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.
 
-[← Back to the directory](../README.md) · **250 newsletters**
+[← Back to the directory](../README.md) · **252 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -63,6 +63,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **Engineering is more about people than tech** | [↗](https://newsletter.eng-leadership.com/p/engineering-is-more-about-people) | Spoiler: I assumed that I would just code all day and that's it. Well, I was very wrong! | Varies |
 | **Erik van de Ven** | [↗](https://medium.com/@erikvandeven) | Read writing from Erik van de Ven on Medium. Erik is a Senior SE with 15+ years of experience in programming and 8+ years in Python. He ranked the top 9% on Stack Overflow and is a Kaggle Expert. | Varies |
 | **Erik van de Ven** | [↗](https://erikvandeven.medium.com) | Read writing from Erik van de Ven on Medium. Erik is a Senior SE with 15+ years of experience in programming and 8+ years in Python. He ranked the top 9% on Stack Overflow and is a Kaggle Expert. | Varies |
+| **Exact Money in Rust: Ledger Diffs Without f64 (Measured vs Python)** | [↗](https://chaitanyabharathgopu.hashnode.dev) | By Chaitanya Bharath Gopu · IEEE Senior Member · ORCID 0009-0004-2511-3850 · Code:... | Varies |
 | **Excited about Pycast – Weekly Python Screencasts** | [↗](http://blog.amjith.com/pycast-python-screencasts) | Pycast - Weekly screencasts on Python and DataScience by Matt Harrison. Matt is bootstrapping pycast through kickstarter. I'm excited about it because I've attended Matt's tutorials and came away... | Varies |
 | **Extreme metabolism of snakes provides leads on how to regenerate human tissue** | [↗](https://www.nytimes.com/2020/05/12/science/pythons-metabolism-animals-digestion.html) | Extreme metabolism of snakes provides leads on how to regenerate human tissue | Varies |
 | **First issue of Swift Sandbox newsletter: Swift code, projects and playgrounds** | [↗](http://swiftsandbox.io) | Sunwin xây dựng không gian giải trí trực tuyến sôi động với đa dạng trò chơi hấp dẫn, thao tác nhanh chóng, giao diện tối ưu và trải nghiệm mượt mà mỗi ngày. | Varies |
@@ -240,6 +241,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **Trusted Value** | [↗](https://helitharupasinghe.hashnode.dev) | Always open to learning and working with any web technology. 🔥 | Varies |
 | **TypeScript Migrates to Go: What's Behind That 10x Performance Claim?** | [↗](https://www.architecture-weekly.com/p/typescript-migrates-to-go-whats-really) | JavaScript is slow!!! You could get that from the announcement with a 10x performance increase after migrating the TypeScript compiler to Go. The real story? Node.js works well at I/O but struggles with CPU-intensive tasks like compilation. Read more to learn in detail why and what you can learn from it for your systems design! | Varies |
 | **TypeScript Newsletter Form with Effect and ConvertKit** | [↗](https://www.sandromaglione.com/articles/how-to-implement-a-custom-newsletter-form-with-convertkit-and-effect) | Learn how to use Effect and Typescript to perform a request to subscribe a user to your newsletter on ConvertKit | Varies |
+| **Typo-tolerant search on Android without a search engine: character trigrams in Kotlin** | [↗](https://assistapp.hashnode.dev) | Originally published on AssistApp Engineering. People don't type search queries carefully. They type... | Varies |
 | **Vulnerability in sodiumoxide: generichash::Digest::eq always returns true** | [↗](https://www.reddit.com/r/rust/comments/dguqt3/vulnerability_in_sodiumoxide_generichashdigesteq/) | Vulnerability in sodiumoxide: generichash::Digest::eq always returns true | Varies |
 | **Wall-Safe Room Labels, Fixture-Tag Collision Avoidance, and Vector Door Geometry in pdf-lib (TypeScript)** | [↗](https://plancaliber.hashnode.dev) | Generating a CAD floor plan PDF with pdf-lib is easy on a single 24' × 18' open-concept studio. The... | Varies |
 | **We've hit 10,000 subscribers for PHP Weekly** | [↗](http://phpweekly.com/archive/2014-06-19.html) | Archive. June 19, 2014. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |

@@ -2,7 +2,7 @@
 
 Servers, APIs and databases, and the languages and frameworks behind them.
 
-[← Back to the directory](../README.md) · **222 newsletters**
+[← Back to the directory](../README.md) · **223 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -42,6 +42,7 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **Designing RSS and API Feeds So Price Drops Reach Readers in Minutes** | [↗](https://savlume.hashnode.dev) | Designing RSS and API Feeds So Price Drops Reach Readers in Minutes This is the third post... | Varies |
 | **DevScoop-Ruby: a concise and refined Ruby and Ruby on Rails newsletter** | [↗](http://ruby.devscoop.fr/) | DevScoop-Ruby: a concise and refined Ruby and Ruby on Rails newsletter | Varies |
 | **Django ORM & PostgreSQL Indexing: Benchmarking B-Tree, Composite, and GIN Indexes** | [↗](https://elijahilnero.hashnode.dev) | A deep dive comparing execution plans and performance benchmarks on 100k rows using Django 6.1 and PostgreSQL 18. | Varies |
+| **Django Task Management System \| Rasel Ahammed** | [↗](https://raselahammed.hashnode.dev) | Building a Task Management Web Application with Django Managing tasks effectively is... | Varies |
 | **Djangoweek.ly - a weekly Django newsletter** | [↗](http://djangoweek.ly) | Djangoweek.ly - a weekly Django newsletter | Varies |
 | **DN Tech** | [↗](https://medium.com/@wdn0612) | Read writing from DN Tech on Medium. Backend Software Engineer who shares about my daily work bits | Varies |
 | **Engineering At Scale** | [↗](https://engineeringatscale.substack.com) | Weekly column simplifying databases, system design, architecture, and engineering careers with easy explanations, valuable insights, and expert advice. | Varies |
