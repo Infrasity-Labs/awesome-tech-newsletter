@@ -36,16 +36,16 @@
 
 | Category | Newsletters | New | |
 |:--|--:|--:|:--|
-| [General Software Engineering](#general-software-engineering) | **267** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/general-software-engineering-dark.svg">   <img alt="267 newsletters" src="./.github/assets/bars/general-software-engineering-light.svg"> </picture> |
-| [Backend Development](#backend-development) | **223** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/backend-development-dark.svg">   <img alt="223 newsletters" src="./.github/assets/bars/backend-development-light.svg"> </picture> |
+| [General Software Engineering](#general-software-engineering) | **268** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/general-software-engineering-dark.svg">   <img alt="268 newsletters" src="./.github/assets/bars/general-software-engineering-light.svg"> </picture> |
+| [Backend Development](#backend-development) | **225** | +2 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/backend-development-dark.svg">   <img alt="225 newsletters" src="./.github/assets/bars/backend-development-light.svg"> </picture> |
 | [System Design & Architecture](#system-design--architecture) | **76** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/system-design-architecture-dark.svg">   <img alt="76 newsletters" src="./.github/assets/bars/system-design-architecture-light.svg"> </picture> |
-| [Language Specific](#language-specific) | **252** | +2 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/language-specific-dark.svg">   <img alt="252 newsletters" src="./.github/assets/bars/language-specific-light.svg"> </picture> |
+| [Language Specific](#language-specific) | **253** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/language-specific-dark.svg">   <img alt="253 newsletters" src="./.github/assets/bars/language-specific-light.svg"> </picture> |
 | [DevOps & Cloud](#devops--cloud) | **214** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/devops-cloud-dark.svg">   <img alt="214 newsletters" src="./.github/assets/bars/devops-cloud-light.svg"> </picture> |
 | [GTM](#gtm) | **126** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/gtm-dark.svg">   <img alt="126 newsletters" src="./.github/assets/bars/gtm-light.svg"> </picture> |
 | [Developer Marketing](#developer-marketing) | **41** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/developer-marketing-dark.svg">   <img alt="41 newsletters" src="./.github/assets/bars/developer-marketing-light.svg"> </picture> |
 | [Technical Content Marketing](#technical-content-marketing) | **7** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/technical-content-marketing-dark.svg">   <img alt="7 newsletters" src="./.github/assets/bars/technical-content-marketing-light.svg"> </picture> |
 | [Frontend Development](#frontend-development) | **280** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/frontend-development-dark.svg">   <img alt="280 newsletters" src="./.github/assets/bars/frontend-development-light.svg"> </picture> |
-| [Data Science & AI](#data-science--ai) | **453** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/data-science-ai-dark.svg">   <img alt="453 newsletters" src="./.github/assets/bars/data-science-ai-light.svg"> </picture> |
+| [Data Science & AI](#data-science--ai) | **456** | +3 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/data-science-ai-dark.svg">   <img alt="456 newsletters" src="./.github/assets/bars/data-science-ai-light.svg"> </picture> |
 
 <sub>Bars share one scale. Each category links to its full list.</sub>
 
@@ -61,11 +61,11 @@
 ## General Software Engineering
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.<br>
-<sub><b>267</b> newsletters · <b>1</b> new since the last run · <a href="directory/general-software-engineering.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>268</b> newsletters · <b>1</b> new since the last run · <a href="directory/general-software-engineering.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Thinking Machines' Inkling and Google's Gemma on two Ollama machines, behind one Supabase gateway** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://mnemonicaai.substack.com) | oshepherd turns the Ollama servers on your own machines into one shared inference endpoint. Version... | Varies |
+| **Quantum Wen Save: testing a Solana program like a skeptic, from 7/7 to 43 checks in four days** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://wen-cat.hashnode.dev) | Why this exists Three things happened within days in early December 2026: December 2–3.... | Varies |
 | **3AM Files: Merged Before Coffee** | [↗](https://honeykiran.substack.com) | Hypothetical Tuesday. None of this happened — which is exactly why it keeps happening. Nothing... | Varies |
 | **A 7M-Param Model Just Beat GPT on ARC. Now What?** | [↗](https://interestingengineering.substack.com) | Samsung's tiny recursive model outscored frontier LLMs on ARC-AGI while GitHub's minimind hit 57k stars. What this means for builders. | Varies |
 | **A Case for Monolith** | [↗](https://charlesfonseca.substack.com) | I write because I can't stop. Systems, Programming, Database, Cloud. | Varies |
@@ -94,29 +94,30 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 
 </details>
 
-**[View all 267 newsletters in General Software Engineering →](directory/general-software-engineering.md)**
+**[View all 268 newsletters in General Software Engineering →](directory/general-software-engineering.md)**
 
 ## Backend Development
 
 Servers, APIs and databases, and the languages and frameworks behind them.<br>
-<sub><b>223</b> newsletters · <b>1</b> new since the last run · <a href="directory/backend-development.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>225</b> newsletters · <b>2</b> new since the last run · <a href="directory/backend-development.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Django Task Management System \| Rasel Ahammed** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://raselahammed.hashnode.dev) | Building a Task Management Web Application with Django Managing tasks effectively is... | Varies |
+| **Design a Distributed Cache: Consistent Hashing, Eviction and Hot Keys** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://scaledojo-engineering.hashnode.dev) | Every database has a ceiling. Once reads climb past what it can serve, you put a cache in front of... | Varies |
+| **The Hidden Cost of BigQuery: Why Query Design Matters More Than Compute** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://mamakarjetti.hashnode.dev) | Understanding how data scanned, execution strategies, and SQL design influence performance and... | Varies |
 | **Albert Wong** | [↗](https://medium.com/@atwong) | Read writing from Albert Wong on Medium. #eCommerce #Java #Database #k8s #Automation. Hobbies: #BoardGames #Comics #Skeet #VideoGames #Pinball #Magic #YelpElite #Travel #Candy | Varies |
 | **Albert Wong** | [↗](https://atwong.medium.com) | Read writing from Albert Wong on Medium. #eCommerce #Java #Database #k8s #Automation. Hobbies: #BoardGames #Comics #Skeet #VideoGames #Pinball #Magic #YelpElite #Travel #Candy | Varies |
 | **API Complexity Is a Lie** | [↗](https://apichangelog.substack.com) | Curated API moves. Unfiltered expert takes. | Varies |
 | **API Developer Weekly** | [↗](https://apideveloperweekly.com/) | A newsletter dedicated to the business, design, development, and deployment of APIs. | Weekly |
 | **APIs All the Way Down** | [↗](https://notboring.substack.com) | Tech strategy, analysis, and philosophy, but not boring. | Varies |
 | **Boris Savic** | [↗](https://medium.com/@zitko) | Read writing from Boris Savic on Medium. A software engineer, technology enthusiast but most of all just another human being | Varies |
-| **Chamath Palihapitiya Newsletter** | [↗](https://chamath.substack.com) | Chamath Palihapitiya Newsletter is a tech newsletter from Chamath Palihapitiya covering tech trends, investing, policy, news for technology professionals, founders, builders, product teams, developers, and tech-curious readers. | Ad-hoc |
 
 <details>
 <summary><b>Show 12 more</b></summary>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
+| **Chamath Palihapitiya Newsletter** | [↗](https://chamath.substack.com) | Chamath Palihapitiya Newsletter is a tech newsletter from Chamath Palihapitiya covering tech trends, investing, policy, news for technology professionals, founders, builders, product teams, developers, and tech-curious readers. | Ad-hoc |
 | **Cross Platform Media API Newsletter** | [↗](http://www.medianews.me/) | Audio, video and realtime communications for apps and web platforms. | Varies |
 | **Daily Golang #10** | [↗](https://kovalevsky.io/daily-golang-newsletter-issue-10/) | Daily Golang #10 | Varies |
 | **Daily Golang #8** | [↗](https://kovalevsky.io/daily-golang-newsletter-issue-8/) | Daily Golang #8 | Varies |
@@ -126,13 +127,12 @@ Servers, APIs and databases, and the languages and frameworks behind them.<br>
 | **Data warehouse is the new back end** | [↗](https://pchase.substack.com) | Infrastructure and surfing | Varies |
 | **Database Weekly: May 7, 2021** | [↗](https://dbweekly.com/issues/353) | DB Weekly — Issue #353 | Varies |
 | **DB Weekly** | [↗](https://dbweekly.com/) | A weekly round-up of database technology news and articles covering new developments. | Weekly |
+| **Django Task Management System \| Rasel Ahammed** | [↗](https://raselahammed.hashnode.dev) | Building a Task Management Web Application with Django Managing tasks effectively is... | Varies |
 | **Djangoweek.ly - a weekly Django newsletter** | [↗](http://djangoweek.ly) | Djangoweek.ly - a weekly Django newsletter | Varies |
-| **DN Tech** | [↗](https://medium.com/@wdn0612) | Read writing from DN Tech on Medium. Backend Software Engineer who shares about my daily work bits | Varies |
-| **Engineering At Scale** | [↗](https://engineeringatscale.substack.com) | Weekly column simplifying databases, system design, architecture, and engineering careers with easy explanations, valuable insights, and expert advice. | Varies |
 
 </details>
 
-**[View all 223 newsletters in Backend Development →](directory/backend-development.md)**
+**[View all 225 newsletters in Backend Development →](directory/backend-development.md)**
 
 ## System Design & Architecture
 
@@ -175,25 +175,24 @@ Distributed systems, scalability and software architecture, from first principle
 ## Language Specific
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.<br>
-<sub><b>252</b> newsletters · <b>2</b> new since the last run · <a href="directory/language-specific.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>253</b> newsletters · <b>1</b> new since the last run · <a href="directory/language-specific.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Exact Money in Rust: Ledger Diffs Without f64 (Measured vs Python)** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://chaitanyabharathgopu.hashnode.dev) | By Chaitanya Bharath Gopu · IEEE Senior Member · ORCID 0009-0004-2511-3850 · Code:... | Varies |
-| **Typo-tolerant search on Android without a search engine: character trigrams in Kotlin** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://assistapp.hashnode.dev) | Originally published on AssistApp Engineering. People don't type search queries carefully. They type... | Varies |
+| **Laravel Rust, Laravel Go and Agent Kit: is Laravel PHP still the best choice for AI products?** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://mrrizwanali.hashnode.dev) | In the first week of December 2026, Laravel had its biggest week in years. On December 1 it launched... | Varies |
 | **1 Year of Fatbobman's Swift Weekly** | [↗](https://fatbobman.com/en/weekly/issue-052/) | Reflecting on one year of publishing Fatbobman's Swift Weekly with focus on learning and sharing. This issue also features Swift Package Index interview, SwiftLee blog growth journey, VoiceOver and Voice Control optimization, and SwiftUI Translation framework â curated by Fatbobman's Swift Weekly. | Varies |
 | **404trends** | [↗](https://404trends.beehiiv.com) | Weekly dose of the hottest trends backed by data and actionable insights. Join the 404trends community of impatient entrepreneurs, game changers, indie hackers and everyone who thinks of "Page Not Found" as a challenge | Varies |
 | **40th Issue of PHP Weekly** | [↗](http://phpweekly.com/archive/2014-01-23.html) | Archive. January 23, 2014. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
 | **A curated list of iOS/swift newsletters** | [↗](https://meetnucleus.com/topics/ios-newsletters-a1eeb8858b805d8584b358beab34bc32) | Short term financing makes it possible to acquire highly sought-after domains without the strain of upfront costs. Find your domain name today. | Varies |
 | **A First Look at Reactive Cocoa 3.0** | [↗](http://blog.scottlogic.com/2015/04/24/first-look-reactive-cocoa-3.html?utm_campaign=iOS_Dev_Weekly_Issue_195&utm_medium=email&utm_source=iOS%2BDev%2BWeekly) | This blog post takes a look at the new ReactiveCocoa 3.0 swift interface, which introduces generics, a pipe-forward operator and an interesting use of curried functions. | Varies |
 | **Aaron 0928** | [↗](https://medium.com/@Aaron0928) | Read writing from Aaron 0928 on Medium. A software engineer who has been working for 8 years, worked for google, facebook, and likes to study all kinds of technology. | Varies |
+| **Abinash** | [↗](https://nocoffeecraft.substack.com) | Building for people. | Varies |
 
 <details>
 <summary><b>Show 12 more</b></summary>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Abinash** | [↗](https://nocoffeecraft.substack.com) | Building for people. | Varies |
 | **Adam Jacob** | [↗](https://medium.com/@adamhjk) | Read writing from Adam Jacob on Medium. Former CTO at Chef, Open Source nerd, Sustainable Free and Open Source Communities advocate. | Varies |
 | **Ahmed Besbes** | [↗](https://medium.com/@ahmedbesbes) | Read writing from Ahmed Besbes on Medium. Medium Top Writer (+2M views) \| I write about python and productionizing ML code into scalable apps. Exclusive content here: https://thetechbuffet.substack.com/ | Varies |
 | **All Things TypeScript Newsletter – Issue #4** | [↗](https://allthingstypescript.dev/issues/all-things-typescript-newsletter-issue-4-1095551) | Good morning and welcome to another issue of All Things Typescript. | Varies |
@@ -205,10 +204,11 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **Awesome Python** | [↗](https://duckduckgo.com/?q=!ducky+%22Awesome+Python%22+newsletter) | The most popular Python news, articles and packages | Varies |
 | **Awesome Python** | [↗](https://duckduckgo.com/?q=!ducky+"Awesome+Python"+newsletter) | The most popular Python news, articles and packages | Varies |
 | **bardonadam** | [↗](https://medium.com/@bardonadam) | Read writing from bardonadam on Medium. | Varies |
+| **Benjamin Cane** | [↗](https://medium.com/@madflojo) | Read writing from Benjamin Cane on Medium. Builder of payments systems & open-source contributor. Writing mostly micro-posts on Medium. Follow on LinkedIn: https://www.linkedin.com/in/bencane | Varies |
 
 </details>
 
-**[View all 252 newsletters in Language Specific →](directory/language-specific.md)**
+**[View all 253 newsletters in Language Specific →](directory/language-specific.md)**
 
 ## DevOps & Cloud
 
@@ -382,24 +382,27 @@ Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser 
 ## Data Science & AI
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.<br>
-<sub><b>453</b> newsletters · <a href="directory/data-science-ai.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>456</b> newsletters · <b>3</b> new since the last run · <a href="directory/data-science-ai.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
+| **Geoffrey Hinton History (2026): From Godfather of AI to Nobel Laureate** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://jespublications.substack.com) | Originally published on Taskade Blog. Geoffrey Hinton is the British-Canadian computer scientist... | Varies |
+| **How to Make Your AI Know Baseball: Upgrade the Model or Feed It Data via MCP? Time and Cost Compared** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://ondutylabs.hashnode.dev) | Ask Claude Sonnet 5.5 how many home runs Aaron Judge hit in 2022 and it answers 62. That's correct.... | Varies |
+| **Which websites does AI search quote for your business? How to find them** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://313automations-blog.hashnode.dev) | When someone asks ChatGPT, Perplexity or Google's AI Mode for "the best [service] in [city]", an... | Varies |
 | **A memory limit shouldn't be an invitation** | [↗](https://nia1503032.substack.com) | A PHP flaw turns a sensible ceiling into an attacker's trigger. Any AI assistant offering to help with the settings needs to understand why. | Varies |
 | **A Secure Azure Landing Zone for AI Workloads** | [↗](https://gisli78.substack.com) | Before the first model call, I lock down the platform: Azure AI Foundry (AIServices) behind a private... | Varies |
 | **ActiveWizards — AI & ML for startups** | [↗](https://medium.com/activewizards-machine-learning-company) | Helping organizations to implement AI, engineering and data science initiatives | Varies |
 | **Adam Geitgey** | [↗](https://medium.com/@ageitgey) | Read writing from Adam Geitgey on Medium. Interested in computers and machine learning. Likes to write about it. | Varies |
 | **Adamtornhill** | [↗](https://adamtornhill.substack.com) | Description unavailable (Blocked by Cloudflare). | Varies |
-| **Addyo** | [↗](https://addyo.substack.com) | Addy Osmani's newsletter on elevating your effectiveness. Join his community of 600,000 readers across social media. | Varies |
-| **AgentWallex: Content Day (Articles going live)** | [↗](https://agentwallex.hashnode.dev) | The $65M Question: Why AI Agents Shouldn't Hold Private Keys Two weeks. $65M in funding.... | Varies |
-| **Ahmed Fessi** | [↗](https://medium.com/@AhmedF) | Read writing from Ahmed Fessi on Medium. Author \| FinTech Chief Information Officer \| Data & Digital Leader \| Enterprise Architect \| https://www.linkedin.com/in/ahmedfessi/ | Varies |
 
 <details>
 <summary><b>Show 12 more</b></summary>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
+| **Addyo** | [↗](https://addyo.substack.com) | Addy Osmani's newsletter on elevating your effectiveness. Join his community of 600,000 readers across social media. | Varies |
+| **AgentWallex: Content Day (Articles going live)** | [↗](https://agentwallex.hashnode.dev) | The $65M Question: Why AI Agents Shouldn't Hold Private Keys Two weeks. $65M in funding.... | Varies |
+| **Ahmed Fessi** | [↗](https://medium.com/@AhmedF) | Read writing from Ahmed Fessi on Medium. Author \| FinTech Chief Information Officer \| Data & Digital Leader \| Enterprise Architect \| https://www.linkedin.com/in/ahmedfessi/ | Varies |
 | **AI & Marketing with Annika Helendi** | [↗](https://annikahelendi.substack.com) | Rooting for the underdog. I want small teams to do big things and win. Join me in replacing AI overwhelm with AI advantage - https://www.aimarketingmasters.com/ | Varies |
 | **AI Agent Circuit Breakers** | [↗](https://agenticmotion.hashnode.dev) | AI Agent Circuit Breakers You deploy your shiny new autonomous research agent on Friday... | Varies |
 | **AI Coding Digest** | [↗](https://jellyfish.co/blog/ai-coding-digest-may-23-2025/) | This week in Jellyfish's AI Coding Digest, we're covering updates from Microsoft Build, Google I/O and much more. | Varies |
@@ -409,13 +412,10 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **AI Weekly 12 Jan 2018** | [↗](https://www.facebook.com/aiweeklynews/photos/a.543424732667101.1073741828.537875713222003/585592695116971/?type=3) | Hi! Looks like we are back on track with AI News. This week you can read about turning design mockups directly into code and how Google implemented continuous low-power music recognition in Pixel 2.... | Varies |
 | **AI Weekly 22 Dec 2017** | [↗](https://www.facebook.com/aiweeklynews/photos/a.543424732667101.1073741828.537875713222003/575946442748263/?type=3) | Hi, new week and new AI weekly goes straight to you. This week brought us couple summaries of ending 2017 and it turns out that... this was great year in AI! Enjoy your weekend reading summaries and... | Varies |
 | **AI-Aggregated Newsletter from 50 Sources** | [↗](https://www.neuraltimes.org/newsletter) | TONGKATWIN bekerja sama dengan Neural Times sebagai agen Slot777 terpercaya yang menawarkan kemudahan penarikan dana hari ini melalui system aman dan professional. | Varies |
-| **AIFeed (A GPT-3 augmented content generator)** | [↗](https://aifeed.substack.com) | Viral articles generated purely by AI | Varies |
-| **Alvin** | [↗](https://medium.com/alvin-ai) | Alvin provides a range of tools that help you cut cloud costs, reduce complexity, and produce the high quality data you need to power complex AI and analytics use cases. | Varies |
-| **Amanjain** | [↗](https://amanjain.substack.com) | Description unavailable (Blocked by Cloudflare). | Varies |
 
 </details>
 
-**[View all 453 newsletters in Data Science & AI →](directory/data-science-ai.md)**
+**[View all 456 newsletters in Data Science & AI →](directory/data-science-ai.md)**
 
 <!-- DIRECTORY:END -->
 

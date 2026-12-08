@@ -2,7 +2,7 @@
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.
 
-[← Back to the directory](../README.md) · **252 newsletters**
+[← Back to the directory](../README.md) · **253 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -109,6 +109,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **Kiki Codes** | [↗](https://medium.com/kiki-codes) | Learning to Code in Public | Varies |
 | **Kiểm thực thể thương hiệu bằng JSON-LD và llms.txt: script Python khoảng 60 dòng** | [↗](https://manhdigital68.hashnode.dev) | Lần gần nhất mình rà một website dịch vụ nhỏ, cùng một doanh nghiệp mà trang chủ có ba phiên bản:... | Varies |
 | **Kotlin Digest: Best Reads of 2015** | [↗](http://blog.jetbrains.com/kotlin/2016/01/kotlin-digest-2015/) | Kotlin's adoption significantly increased in 2015, and we are especially grateful to our early adopters, who not only used Kotlin, but shared their experiences through different mediums. We'd like to | Varies |
+| **Laravel Rust, Laravel Go and Agent Kit: is Laravel PHP still the best choice for AI products?** | [↗](https://mrrizwanali.hashnode.dev) | In the first week of December 2026, Laravel had its biggest week in years. On December 1 it launched... | Varies |
 | **Latest PHP Weekly** | [↗](http://phpweekly.com/archive/2013-12-05.html) | Archive. December 5, 2013. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
 | **Latest PHP Weekly just out** | [↗](http://phpweekly.com/archive/2014-08-07.html) | Archive. August 7, 2014. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
 | **Latest PHP Weekly out** | [↗](http://phpweekly.com/archive/2014-06-05.html) | Archive. June 5, 2014. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |

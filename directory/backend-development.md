@@ -2,7 +2,7 @@
 
 Servers, APIs and databases, and the languages and frameworks behind them.
 
-[← Back to the directory](../README.md) · **223 newsletters**
+[← Back to the directory](../README.md) · **225 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -39,6 +39,7 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **DB Weekly** | [↗](https://dbweekly.com/) | A weekly round-up of database technology news and articles covering new developments. | Weekly |
 | **DeepSeek's API Was Partly Down for 4h52m. It's Refunding a Week of Spend as Credit** | [↗](https://chinaaidispatch.substack.com) | DeepSeek's V4 Pro and V4.1 Flash APIs were partially down for 4h52m on October 15. API accounts get their Oct 8-14 spend back as credit. What it covers. | Varies |
 | **Defensive Tool API Design: Building Interfaces AI Agents Can’t Abuse** | [↗](https://deeper-in-tech.hashnode.dev) | As a freelance technical consultant, I get brought into client codebases when things start blowing... | Varies |
+| **Design a Distributed Cache: Consistent Hashing, Eviction and Hot Keys** | [↗](https://scaledojo-engineering.hashnode.dev) | Every database has a ceiling. Once reads climb past what it can serve, you put a cache in front of... | Varies |
 | **Designing RSS and API Feeds So Price Drops Reach Readers in Minutes** | [↗](https://savlume.hashnode.dev) | Designing RSS and API Feeds So Price Drops Reach Readers in Minutes This is the third post... | Varies |
 | **DevScoop-Ruby: a concise and refined Ruby and Ruby on Rails newsletter** | [↗](http://ruby.devscoop.fr/) | DevScoop-Ruby: a concise and refined Ruby and Ruby on Rails newsletter | Varies |
 | **Django ORM & PostgreSQL Indexing: Benchmarking B-Tree, Composite, and GIN Indexes** | [↗](https://elijahilnero.hashnode.dev) | A deep dive comparing execution plans and performance benchmarks on 100k rows using Django 6.1 and PostgreSQL 18. | Varies |
@@ -209,6 +210,7 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **Text to speech API speed test: Speakvora vs Amazon Polly vs Google (November 2026)** | [↗](https://speakvora.hashnode.dev) | Disclosure: I run Speakvora. This is our own test, run from one MacBook with the same code for every... | Varies |
 | **The complete roadmap for back end engineering** | [↗](https://levelupsoftwareengineering.substack.com) | Join 30,000+ engineers learning how to level up in their career. Everything you need to grow to senior engineer, tech lead and beyond in tech skills, communication, and leadership. | Varies |
 | **The Google Indexing API: what it's for, its quotas, and a working Python client** | [↗](https://indexerpal.hashnode.dev) | The Indexing API is limited to job postings and livestream pages, with 200 publish requests a day by default. Here's how to call it correctly and what to use for every other page. | Varies |
+| **The Hidden Cost of BigQuery: Why Query Design Matters More Than Compute** | [↗](https://mamakarjetti.hashnode.dev) | Understanding how data scanned, execution strategies, and SQL design influence performance and... | Varies |
 | **The Microservices Way – Weekly Microserivces Newsletter** | [↗](https://www.getrevue.co/profile/microservices) | The Microservices Way – Weekly Microserivces Newsletter | Varies |
 | **The Revival of Great SQL Ideas** | [↗](https://winand.at/newsletter/2018-12/consistency-cloud-jit) | More NoSQL systems picking up SQL ideas, innovative cloud solutions, Just In Time (JIT) compilation | Varies |
 | **Three Supabase RLS settings worth checking before launch** | [↗](https://nightshiftscan.hashnode.dev) | Three database settings are worth checking in a Supabase project. Here is what each one means and a... | Varies |

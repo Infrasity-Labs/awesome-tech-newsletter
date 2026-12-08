@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **453 newsletters**
+[← Back to the directory](../README.md) · **456 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -139,6 +139,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Generating Axios-Style Newsletters with AI and Natural Language Processing** | [↗](https://chimerais.com/ai-nlp-smart-brevity) | Generating Axios-Style Newsletters with AI and Natural Language Processing | Varies |
 | **Generative AI Sparks Talk of Profit, Not Fun from Tech Companies** | [↗](https://www.bloomberg.com/news/newsletters/2023-10-27/generative-ai-sparks-talk-of-profit-not-fun-from-tech-companies) | Generative AI Sparks Talk of Profit, Not Fun from Tech Companies | Varies |
 | **Geoffrey Angus** | [↗](https://geoffreyangus.beehiiv.com) | A blog about AI infrastructure, most likely. | Varies |
+| **Geoffrey Hinton History (2026): From Godfather of AI to Nobel Laureate** | [↗](https://jespublications.substack.com) | Originally published on Taskade Blog. Geoffrey Hinton is the British-Canadian computer scientist... | Varies |
 | **Golang1** | [↗](https://golang1.substack.com) | Golang Libraries, Apps and Tutorials | Varies |
 | **Google Cloud: Machine learning for everyone** | [↗](https://cloud.google.com/products/machine-learning/?utm_source=newsletter&utm_medium=email&utm_campaign=2016-April-GCP-newsletter-en) | Easy-to-use scalable AI offerings including Gemini Enterprise Agent Platform, video and image analysis, speech recognition, and vision AI. | Varies |
 | **Google’s Big Generative AI Experiment Is a Test for Humanity** | [↗](https://www.bloomberg.com/news/newsletters/2023-05-12/google-s-googl-big-generative-ai-experiment-is-a-test-for-humanity) | Google’s Big Generative AI Experiment Is a Test for Humanity | Varies |
@@ -174,6 +175,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **How to Create a Newsletter Aggregator with React and AI Agents** | [↗](https://tympanus.net/codrops/2024/11/04/how-to-create-an-ai-powered-newsletter-aggregator-with-react-and-ai-agents/) | Get started with AI agents in this practical tutorial and learn to build an AI-powered newsletter aggregator using React and KaibanJS. | Varies |
 | **How to explain DevOps to non-tech people** | [↗](https://ashpatel.substack.com) | Practical advice for designing your SRE team and functions | Varies |
 | **How to Increase Newsletter Engagement?** | [↗](https://generativeai.net/newsletter) | Stay ahead of the curve with our newsletter on the latest in Generative AI - news, ideas, and future tech, with direct links to read more. Don't miss out on the cutting-edge advancements in AI. Subscribe now! 📱💻 | Varies |
+| **How to Make Your AI Know Baseball: Upgrade the Model or Feed It Data via MCP? Time and Cost Compared** | [↗](https://ondutylabs.hashnode.dev) | Ask Claude Sonnet 5.5 how many home runs Aaron Judge hit in 2022 and it answers 62. That's correct.... | Varies |
 | **How to Verify AI Agent Work: State Machines, Approval Gates, and Least-Privilege Access** | [↗](https://ctrotech.substack.com) | Six patterns for verifying AI agent work in production, drawn from the July 2026 incidents: state machines, orchestration-layer approval gates, least-privilege MCP, sandboxing, test-first workflows, and verifying against sources of truth. | Varies |
 | **How we keep AI chatbots inside Safari on a teen's iPhone (without a VPN or MDM)** | [↗](https://teencue.hashnode.dev) | Most teens now talk to AI chatbots every day. Pew Research found in early 2026 that about 64% of US... | Varies |
 | **How We Use NLP to Create Article Summaries for Our Newsletter** | [↗](https://thetechonomics.com/2020/06/03/how-we-use-nlp-to-create-article-summaries-for-our-newsletter/) | How We Use NLP to Create Article Summaries for Our Newsletter | Varies |
@@ -448,6 +450,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Whatever, Jamie** | [↗](https://buttondown.email/whatever_jamie) | Pulling himself away from opensource to do something creative for once, this is the newsletter in which Jamie talks about Whatever. From news, to ideas, to hopes, to memories, anything goes. He said he'll try to be entertaining, and if nothing else, every issue comes with a cartoon, so you can't lose. | Varies |
 | **When Fine-Tuning Stops Working: The Architecture Lesson That Took Our Healthcare AI From 60% to 92% Recall** | [↗](https://tech4biz-solutions.hashnode.dev) | We had a healthcare claims platform stuck at 45% recall on medical coding. Not 45% on a benchmark.... | Varies |
 | **When should software engineers start retraining for other jobs?** | [↗](https://ealpha.substack.com) | How I apply professional engineering methodologies to trading and investing. | Varies |
+| **Which websites does AI search quote for your business? How to find them** | [↗](https://313automations-blog.hashnode.dev) | When someone asks ChatGPT, Perplexity or Google's AI Mode for "the best [service] in [city]", an... | Varies |
 | **Who Ate My Cookies? “Do Not Track” Legislation Will Hit Mid-Market Hardest** | [↗](http://www.adotas.com/2012/06/who-ate-my-cookies-do-not-track-legislation-will-hit-mid-market-hardest/) | Who Ate My Cookies? “Do Not Track” Legislation Will Hit Mid-Market Hardest | Varies |
 | **Why AI Agents Shouldn’t Calculate Bazi Charts From Memory** | [↗](https://openfate.hashnode.dev) | A calculation-first MCP server for Four Pillars, True Solar Time, and auditable chart data Large... | Varies |
 | **Why Continuous Batching Made My LLM Inference Engine Slower** | [↗](https://pujun-ml-sys-blogs.hashnode.dev) | I had been adding optimizations to mini-vllm-rs, my Rust LLM inference engine for macOS, including... | Varies |

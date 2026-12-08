@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **267 newsletters**
+[← Back to the directory](../README.md) · **268 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -161,6 +161,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Pointer** | [↗](https://www.pointer.io/) | A reading club for software developers focusing on engineering leadership and best practices. | Bi-weekly |
 | **Printing Bangla receipts on a cheap thermal printer straight from the browser** | [↗](https://tukri.hashnode.dev) | Tukri is a point-of-sale app for small shops in Bangladesh. Shopkeepers asked for receipts to come... | Varies |
 | **Putting a Live Interpreter Inside Any Meeting App: Lessons from Routing Translated Speech on macOS and Windows** | [↗](https://parley.hashnode.dev) | I built Parley, a desktop live interpreter, because I join a lot of international meetings and my... | Varies |
+| **Quantum Wen Save: testing a Solana program like a skeptic, from 7/7 to 43 checks in four days** | [↗](https://wen-cat.hashnode.dev) | Why this exists Three things happened within days in early December 2026: December 2–3.... | Varies |
 | **Rasul's Newsletter** | [↗](https://buttondown.email/rasulkireev) | I'll do my best to provide valuable content, including weekly updates on new posts, notes, and projects, as well as interesting links and discoveries. | Varies |
 | **Reading static verification evidence: three exit codes, three review decisions** | [↗](https://zofengineering.hashnode.dev) | A passing command is useful evidence only when its meaning is clear. A static checker can complete... | Varies |
 | **Recomendo** | [↗](https://duckduckgo.com/?q=!ducky+%22Recomendo%22+newsletter) | 6 brief recommendations of cool stuff | Varies |
