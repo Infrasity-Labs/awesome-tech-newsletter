@@ -2,7 +2,7 @@
 
 Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 
-[← Back to the directory](../README.md) · **214 newsletters**
+[← Back to the directory](../README.md) · **216 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -96,6 +96,7 @@ Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 | **I Built a Free AWS Cloud Practitioner (CLF-C02) Exam Simulator: 2,000 Questions, Timed Mocks and an AI Proctor** | [↗](https://shubham-works.hashnode.dev) | TL;DR: CloudPrep is a free practice simulator for the AWS Certified Cloud Practitioner (CLF-C02)... | Varies |
 | **I Built a Private Software Registry, and Four Different Tools Now Publish to It** | [↗](https://vivianokose.hashnode.dev) | Standing up Sonatype Nexus on AWS and publishing Java, Node, Python, and Docker artifacts through one private registry. | Varies |
 | **I built my ideal daily Python newsletter with AWS and Python** | [↗](https://cloudconsultant.dev/building-an-automated-email-newsletter-with-aws-and-python/) | I built my ideal daily Python newsletter with AWS and Python | Varies |
+| **I couldn’t find a cloud newsletter like I wanted so I made my own – cloud.weekly** | [↗](https://0xbanana.com/cloud.weekly/001/) | I couldn’t find a cloud newsletter like I wanted so I made my own – cloud.weekly | Varies |
 | **I open-sourced 410 AWS agent skills. Every one ships its test scores.** | [↗](https://jhkchan.substack.com) | 410 AWS CloudOps agent skills where quality is committed, not claimed: per-skill eval scorecards, signed USF v1 manifests, and a zero-findings OWASP AST10 sweep. | Varies |
 | **I've made an AWS Security Digest newsletter (weekly)** | [↗](https://share.mailbrew.com/zoph/aws-security-digest-HrkhwqNrwBBk) | I've made an AWS Security Digest newsletter (weekly) | Varies |
 | **IaC Insights** | [↗](https://masterpoint.beehiiv.com) | IaC Insights is a newsletter by Matt Gowie and the Masterpoint team focused on delivering actionable advice and best practices in the Infrastructure as Code ecosystem. | Varies |
@@ -114,6 +115,7 @@ Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 | **Kubernetes readiness and liveness probes: what they actually protect you from** | [↗](https://amitshuklabag.hashnode.dev) | Two checks that look almost identical in the YAML and do completely different jobs. | Varies |
 | **KubeWeekly** | [↗](https://www.cncf.io/kubeweekly/) | A weekly newsletter of all things Kubernetes, from the CNCF. | Weekly |
 | **Lars Fronius** | [↗](https://medium.com/@larsfronius) | Read writing from Lars Fronius on Medium. Freelance Cloud Consultant (AWS) and DevOps-/Go Software Engineer. Formerly @codeship, @jimdo. | Varies |
+| **Latest Cloud News: GitHub Satellite, Hacker Bounty, New Azure Datacenters And+** | [↗](https://build5nines.com/build5nines-weekly-may-11-2020/) | Latest Cloud News: GitHub Satellite, Hacker Bounty, New Azure Datacenters And+ | Varies |
 | **Launch HN: Rise Reforming (YC S26) – Turning Waste Gases into Valuable Chemicals** | [↗](https://www.rise-reforming.com) | Launch HN: Rise Reforming (YC S26) – Turning Waste Gases into Valuable Chemicals | Varies |
 | **Lauri Nevala** | [↗](https://medium.com/@laurinevala) | Read writing from Lauri Nevala on Medium. Cloud-native full-stack developer. Core developer of https://k8slens.dev | Varies |
 | **Lauri Nevala** | [↗](https://laurinevala.medium.com) | Read writing from Lauri Nevala on Medium. Cloud-native full-stack developer. Core developer of https://k8slens.dev | Varies |
