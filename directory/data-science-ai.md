@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **456 newsletters**
+[← Back to the directory](../README.md) · **459 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -446,6 +446,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Weeklyrust** | [↗](https://weeklyrust.substack.com) | Bi-Weekly Digest for Rustaceans 📨 | Varies |
 | **What Is "Loop Engineering?"** | [↗](https://newsletter.pragmaticengineer.com/p/what-is-loop-engineering) | There’s talk about loop engineering, but what is it exactly? I looked into it, and found triggers, cron jobs, AI slop & more. Is it a “here today, gone tomorrow” trend? | Varies |
 | **What Is a Mixture of Experts Model and Why Does It Use Fewer Resources?** | [↗](https://cameronrwolfe.substack.com) | Learn how mixture of experts (MoE) models work, why they activate only a fraction of their parameters per token, and what that means for AI efficiency | Varies |
+| **What is left now that everybody codes** | [↗](https://madppiper.substack.com) | Everything is fine. Image: Grand Theft Auto VI, © Rockstar Games One thing the AI hype doesn’t... | Varies |
 | **What is observability for LLM applications, why does it matter and how do you do it with Langfuse** | [↗](https://zachwelshman.substack.com) | Originally published on Zach Welshman's Substack, where I share other work Subscribe free here to... | Varies |
 | **Whatever, Jamie** | [↗](https://buttondown.email/whatever_jamie) | Pulling himself away from opensource to do something creative for once, this is the newsletter in which Jamie talks about Whatever. From news, to ideas, to hopes, to memories, anything goes. He said he'll try to be entertaining, and if nothing else, every issue comes with a cartoon, so you can't lose. | Varies |
 | **When Fine-Tuning Stops Working: The Architecture Lesson That Took Our Healthcare AI From 60% to 92% Recall** | [↗](https://tech4biz-solutions.hashnode.dev) | We had a healthcare claims platform stuck at 45% recall on medical coding. Not 45% on a benchmark.... | Varies |
@@ -455,6 +456,8 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Why AI Agents Shouldn’t Calculate Bazi Charts From Memory** | [↗](https://openfate.hashnode.dev) | A calculation-first MCP server for Four Pillars, True Solar Time, and auditable chart data Large... | Varies |
 | **Why Continuous Batching Made My LLM Inference Engine Slower** | [↗](https://pujun-ml-sys-blogs.hashnode.dev) | I had been adding optimizations to mini-vllm-rs, my Rust LLM inference engine for macOS, including... | Varies |
 | **Why Do AI Models Need High-Dimensional Embeddings?** | [↗](https://karamsayed.substack.com) | A language model transforms words into context-rich representations that capture the meaning of each... | Varies |
+| **Why we stopped letting the AI draw the figure** | [↗](https://appurvsaini.hashnode.dev) | Ask an image model for a circuit and you get something that looks like a circuit. Count the wires and... | Varies |
+| **Why Your AI Feature Has 84% Thumbs-Up and Zero Retention (And How to Fix It)** | [↗](https://juanimarchese.substack.com) | Most LLM features do not fail because the model is weak. They fail because teams ship a chat box or a... | Varies |
 | **Www** | [↗](https://www.lennysnewsletter.com) | No description available. | Varies |
 | **XAI News – New Artificial Intelligence Newsletter** | [↗](https://xai.news) | XAI News – New Artificial Intelligence Newsletter | Varies |
 | **Your AI Agent Isn't Failing Because of the Model—It's Failing Because of the Harness** | [↗](https://albesf.substack.com) | What ShellBench's 10M+ real-world interactions reveal about why harness architecture, deterministic guards, and pass^k evals matter more than chasing frontier leaderboards. | Varies |

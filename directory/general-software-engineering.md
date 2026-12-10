@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **268 newsletters**
+[← Back to the directory](../README.md) · **270 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -119,9 +119,11 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **I Scored 1,000 Cold Leads and Only 40 Were Worth a Reply — Here's the Signal That Separated Them** | [↗](https://wuki.beehiiv.com) | P.S. If you want more sales-and-growth workflows like this one delivered to your inbox every week,... | Varies |
 | **IAM Roles and Temporary Credentials for EC2** | [↗](https://sishodiarobin.hashnode.dev) | On Day 2 I wrote a least-privilege policy for one S3 bucket. The next question is who gets to use it.... | Varies |
 | **In multi-agent systems, the skill is the abstraction level — not the agent count** | [↗](https://hariph.hashnode.dev) | Everyone building multi-agent systems knows the starting pattern by now: a router reads the request,... | Varies |
+| **Is Product Hunt worth it for a tiny product in 2026?** | [↗](https://behindthelaunchh.substack.com) | Written 2026-11-16. Product Hunt numbers in this article come from makers' public posts and from... | Varies |
 | **ISO 20022 Address Migration Is a Data-Lineage Problem** | [↗](https://dmytronasyrov.substack.com) | A six-gate runbook for address provenance, party binding, rule versions and adapter checks, with the deferred migration timeline explained. | Varies |
 | **It Fit in Memory and Was Still Unusable — Do the Bandwidth Arithmetic First** | [↗](https://hexisteme.beehiiv.com) | A 15GB model loaded fully onto the GPU and generated at 5.6 tokens per second. The theoretical ceiling was 8. Capacity and throughput are set by different resources, and the obvious fix for a tight fit — shrink the model — barely moves the one that matters. One division tells you which lever works. | Varies |
 | **It Took Me Three Days to Install Ubuntu. Ubuntu Wasn't the Problem.** | [↗](https://rohanroots.substack.com) | I thought this would take half an hour. Then the USB stick died, the download crawled, and Windows... | Varies |
+| **Keeping 51 state tax tables up to date: tax rates as data, not code** | [↗](https://hourwage.hashnode.dev) | Every January, the US payroll rules change. The IRS publishes a new Publication 15-T, the Social... | Varies |
 | **KV Cache on 16 GB GPUs: Making Long Context Actually Fit** | [↗](https://vizuara.substack.com) | A model can advertise a 128K context window and still fail at 40K tokens on a 16 GB GPU. The... | Varies |
 | **Kyle Poyar’s Growth Unhinged** | [↗](https://kylepoyar.substack.com) | Revealing the playbooks and hidden tactics behind today's best startups. Join 80,000+ weekly readers for real-life growth advice, playbooks and case studies. Click to read Kyle Poyar’s Growth Unhinged, a Substack publication with tens of thousands of subscribers. | Varies |
 | **Laravel HTTP Client Retry: Retry the Network, Never the Verdict** | [↗](https://abdulahmed.hashnode.dev) | TrustScreen is a KYC document-fraud pre-screen I built. A Laravel 13 app receives batches of up to 10... | Varies |
