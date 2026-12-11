@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **459 newsletters**
+[← Back to the directory](../README.md) · **460 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -284,6 +284,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Sharno** | [↗](https://sharno.substack.com) | Writing about daily life and what I learn along the way | Varies |
 | **Shepherdjerred** | [↗](https://shepherdjerred.substack.com) | Description unavailable (Blocked by Cloudflare). | Varies |
 | **Show HN: "Let's Talk AI" Weekly AI News Podcast by Stanford AI Lab PhDs** | [↗](https://aitalk.podbean.com/) | Weekly summaries of the AI news that matters! | Varies |
+| **Show HN: 180+ AI Newsletters you can subscribe to** | [↗](https://www.ebool.com/lists/ai-newsletters.html) | Show HN: 180+ AI Newsletters you can subscribe to | Varies |
 | **Show HN: A daily cybersecurity newsletter that's fun to read** | [↗](https://threatroad.substack.com) | Build real security skills, one lab at a time. Plus the week’s critical intel, curated by a human. | Varies |
 | **Show HN: A free to use, codebase explainer** | [↗](https://www.birdlabs.ai) | Birdlabs get you your customised solutions 10x faster, 10x cheaper. | Varies |
 | **Show HN: AI Bingo – weekly challenges to practice AI** | [↗](https://madethat.com/ai-bingo) | Connect with AI enthusiasts, share knowledge, and build together | Varies |

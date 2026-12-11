@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **270 newsletters**
+[← Back to the directory](../README.md) · **272 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -97,6 +97,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **How to Build Resilient Industrial Data Pipelines** | [↗](https://iotforall.hashnode.dev) | Industrial data pipelines rarely operate under perfect conditions. Factories lose network... | Varies |
 | **How to Check Color Contrast for Accessibility (WCAG AA)** | [↗](https://mytoolstudio.hashnode.dev) | You pick a nice grey for body text, it looks fine on your monitor, and an audit later flags every... | Varies |
 | **How to Draw a Circle in Minecraft Blocks: the Math Behind a Pixel Circle Generator** | [↗](https://pixelcircles.hashnode.dev) | A circle in Minecraft is a grid problem: every block is either placed or not. We build PixelCircles,... | Varies |
+| **How to get a daily alert for new YouTube videos about your brand (no server needed)** | [↗](https://makemoneyonline.substack.com) | Watch YouTube for new videos that mention your brand, product, competitors or topic, get only the videos you have not seen before, and post them to Slack or a sheet, without running your own server. | Varies |
 | **How to launch on Hacker News: a Show HN playbook for first-time founders** | [↗](https://startupwiki.substack.com) | Everyone talks about launching on Product Hunt. Almost nobody talks about Hacker News, and that's... | Varies |
 | **How We Built the Real-Time Sync Layer for Team App Building** | [↗](https://fami-blog.hashnode.dev) | A Socket.IO server beside Next.js, a two-stage auth handshake, and the tabId envelope that stops a client applying its own echoes. | Varies |
 | **How we deliver voice only to people nearby in a 2D virtual office (SFU subscription permissions, not mixing)** | [↗](https://hotoriplace.hashnode.dev) | In our 2D virtual office, voice reaches only nearby people because the media server refuses to... | Varies |
@@ -275,4 +276,5 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Your uptime SLA means nothing when the physical process can't wait for your rollback** | [↗](https://marius-newsletter-d94bcd.beehiiv.com) | There’s a conversation that happens when IT developers first encounter operational technology. It... | Varies |
 | **Your Webhook Returned 200 OK. Did the Event Actually Get Processed?** | [↗](https://fasthook.hashnode.dev) | A webhook provider sends an event. Your endpoint returns 200 OK. The provider stops... | Varies |
 | **Your weekend bot will lose orders: what I add before a real business runs on it** | [↗](https://ilyashatalov.hashnode.dev) | A bot that takes an order is a weekend project. I wrote my first one in two evenings and it worked... | Varies |
+| **Zero Boundary Violations, and the Module Still Wouldn't Boot** | [↗](https://aidevbuilds.hashnode.dev) | Series: Think in Systems Shopify spent many months isolating one package inside its Rails monolith,... | Varies |
 | **실시간 라이브 채팅, 그 아래 있었던 문제들** | [↗](https://blog-cattus.hashnode.dev) | 라이브 방송을 보며 실시간으로 채팅을 주고받는 모듈을 만들고 다듬으며 겪은 문제들을 정리했다. 가상 키보드 대응, iOS 웹뷰 전용 버그, 자동 스크롤 알고리즘의 경쟁 상태까지 — 어떤 요구사항 때문에 어떤 선택을 했는지와 그 문제를 어떻게 원인 분석해서 풀었는지를 기록했다. | Varies |

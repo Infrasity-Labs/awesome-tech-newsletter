@@ -1,6 +1,6 @@
 {
-  "when": "10 Dec 2026, 13:17 UTC",
-  "added": 113,
+  "when": "11 Dec 2026, 14:03 UTC",
+  "added": 108,
   "new_urls": [
     "http://5thingsangular.github.io/",
     "http://aelogica.com/newsletter/rubymotion-review/",
@@ -73,9 +73,8 @@
     "http://www.sitepoint.com/article/designers-guide-html-email",
     "http://www.thoughts-on-java.org/javaweekly-1915-jigsaw-java8-concurrency-vjug-book-club/",
     "http://www.wildml.com/newsletter/",
-    "https://appurvsaini.hashnode.dev",
+    "https://aidevbuilds.hashnode.dev",
     "https://awsgravitonweekly.com/posts/aws-graviton-weekly-23-week-from-february-3rd-2023-to-february-10th-2023",
-    "https://behindthelaunchh.substack.com",
     "https://blog.codeship.com/kubernetes-namespaces-resource-quota-limits-qos-cluster/?utm_campaign=Weekly%20Newsletters&utm_content=kubernetes%20namespace&utm_medium=newsletter&utm_source=email&utm_campaign=Weekly+Newsletters&utm_source=hs_email&utm_medium=email&utm_content=28725986&_hsenc=p2ANqtz--Wgw7U3JGyLCe7IX1VJDoRiHjvlqubKTwajkvHQMavwaAlkbudKs7In5E4q7v1wjURVUgyVXgbWPkPC8046IzkSQmrTg&_hsmi=28725986",
     "https://buttondown.com/apievangelist/archive/weekly-api-evangelist-governance-guidance-9568/",
     "https://buttondown.com/apievangelist/archive/weekly-api-evangelist-governance-guidance-copy-7023/",
@@ -90,11 +89,8 @@
     "https://hire.jonasgalvez.com.br/javascript-youtube-digest/1/",
     "https://hire.jonasgalvez.com.br/javascript-youtube-digest/1/?repost",
     "https://hire.jonasgalvez.com.br/javascript-youtube-digest/2/",
-    "https://hourwage.hashnode.dev",
     "https://inside.com/ai",
-    "https://juanimarchese.substack.com",
-    "https://madebybrain.hashnode.dev",
-    "https://madppiper.substack.com",
+    "https://makemoneyonline.substack.com",
     "https://ponyfoo.com/weekly",
     "https://scattered-thoughts.net/writing/a-new-newsletter/",
     "https://sqlweekly.github.io",
@@ -113,7 +109,6 @@
     "https://www.kylegalbraith.com/learn-by-doing/volume/12/new-york-new-york-and-api-design-patterns.html",
     "https://www.monterail.com/blog/top-vuejs-development-articles-2018",
     "https://www.nebuly.com/blog/top-10-newsletters-on-machine-learning-and-ai-in-2023",
-    "https://yichokd.substack.com",
     "https://zerodaypublishing.com"
   ]
 }
