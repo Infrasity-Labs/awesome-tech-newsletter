@@ -2,7 +2,7 @@
 
 Go-to-market for technical products: positioning, sales, growth and revenue.
 
-[← Back to the directory](../README.md) · **126 newsletters**
+[← Back to the directory](../README.md) · **127 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -30,6 +30,7 @@ Go-to-market for technical products: positioning, sales, growth and revenue.
 | **DiGiTalk Newsletter** | [↗](https://digitalk.substack.com) | تنها خبرنامه کاملا تخصصی دیجیتال مارکتینگ از تورنتو در کشور کانادا مخصوص کارآفرین‌ها و کسب و کارهای کوچک و متوسط | Varies |
 | **Essential Newsletters for Startup Founders in 2022** | [↗](https://www.adamantventures.com/blog-post/best-newsletters-for-startup-founders) | The best startup newsletters to raise money from angel investors and VCs. Actionable advice, compelling insights, and as little fluff as possible. | Varies |
 | **Exploring VC Portfolio Composition & Traction Metrics** | [↗](http://mattermark.com/mattermark-weekly-11-graphs-exploring-vc-portfolio-composition-traction-metrics/) | This is an excerpt from Mattermark Weekly, our free weekly newsletter bringing news and insights from the startup community. If you like what you've read | Varies |
+| **Fixing a Slow, Image-Heavy Small Business Website: srcset, WebP/AVIF and Lazy Loading Done Right** | [↗](https://hawksmarketing.hashnode.dev) | By Ali, Hawks Marketing, Islamabad Small business websites are often slow for one boring reason:... | Varies |
 | **Founder's Cabin: A weekly publication for founders, entrepreneurs & startups** | [↗](http://founderscabin.io/) | Baremetrics is Subscription Analytics and Insights: One click and you get hundreds of valuable metrics and business insights! | Varies |
 | **Founder.best launches a weekly newsletter for founders featuring new products** | [↗](https://www.founder.best) | A product discovery platform where founders showcase products, share updates, build credibility, and gain lasting visibility beyond launch day. | Varies |
 | **Founders' Fuel** | [↗](https://foundersfuel.beehiiv.com) | Actionable insights for founders on building startups and mastering mindsets, delivered every Monday and Thursday. | Varies |

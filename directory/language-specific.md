@@ -2,7 +2,7 @@
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.
 
-[← Back to the directory](../README.md) · **254 newsletters**
+[← Back to the directory](../README.md) · **255 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -249,6 +249,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **We've hit 10,000 subscribers for PHP Weekly** | [↗](http://phpweekly.com/archive/2014-06-19.html) | Archive. June 19, 2014. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
 | **Weekly newsletter about various topics (Rust, Zig, Compsci, etc.)** | [↗](https://discu.eu/weekly/) | Weekly newsletter about various topics (Rust, Zig, Compsci, etc.) | Varies |
 | **Weekly PHP** | [↗](https://weeklyphp.substack.com) | Improve as a developer by effortlessly keeping up to date with everything around PHP, Laravel, Symfony and more. | Varies |
+| **Weekly Python News: 01/21/2011** | [↗](http://www.blog.pythonlibrary.org/2011/01/21/weekly-python-news-01212011/) | This week, I didn’t have as much time to work on this as I would have liked. Ah well, hopefully you won’t find the quality of the news to be any less. It just so happens that PyCon 2011 had a couple of items this week and they were both good news. Be sure to […] | Varies |
 | **Weekly Python News: 01/28/2011** | [↗](http://www.blog.pythonlibrary.org/2011/01/28/weekly-python-news-01282011/) | It’s almost the end of January already and PyCon USA 2011 is just around the corner. In this edition, we cover a wide variety of topics, from Python 2.7 – 3.x. We’ve got sprints, new books, web-related projects and good old recursion articles. Come one, come all! Read the news of the week! eWeek reports […] | Varies |
 | **Weekly Python News: 02/04/2011** | [↗](http://www.blog.pythonlibrary.org/2011/02/04/weekly-python-news-02042011/) | It’s time for your weekly dose of Python news. What happened in the last week? Or what did I find that I thought was newsy? Lots of stuff, it turns out. This week, you can learn about the controversy of PyPI, Tablib, a “fireside” chat with Python’s founder that’s coming up next month at PyCon […] | Varies |
 | **Weekly Python News: 02/11/2011** | [↗](http://www.blog.pythonlibrary.org/2011/02/11/weekly-python-news-02112011/) | This weekly edition of Python News has quite the variety of topics. You can learn about how to create passwords, the new Enthought Python Distribution and about something called pylibftdi. Plus, I’ve added a section just for PyCon related stuff since they seem to be releasing a lot of info this month. For example, there’s […] | Varies |

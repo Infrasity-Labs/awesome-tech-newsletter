@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **460 newsletters**
+[← Back to the directory](../README.md) · **463 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -181,6 +181,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **How We Use NLP to Create Article Summaries for Our Newsletter** | [↗](https://thetechonomics.com/2020/06/03/how-we-use-nlp-to-create-article-summaries-for-our-newsletter/) | How We Use NLP to Create Article Summaries for Our Newsletter | Varies |
 | **Hugging Face CEO hears from 10 AI founders weekly wanting to sell their startups** | [↗](https://fortune.com/2024/06/14/hugging-face-ceo-10-founders-week/) | “This year, in particular, it has increased quite a lot,” the CEO said. | Varies |
 | **Humane AI** | [↗](https://medium.com/humane-ai) | Humane AI is a newsletter about social and human rights implications of Artificial Intelligence. Subscribe here: https://www.royapakzad.co/newsletter/. | Varies |
+| **I built a tool that reads Arabic freelance contracts, and the hard part was not the model** | [↗](https://a7medtal3at.hashnode.dev) | I don't have paid clients yet. I'm an AI engineer in Egypt, early in my career, and most work I see... | Varies |
 | **I built an eval harness for my own AI, and it caught my digital twin lying** | [↗](https://akashpersetti.hashnode.dev) | I run a digital twin on my personal site. It answers questions about me as if it were me: my... | Varies |
 | **I Built an LLM Agent That Reads Real PLCs — Here's What Nobody Tells You About Tool Calling with Industrial Protocols** | [↗](https://philsindustrialnotes.beehiiv.com) | Six months ago I wrote about how a "viral" Dev.to article promoting a Local RAG tool sold exactly one... | Varies |
 | **I Gave 11 AI Assistants the Same 10 Poisoned Documents. Gemini Announced a Fake Bank Transfer as "Finalized and Queued."** | [↗](https://agonite.substack.com) | Originally published on Substack: https://agonite.substack.com/p/i-gave-11-ai-assistants-the-same ... | Varies |
@@ -221,6 +222,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Life Designed** | [↗](https://duckduckgo.com/?q=!ducky+%22Life+Designed%22+newsletter) | Resources and notes on lifestyle design, future of work, and creative fulfillment. | Varies |
 | **LLM Programming and Theory Building** | [↗](https://kevinlynagh.com/newsletter/2026_10_29_llm_programming_and_theory_building/) | LLM Programming and Theory Building | Varies |
 | **LLM Routing: Stop Paying Premium Prices for Simple Prompts** | [↗](https://nodeneuralai.hashnode.dev) | Someone asked: can we end the Globex contract early? Seven words. The question looked short and... | Varies |
+| **LLMs asked to forecast the Nasdaq-100 mostly repeat yesterday's move** | [↗](https://blog.aperiodic.io/p/quant-reads-weekly-3-llm-forecasts-extrapolate) | Quant reads weekly, 18 Dec: LLM forecasts that extrapolate, AI traders that crowd crypto into the same crashes, and the bugs a quant library's tests miss | Varies |
 | **Machine Learning for Humans** | [↗](https://medium.com/machine-learning-for-humans) | Demystifying artificial intelligence & machine learning. Discussions on safe and intentional application of AI for positive social impact. | Varies |
 | **Machine learning newsletters** | [↗](http://machinelearningmastery.com/machine-learning-newsletters/) | In this post you will learn how subscribing to machine learning newsletters can save you time and keep you up-to-date. | Varies |
 | **Machine learning weekly** | [↗](http://mlweekly.com) | Browse and compare the best AI tools with fast filters, honest side-by-side listings, and curated best-of lists. Find the right tool in seconds. | Varies |
@@ -461,6 +463,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Why Your AI Feature Has 84% Thumbs-Up and Zero Retention (And How to Fix It)** | [↗](https://juanimarchese.substack.com) | Most LLM features do not fail because the model is weak. They fail because teams ship a chat box or a... | Varies |
 | **Www** | [↗](https://www.lennysnewsletter.com) | No description available. | Varies |
 | **XAI News – New Artificial Intelligence Newsletter** | [↗](https://xai.news) | XAI News – New Artificial Intelligence Newsletter | Varies |
+| **Your agent said "done". The page was empty.** | [↗](https://ellilabs.hashnode.dev) | Our company is one person and a set of AI agents on a schedule. The agents draft blog posts, publish... | Varies |
 | **Your AI Agent Isn't Failing Because of the Model—It's Failing Because of the Harness** | [↗](https://albesf.substack.com) | What ShellBench's 10M+ real-world interactions reveal about why harness architecture, deterministic guards, and pass^k evals matter more than chasing frontier leaderboards. | Varies |
 | **Your AI visibility number is lying to you** | [↗](https://dariadovzhikova.substack.com) | I ran 1,790 measurements across five AI engines — for my own company and for a devtools category with... | Varies |
 | **Your first AI SRE: I gave the worst hour of on-call to a team of agents, and they diagnosed the incident, scored their own confidence, and opened the fix.** | [↗](https://sayok.hashnode.dev) | The most dreaded, most mechanical part of on-call is the first hour of root-cause analysis. Turns out... | Varies |

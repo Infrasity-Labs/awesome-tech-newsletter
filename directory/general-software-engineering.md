@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **272 newsletters**
+[← Back to the directory](../README.md) · **274 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -124,6 +124,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **ISO 20022 Address Migration Is a Data-Lineage Problem** | [↗](https://dmytronasyrov.substack.com) | A six-gate runbook for address provenance, party binding, rule versions and adapter checks, with the deferred migration timeline explained. | Varies |
 | **It Fit in Memory and Was Still Unusable — Do the Bandwidth Arithmetic First** | [↗](https://hexisteme.beehiiv.com) | A 15GB model loaded fully onto the GPU and generated at 5.6 tokens per second. The theoretical ceiling was 8. Capacity and throughput are set by different resources, and the obvious fix for a tight fit — shrink the model — barely moves the one that matters. One division tells you which lever works. | Varies |
 | **It Took Me Three Days to Install Ubuntu. Ubuntu Wasn't the Problem.** | [↗](https://rohanroots.substack.com) | I thought this would take half an hour. Then the USB stick died, the download crawled, and Windows... | Varies |
+| **jar2web Stage 7: Reading the Eternal Verse Battle UI From Bytecode Reached a 100.00% Panel Band** | [↗](https://8gblab.substack.com) | jar2web Stage 7: Reading the Eternal Verse Battle UI From Bytecode Reached a 100.00% Panel... | Varies |
 | **Keeping 51 state tax tables up to date: tax rates as data, not code** | [↗](https://hourwage.hashnode.dev) | Every January, the US payroll rules change. The IRS publishes a new Publication 15-T, the Social... | Varies |
 | **KV Cache on 16 GB GPUs: Making Long Context Actually Fit** | [↗](https://vizuara.substack.com) | A model can advertise a 128K context window and still fail at 40K tokens on a 16 GB GPU. The... | Varies |
 | **Kyle Poyar’s Growth Unhinged** | [↗](https://kylepoyar.substack.com) | Revealing the playbooks and hidden tactics behind today's best startups. Join 80,000+ weekly readers for real-life growth advice, playbooks and case studies. Click to read Kyle Poyar’s Growth Unhinged, a Substack publication with tens of thousands of subscribers. | Varies |
@@ -142,6 +143,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Monorepos are a mistake when we work together and with coding agents** | [↗](https://0x8bu.substack.com) | I used to think monorepos were the only sensible choice. Put everything in one place. One commit... | Varies |
 | **MVC in WordPress: The Pattern Everyone Learns, Few Truly Apply** | [↗](https://4wp.hashnode.dev) | Model · View · Controller mapped to real WordPress code: hooks, REST, CPTs, templates and Gutenberg blocks. | Varies |
 | **My Exact Cognizant GenC Interview Experience & Hiring Process (2025–2026)** | [↗](https://rajdivyanshu.hashnode.dev) | Well, if you are preparing for Cognizant On-Campus drive, chances are that you already know that it’s... | Varies |
+| **My LiveKit phone agent kept cutting me off when I paused** | [↗](https://mohammed-usmani.hashnode.dev) | I sometimes stop halfway through a sentence because I can’t find the word I want. When I was testing... | Varies |
 | **My model scored perfect and that was the problem** | [↗](https://davidmashiahletter.substack.com) | A perfect held-out score measured one thing: whether the model could repeat what it had seen. Of 30 cross-family tests, 20 fell below a crude baseline. | Varies |
 | **No "Home" link on Home pages** | [↗](https://devieffe.substack.com) | Ever since I read Jakob Nielsen’s Designing Web Usability, I’ve tried to mix usability with... | Varies |
 | **No Kill Switch** | [↗](https://no-kill-switch.ghost.io) | There's no kill switch on awesome. The personal blog of Sebastian Gebski. | Varies |
