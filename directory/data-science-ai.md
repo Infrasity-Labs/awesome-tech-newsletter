@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **463 newsletters**
+[← Back to the directory](../README.md) · **464 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -118,6 +118,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Developer GTM – by Calyx Consulting** | [↗](https://calyx.substack.com) | Insights & guidance from the best developer-first operators. A biweekly newsletter by Ceci Stallsmith and Paige Paquette ✨ | Varies |
 | **DevOps<>AI** | [↗](https://medium.com/devops-ai) | Musings Around DevOps<>AI | Varies |
 | **Digvijay's Substack** | [↗](https://diggest.substack.com) | My personal Substack | Varies |
+| **Does an LLM agent beat OpenROAD's AutoTuner? I measured it** | [↗](https://simon-zhao-dev.hashnode.dev) | Two open-weight LLM agents, AutoTuner and random search each got 20 runs to tune a chip design flow. The agents were steadier and faster to a good result, but AutoTuner found the single best one. | Varies |
 | **Does empty rhetoric over data sharing slow science? Curated data digest** | [↗](https://www.getrevue.co/profile/nickhalstead/issues/datascan-issue-36-60986) | Does empty rhetoric over data sharing slow science? Curated data digest | Varies |
 | **Don't Start With RAG: Lessons From Building an Automotive AI Pipeline** | [↗](https://younes.hashnode.dev) | When building an AI product, it's tempting to start with the fashionable pieces. Vector... | Varies |
 | **Eddie on AI** | [↗](https://eddieonai.substack.com) | Hello world! | Varies |

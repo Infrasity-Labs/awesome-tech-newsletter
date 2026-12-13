@@ -2,7 +2,7 @@
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.
 
-[← Back to the directory](../README.md) · **255 newsletters**
+[← Back to the directory](../README.md) · **256 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -216,6 +216,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **Stanford Tests Swapping Java for JavaScript** | [↗](http://www.stanforddaily.com/2017/02/28/cs-department-updates-introductory-courses/?utm_source=codecademy_newsletter) | This spring, a pilot version of CS106A, tentatively called CS106J, will be taught in Javascript instead of Java. Meanwhile, CS106S: “Programming Abstractions and Social Good” is being offered as a standalone class for the first time this winter. | Varies |
 | **Stephan D.** | [↗](https://medium.com/@Extrawurst) | Read writing from Stephan D. on Medium. Founder of gameroasters and @liveask1 , #indie #gamedev, #rust enthusiast, worked previously at @innogames , @ubisoft | Varies |
 | **Streaming Large File Uploads in Java Without Killing Your Server** | [↗](https://denis111.hashnode.dev) | Introduction You've seen the tutorial. A @PostMapping endpoint, a MultipartFile parameter,... | Varies |
+| **Struct vs Class in Swift: The Full Interview Answer (Plus Copy-on-Write)** | [↗](https://programmingverse.hashnode.dev) | The question every iOS interview opens with, answered the way interviewers want. Struct vs... | Varies |
 | **Swift Dev Weekly – the best weekly Swift development links** | [↗](http://swiftdev.tips) | Swift Dev Weekly – the best weekly Swift development links | Varies |
 | **Swift Development Newsletter** | [↗](http://swiftdevblogs.com/) | Swift Development Newsletter | Varies |
 | **Swift development newsletter** | [↗](http://swiftweekly.com/) | Alongside newsworthy content from the iOS & Swift world every week, every month you'll receive an in-depth exposition of a Swift development topic in your inbox. | Varies |
