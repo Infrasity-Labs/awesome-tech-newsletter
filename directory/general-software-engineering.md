@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **274 newsletters**
+[← Back to the directory](../README.md) · **275 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -165,6 +165,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Plain Japanese in, ComfyUI workflow out** | [↗](https://plainaiphone.substack.com) | This week the Japanese timeline was less about new models and more about wiring them into tools people already use. | Varies |
 | **Pointer** | [↗](https://www.pointer.io/) | A reading club for software developers focusing on engineering leadership and best practices. | Bi-weekly |
 | **Printing Bangla receipts on a cheap thermal printer straight from the browser** | [↗](https://tukri.hashnode.dev) | Tukri is a point-of-sale app for small shops in Bangladesh. Shopkeepers asked for receipts to come... | Varies |
+| **Production Incident #001: Disk 100% Full, Writes Failing, CPU Normal** | [↗](https://abdullahbinamin.hashnode.dev) | This is a production scenario based on a common failure pattern, written as an incident drill. The... | Varies |
 | **Putting a Live Interpreter Inside Any Meeting App: Lessons from Routing Translated Speech on macOS and Windows** | [↗](https://parley.hashnode.dev) | I built Parley, a desktop live interpreter, because I join a lot of international meetings and my... | Varies |
 | **Quantum Wen Save: testing a Solana program like a skeptic, from 7/7 to 43 checks in four days** | [↗](https://wen-cat.hashnode.dev) | Why this exists Three things happened within days in early December 2026: December 2–3.... | Varies |
 | **Rasul's Newsletter** | [↗](https://buttondown.email/rasulkireev) | I'll do my best to provide valuable content, including weekly updates on new posts, notes, and projects, as well as interesting links and discoveries. | Varies |

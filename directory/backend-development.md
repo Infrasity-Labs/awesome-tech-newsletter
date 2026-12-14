@@ -2,7 +2,7 @@
 
 Servers, APIs and databases, and the languages and frameworks behind them.
 
-[← Back to the directory](../README.md) · **225 newsletters**
+[← Back to the directory](../README.md) · **226 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -230,4 +230,5 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **When someone leaves, their API keys stay: how to offboard the access people create** | [↗](https://nurankhan.substack.com) | Most offboarding checklists stop at the same point: disable the login, collect the laptop, remove the... | Varies |
 | **Who will dominate NoSQL land?** | [↗](http://jobs.nosqlweekly.com/blog/who-will-dominate-nosql-land/) | Who will dominate NoSQL land? | Varies |
 | **Why Developer Utilities Should Process Sensitive Data in Your Browser** | [↗](https://khembuilds.hashnode.dev) | Developers paste surprisingly sensitive information into online utilities every day: API responses,... | Varies |
+| **Why retries need a Dead-Letter Queue** | [↗](https://kiranvora.substack.com) | When i built Noticore, a transactional email API, every email send request goes to queue. The... | Varies |
 | **Your backend doesn't slow down. It falls off a cliff.** | [↗](https://bugpit.hashnode.dev) | Most of us run some version of the same backend: a load balancer, a couple of app servers, Redis in... | Varies |

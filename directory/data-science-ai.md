@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **464 newsletters**
+[← Back to the directory](../README.md) · **465 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -458,6 +458,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Which websites does AI search quote for your business? How to find them** | [↗](https://313automations-blog.hashnode.dev) | When someone asks ChatGPT, Perplexity or Google's AI Mode for "the best [service] in [city]", an... | Varies |
 | **Who Ate My Cookies? “Do Not Track” Legislation Will Hit Mid-Market Hardest** | [↗](http://www.adotas.com/2012/06/who-ate-my-cookies-do-not-track-legislation-will-hit-mid-market-hardest/) | Who Ate My Cookies? “Do Not Track” Legislation Will Hit Mid-Market Hardest | Varies |
 | **Why AI Agents Shouldn’t Calculate Bazi Charts From Memory** | [↗](https://openfate.hashnode.dev) | A calculation-first MCP server for Four Pillars, True Solar Time, and auditable chart data Large... | Varies |
+| **Why AI agents skip your x402 endpoint before paying: what 118 live paywalls showed us** | [↗](https://younanix.hashnode.dev) | Between 17 November and 7 December 2026 we checked live x402 and agent payment endpoints across many... | Varies |
 | **Why Continuous Batching Made My LLM Inference Engine Slower** | [↗](https://pujun-ml-sys-blogs.hashnode.dev) | I had been adding optimizations to mini-vllm-rs, my Rust LLM inference engine for macOS, including... | Varies |
 | **Why Do AI Models Need High-Dimensional Embeddings?** | [↗](https://karamsayed.substack.com) | A language model transforms words into context-rich representations that capture the meaning of each... | Varies |
 | **Why we stopped letting the AI draw the figure** | [↗](https://appurvsaini.hashnode.dev) | Ask an image model for a circuit and you get something that looks like a circuit. Count the wires and... | Varies |
