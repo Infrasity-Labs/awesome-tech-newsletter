@@ -2,7 +2,7 @@
 
 Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 
-[← Back to the directory](../README.md) · **217 newsletters**
+[← Back to the directory](../README.md) · **218 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -217,6 +217,7 @@ Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 | **When a node loses its lease anyway: a takeover, second by second** | [↗](https://snapcopier.hashnode.dev) | I am building a cloud trade copier for MetaTrader. Each follower account has one broker session on... | Varies |
 | **Why AWS Is Tearing Down the "Tree"?** | [↗](https://forwardstack.hashnode.dev) | Amazon CEO Andy Jassy has been on a highly publicized crusade lately to crush corporate bureaucracy.... | Varies |
 | **Why Every DevOps Engineer Should Learn Linux Before Docker and Kubernetes** | [↗](https://shafaque.hashnode.dev) | If you've recently started learning DevOps, you've probably seen roadmaps filled with Docker,... | Varies |
+| **Why I built KubeResolve: A Kubernetes incident response platform that acts within limits and verifies every fix** | [↗](https://silasfrancis.hashnode.dev) | When a Kubernetes workload enters CrashLoopBackOff, an engineer has to read the logs, look at the... | Varies |
 | **Why your health insurance is dropping GLP-1 coverage** | [↗](https://www.vox.com/good-medicine-newsletter/506555/glp-1-wegovy-zepbound-cost-health-insurance) | Coverage for these anti-obesity drugs was finally becoming more common. Not anymore. | Varies |
 | **Your Cloud Has Attack Paths No Scanner Can Find. Because They Don't Exist in Any Single Resource** | [↗](https://systeminvariant.substack.com) | Six classes of cloud security violations are detectable from configuration structure alone — no tags, intent declarations or setup. Formal verification asks 'what is mathematically possible?' not 'does this text look bad?' | Varies |
 | **Your Fargate Autoscaler Doesn't Understand Your JVM (by Default): Lessons Learned the Hard Way** | [↗](https://cspinetta.substack.com) | Originally published on the AWS Builder Center. Your autoscaler doesn't understand your... | Varies |

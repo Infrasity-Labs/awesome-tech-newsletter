@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **465 newsletters**
+[← Back to the directory](../README.md) · **466 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -168,6 +168,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **How Cursor Got Thousands of AI Agents to Build One Browser** | [↗](https://ragmehta.substack.com) | Locks failed, one boss agent burned out, and a tree of planners won. Here's what Cursor's multi-agent... | Varies |
 | **How I cut AI agent skill context bloat under 4,000 tokens across my stack** | [↗](https://nareshh74.hashnode.dev) | If you keep adding skills and AGENTS.md rules to your AI coding setup, you eventually hit a quiet... | Varies |
 | **How I recovered my newsletter subscriptions** | [↗](https://support.substack.com) | How many Substack accounts do you have? Or rather, how many email addresses do you have? This is... | Varies |
+| **How I used AI agents to cut my Google Cloud bill by 79%** | [↗](https://ultimatemle.substack.com) | My Google Cloud bill averaged $53.69 a week over four weeks. After a round of fixes by AI coding... | Varies |
 | **How Netflix and Spotify Know What You Want Next** | [↗](https://paragonaimag.substack.com) | Paragon AI MAG — Series 4, Episode 3 — "How the AI Tools You Use Actually Work" It is a familiar... | Varies |
 | **How super AI could end the age of humans** | [↗](http://www.theguardian.com/science/audio/2014/aug/04/science-weekly-podcast-nick-bostrom-ai-artificial-intelligence) | Nick Bostrom on why the creation of a superintelligent computer might be the last invention mankind ever makes | Varies |
 | **How to AI** | [↗](https://ruben.substack.com) | How to AI is a tech newsletter from Ruben Hassid covering artificial intelligence, AI, product strategy, policy for technology professionals, founders, builders, product teams, developers, and tech-curious readers. | Ad-hoc |

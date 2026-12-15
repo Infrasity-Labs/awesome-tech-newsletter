@@ -2,7 +2,7 @@
 
 Servers, APIs and databases, and the languages and frameworks behind them.
 
-[← Back to the directory](../README.md) · **226 newsletters**
+[← Back to the directory](../README.md) · **227 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -82,6 +82,7 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **How to build prototypes as a back-end engineer** | [↗](https://buildtechcareer.substack.com) | Build Tech Career is for experienced software engineers who want to move closer to real AI/ML systems work. | Varies |
 | **How to Detect and Fix Node.js Memory Leaks in Production (Step-by-Step Guide)** | [↗](https://mohamedbouhachimi.hashnode.dev) | Node.js is renowned for its high performance, event-driven architecture, and non-blocking I/O... | Varies |
 | **How to Handle OTP in Selenium Java with a Real SMS Number API** | [↗](https://sms-otp-testing.hashnode.dev) | Disclosure: I work with HeroSMS, the virtual number provider used in the examples below. Written... | Varies |
+| **How to query Romania's court portal (portal.just.ro SOAP API) — and what 7,435 labour rulings show** | [↗](https://nocturntools.hashnode.dev) | (RO: ghid în engleză pentru API-ul SOAP portal.just.ro — căutare dosare după nume de firmă, plafonul... | Varies |
 | **How to Test a Node.js and TypeScript API with Vitest and Supertest** | [↗](https://liciacodes.hashnode.dev) | Introduction When building an application, it's easy to verify that something works by... | Varies |
 | **I build a free database for newsletters and podcasts in different B2B niches** | [↗](https://www.influencerb2b.com/) | I build a free database for newsletters and podcasts in different B2B niches | Varies |
 | **I curate a daily newsletter about Golang. Here are latest 6 issues of newsletter** | [↗](https://kovalevsky.io/daily-golang-newsletter-report-2024-08-19/) | I curate a daily newsletter about Golang. Here are latest 6 issues of newsletter | Varies |

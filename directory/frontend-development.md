@@ -2,7 +2,7 @@
 
 Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser platform news.
 
-[← Back to the directory](../README.md) · **280 newsletters**
+[← Back to the directory](../README.md) · **281 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -270,6 +270,7 @@ Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser 
 | **Weekly digest about mobile development, UX/UI design, IoT and wearables** | [↗](https://www.getrevue.co/profile/gored) | Weekly digest about mobile development, UX/UI design, IoT and wearables | Varies |
 | **Weekly JavaScript and React news** | [↗](https://www.getrevue.co/profile/guidsen) | Weekly JavaScript and React news | Varies |
 | **Weekly JavaScript Tips and Tricks Newsletter** | [↗](https://weeklyjstips.com/) | Learn the nuts and bolts of Javascript & WebDev - one tip at a time | Varies |
+| **Weekly Newsletter for passionate Frontend Developers** | [↗](https://typesafe.news) | Weekly Newsletter for passionate Frontend Developers | Varies |
 | **Weekly Newsletters for Front-end** | [↗](http://codecondo.com/weekly-newsletters-front-end-developers/) | Weekly Newsletters for Front-end | Varies |
 | **Weekly Newsletters for Front-end Developers** | [↗](http://codecondo.com/weekly-newsletters-front-end-developers/#wn) | Weekly Newsletters for Front-end Developers | Varies |
 | **Weekly Pricing for Web Development - Curtis McHale** | [↗](http://curtismchale.ca/2013/05/23/weekly-pricing-for-web-development/) | Weekly Pricing for Web Development - Curtis McHale | Varies |

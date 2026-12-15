@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **275 newsletters**
+[← Back to the directory](../README.md) · **279 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -11,6 +11,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **29 pack-size changes in a week: what a shrinkflation scan of 71,000 UK grocery products found** | [↗](https://yappman.substack.com) | Shrinkflation is easy to suspect and hard to prove: a pack gets smaller, the price stays put, and the... | Varies |
 | **3AM Files: Merged Before Coffee** | [↗](https://honeykiran.substack.com) | Hypothetical Tuesday. None of this happened — which is exactly why it keeps happening. Nothing... | Varies |
 | **5 Essential Substack Newsletters for Every Developer to Subscribe To 💌** | [↗](https://careercutler.substack.com) | I love reading newsletters. But let's be honest, many are just a waste of time. If you want to... | Varies |
+| **5 Silent GA4 and Google Tag Manager Tracking Bugs (and How to Audit Them Read-Only)** | [↗](https://optivizdata.hashnode.dev) | Most Google Analytics 4 and Google Tag Manager setups do not fail loudly. Pages still load,... | Varies |
 | **5 timing bugs I hit building timed blocks with Screen Time's DeviceActivity (iOS)** | [↗](https://minulo.hashnode.dev) | I build minulo, an iPhone app that hides Reels and Shorts. One feature is a timed block: lock the... | Varies |
 | **6 Edge Cases That Break Abandoned Cart Reminders (and How to Handle Them)** | [↗](https://wabbiyo.hashnode.dev) | Sending a reminder when a cart is abandoned sounds simple. In production, these six cases cause most... | Varies |
 | **6 Routes for Adding a Video Editing SDK to an iOS App and Where Each Breaks** | [↗](https://helen-fedulova.hashnode.dev) | A video editing SDK for iOS is a packaged framework that hands your app a timeline, effects and... | Varies |
@@ -75,6 +76,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **DynamoDB vector search without embeddings** | [↗](https://serverlessadvocate.substack.com) | Vector indexes are not only for embeddings. Project a latitude and longitude onto the unit sphere and Euclidean distance gives you the true great-circle ordering, which is more than a geohash manages anywhere near a cell boundary. | Varies |
 | **Erik Engheim** | [↗](https://medium.com/@erik-engheim) | Read writing from Erik Engheim on Medium. Geek dad, living in Oslo, Norway with passion for UX, Julia programming, science, teaching, reading and writing. | Varies |
 | **Erik Engheim** | [↗](https://erik-engheim.medium.com) | Read writing from Erik Engheim on Medium. Geek dad, living in Oslo, Norway with passion for UX, Julia programming, science, teaching, reading and writing. | Varies |
+| **Field-Level Precedence: A Conflict-Resolution Spec for Property Data** | [↗](https://dhruvralhan.substack.com) | Dhruv Ralhan is a real estate investor and BRRRR specialist in Austin, Texas, and Principal /... | Varies |
 | **Figma-to-Code at Scale: What Actually Drives Cost, Quota, and Quality** | [↗](https://gayatrikakumanu.hashnode.dev) | Or: why the "smart" way to fetch Figma designs turned out to be the expensive way. TL;DR: The... | Varies |
 | **Figma-to-code: the real shift happening** | [↗](https://christinevallaure.substack.com) | If you're shipping static sites, or building on a standard design system, the Figma MCP server is... | Varies |
 | **Filip K: Freedom Newsletter** | [↗](https://filipk.beehiiv.com) | Merging technology, economics and self-improvement in the pursuit of freedom | Varies |
@@ -121,6 +123,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **IAM Roles and Temporary Credentials for EC2** | [↗](https://sishodiarobin.hashnode.dev) | On Day 2 I wrote a least-privilege policy for one S3 bucket. The next question is who gets to use it.... | Varies |
 | **In multi-agent systems, the skill is the abstraction level — not the agent count** | [↗](https://hariph.hashnode.dev) | Everyone building multi-agent systems knows the starting pattern by now: a router reads the request,... | Varies |
 | **Is Product Hunt worth it for a tiny product in 2026?** | [↗](https://behindthelaunchh.substack.com) | Written 2026-11-16. Product Hunt numbers in this article come from makers' public posts and from... | Varies |
+| **Is the Crypto Fear and Greed Index Accurate? We Tested 3,156 Days of Bitcoin Data** | [↗](https://deanding.substack.com) | CoinGlass says extreme fear 'may be a buying opportunity'. We checked 3,156 days of Bitcoin data to see how much weight 'may' can carry. | Varies |
 | **ISO 20022 Address Migration Is a Data-Lineage Problem** | [↗](https://dmytronasyrov.substack.com) | A six-gate runbook for address provenance, party binding, rule versions and adapter checks, with the deferred migration timeline explained. | Varies |
 | **It Fit in Memory and Was Still Unusable — Do the Bandwidth Arithmetic First** | [↗](https://hexisteme.beehiiv.com) | A 15GB model loaded fully onto the GPU and generated at 5.6 tokens per second. The theoretical ceiling was 8. Capacity and throughput are set by different resources, and the obvious fix for a tight fit — shrink the model — barely moves the one that matters. One division tells you which lever works. | Varies |
 | **It Took Me Three Days to Install Ubuntu. Ubuntu Wasn't the Problem.** | [↗](https://rohanroots.substack.com) | I thought this would take half an hour. Then the USB stick died, the download crawled, and Windows... | Varies |
@@ -249,6 +252,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Trying Inkling 2 Mini and Bonsai 2 27B on my laptop** | [↗](https://bretkerr.substack.com) | I set up two open-weight models on my MacBook Pro in a few minutes, then ran speed tests and three coding tasks. | Varies |
 | **Two read-only open-source tools from SolWhale Labs** | [↗](https://solwhalelabs.hashnode.dev) | SolWhale Labs has published two new open-source command-line tools. Both are read-only. They do not... | Varies |
 | **Técnicas de resiliência: o que realmente segura o sistema quando algo quebra** | [↗](https://alexpimenta.hashnode.dev) | Sistema distribuído falha. A pergunta útil não é se vai falhar. É o que acontece quando... | Varies |
+| **Uncensored Qwen4 copies obey injected instructions up to 10x more often** | [↗](https://maslennikov.substack.com) | Removing refusals also removes resistance to prompt injection. 8,568 agent episodes: original Qwen4-35B-A3B vs two popular uncensored copies. | Varies |
 | **Utsav Shah** | [↗](https://medium.com/@utsavpshah) | Read writing from Utsav Shah on Medium. Curious \| Reader \| Maker | Varies |
 | **Utsav Shah** | [↗](https://utsavpshah.medium.com) | Read writing from Utsav Shah on Medium. Curious \| Reader \| Maker | Varies |
 | **validateHttp() Has No Async Machinery: A Trace From Signal Forms Down to fetch() 🔍🚀** | [↗](https://ggalassi.substack.com) | Let's be honest: async validation is the part of any forms library where you brace yourself.... | Varies |
