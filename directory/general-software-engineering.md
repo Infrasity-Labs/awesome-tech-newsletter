@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **279 newsletters**
+[← Back to the directory](../README.md) · **280 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -152,6 +152,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **No Kill Switch** | [↗](https://no-kill-switch.ghost.io) | There's no kill switch on awesome. The personal blog of Sebastian Gebski. | Varies |
 | **Nobuteru’s Substack** | [↗](https://nobuteru.substack.com) | My personal Substack | Varies |
 | **Nothing new. Exit code 0.** | [↗](https://tothenoc.substack.com) | Originally published at tothenoc.substack.com A check that cannot fail is not a check. Last week... | Varies |
+| **Offline sync for field-force apps: designing for bad networks with Laravel and Flutter** | [↗](https://jensinfotech.hashnode.dev) | Field sales staff spend much of the day in basements, godowns and on highways where mobile data comes... | Varies |
 | **On Coding** | [↗](https://medium.com/on-coding) | Thoughts about writing code | Varies |
 | **One Dev, Four Specialists: My Agent Team for OpenCode 🧑‍💻** | [↗](https://domenicotenace.substack.com) | Overview Hey everyone 👋 For a long time my OpenCode workflow was one agent, one giant... | Varies |
 | **One MCP server, five auth shapes: per-seat door credentials when a client can't send a header** | [↗](https://liminaljermo.substack.com) | Here's a problem I didn't expect to be the blocker. I had three model seats — ChatGPT, Gemini,... | Varies |

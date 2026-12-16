@@ -2,7 +2,7 @@
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.
 
-[← Back to the directory](../README.md) · **256 newsletters**
+[← Back to the directory](../README.md) · **257 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -156,6 +156,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **Python's Byte** | [↗](https://pythonsbyte.substack.com) | Unconventional Python and ML Tricks. Delivered weekly | Varies |
 | **PythonIQ** | [↗](https://medium.com/pythoniq) | Take your Python coding to the next level and learn from others with these practical, thought-provoking, and insightful articles. We’re all about programming in Python. | Varies |
 | **Rank Local Business Leads in Python: A Simple Demand Score From Review Counts** | [↗](https://mantisleads.hashnode.dev) | If you scrape or export local business listings (from Google Maps, a directory, or your own CRM), you... | Varies |
+| **Reading a Mainframe Migration SOW as an Engineer: Scope, Parity and Exit** | [↗](https://xccelera.hashnode.dev) | How to read a mainframe migration statement of work line by line: check scope against your job list, write parity as a test, and list what you get back at exit. Includes a Python script. | Varies |
 | **Reason Codes Before Accuracy: Building an Explainable Claims-Triage Scorer in Python** | [↗](https://yeshwanthvepachadu.hashnode.dev) | Most machine learning tutorials end with an accuracy number. In insurance claims, that number is... | Varies |
 | **Regular Python tips and tricks digest** | [↗](https://habr.com/en/company/mailru/blog/458688/) | It is a new selection of tips and tricks about Python and programming from my Telegram-channel @pythonetc. ← Previous publications The \ symbol in regular string have special meaning. \t is tab... | Varies |
 | **Ruby Digest - Simple Aggregator for Rubyists who don't want to miss anything** | [↗](http://rubydigest.vinsol.com/) | Ruby Digest - Simple Aggregator for Rubyists who don't want to miss anything | Varies |
