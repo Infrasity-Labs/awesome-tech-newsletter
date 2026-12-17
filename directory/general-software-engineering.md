@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **280 newsletters**
+[← Back to the directory](../README.md) · **283 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -108,6 +108,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **I Audited My Trading Bot Using a Brier Score. It Had No Skill.** | [↗](https://stfarm.substack.com) | I Audited My Trading Bot Using a Brier Score. It Had No Skill. I ran a weather trading bot... | Varies |
 | **I Built a Filipino Cooking App That Recommends Food Based on the Weather** | [↗](https://justpres.hashnode.dev) | One question gets asked in Filipino households all the time: "Ano ang lulutuin natin?" Sometimes... | Varies |
 | **I built a lead-intent pipeline on 1.75M posts/day for €10/day. It got 1 trial** | [↗](https://vivian-oliveres.hashnode.dev) | On September 15, I stopped Dwelverson. TL;DR Seven months solo on Dwelverson, a B2B lead-intent... | Varies |
+| **I built a live CRM as a final-year student. Here is what shopkeepers taught me.** | [↗](https://devrajbuilds.hashnode.dev) | Originally published on my blog, Devraj Builds:... | Varies |
 | **I built a newsletter swap tool, then learned the market had moved** | [↗](https://on.substack.com) | I started with a simple picture of a newsletter swap: two publishers agree to feature each other,... | Varies |
 | **I built a one-question feedback tool because research tools cost more than my app makes** | [↗](https://krishnachandranramachandran.substack.com) | There's a bird that rides around on rhinos, the oxpecker. It eats the ticks, which is the textbook... | Varies |
 | **I Built a Portfolio With a Time Machine: Two Complete Themes, One Site** | [↗](https://rei0322.hashnode.dev) | Most portfolios make you pick a lane: polished and professional, or personal and fun. I couldn't... | Varies |
@@ -235,6 +236,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **The Save Button That Did Nothing** | [↗](https://violetsoloveva.substack.com) | Have you ever clicked Save on a long form and watched absolutely nothing happen? No toast. No red... | Varies |
 | **The Schematic** | [↗](https://ryanspears.substack.com) | All things engineering, software, science, and business. | Varies |
 | **The Startup** | [↗](https://medium.com/swlh) | Get smarter at building your thing. Follow to join The Startup’s +8 million monthly readers & +772K followers. | Varies |
+| **The StoreFlux SDK is on npm: build your own storefront without rewriting the plumbing** | [↗](https://storeflux.hashnode.dev) | A custom storefront is where a shop gets its identity. The code underneath is mostly the same every... | Varies |
 | **The Tech Enabler** | [↗](https://thetechenabler.substack.com) | My personal Substack for my role as a tech enabler inside a large media company. I write about work, culture, and programming in general. My current series is all about tech trends and what I think teams should adopt or drop. | Varies |
 | **The Technically Challenged Newsletter** | [↗](https://technicallychallenged.substack.com) | "Tech made easy", exploring topics around technology in general, programming, learning to code, career growth, learning new technologies, tips and tricks, personal growth | Varies |
 | **The two-lane eval: model score vs product score for an MCP agent** | [↗](https://danielaydin.substack.com) | TL;DR A two-lane eval runs the same cases against the model alone (model lane) and through the... | Varies |
@@ -279,6 +281,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **You're Writing Paper Commands Wrong** | [↗](https://eande171.hashnode.dev) | You've probably written a CommandExecutor before. Everyone who's touched Bukkit has. Declare the... | Varies |
 | **Your Customer Paid Once. Why Did Your Laravel App Record It Twice?** | [↗](https://lioncoders.hashnode.dev) | A customer pays $49. Your Laravel app records the payment. The webhook response times out, so Stripe... | Varies |
 | **Your DDD Context Map Is Already in Your Foreign Keys** | [↗](https://backendengineeringadventures.substack.com) | Schemity's Context Map derives a DDD context map from the schema itself: each context view becomes a node, and every dependency arrow is backed by the... | Varies |
+| **Your form says “Enquiry sent”. Did the email arrive?** | [↗](https://learngloop.substack.com) | I simulated two enquiries. Both screens said “Enquiry sent”. One reached the test inbox exactly once.... | Varies |
 | **Your Green Test Suite Proves Nothing Until You Break It** | [↗](https://adammcclarin1.substack.com) | Open the file where your application limits a query to one customer. Find the line that does it.... | Varies |
 | **Your health check returns 200 while users get errors: 7 health check mistakes** | [↗](https://upordownonline.hashnode.dev) | A green health check and a broken site at the same time is common. Seven mistakes that cause it, with code for a health endpoint that tells the truth. | Varies |
 | **Your uptime SLA means nothing when the physical process can't wait for your rollback** | [↗](https://marius-newsletter-d94bcd.beehiiv.com) | There’s a conversation that happens when IT developers first encounter operational technology. It... | Varies |
