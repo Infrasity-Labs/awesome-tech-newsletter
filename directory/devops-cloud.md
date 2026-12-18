@@ -2,7 +2,7 @@
 
 Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 
-[← Back to the directory](../README.md) · **218 newsletters**
+[← Back to the directory](../README.md) · **219 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -94,6 +94,7 @@ Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 | **How to Block Over-Privileged IAM Roles in AWS Using Policy-as-Code** | [↗](https://victorokoroafor.hashnode.dev) | Chances are, your AWS account has an over-privileged IAM role right now, and you may not know which... | Varies |
 | **How to Digest a Docker Image** | [↗](https://maori.geek.nz/how-to-digest-a-docker-image-ca9fc7630b71) | How to Digest a Docker Image | Varies |
 | **How to not get triggered by DevOps and other buzzwords** | [↗](https://five9s.substack.com) | Practical advice for designing your SRE team and functions | Varies |
+| **How to review AWS CUR 2.0 costs without sending billing data to a third party** | [↗](https://reliableandlean.substack.com) | Every month, somebody has to answer the same question: "Why is the AWS bill what it is?" If you do... | Varies |
 | **I Built a Free AWS Cloud Practitioner (CLF-C02) Exam Simulator: 2,000 Questions, Timed Mocks and an AI Proctor** | [↗](https://shubham-works.hashnode.dev) | TL;DR: CloudPrep is a free practice simulator for the AWS Certified Cloud Practitioner (CLF-C02)... | Varies |
 | **I Built a Private Software Registry, and Four Different Tools Now Publish to It** | [↗](https://vivianokose.hashnode.dev) | Standing up Sonatype Nexus on AWS and publishing Java, Node, Python, and Docker artifacts through one private registry. | Varies |
 | **I built my ideal daily Python newsletter with AWS and Python** | [↗](https://cloudconsultant.dev/building-an-automated-email-newsletter-with-aws-and-python/) | I built my ideal daily Python newsletter with AWS and Python | Varies |

@@ -2,7 +2,7 @@
 
 Distributed systems, scalability and software architecture, from first principles to real-world case studies.
 
-[← Back to the directory](../README.md) · **76 newsletters**
+[← Back to the directory](../README.md) · **77 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -45,6 +45,7 @@ Distributed systems, scalability and software architecture, from first principle
 | **Musings on computer systems** | [↗](https://buttondown.email/nelhage) | This is my occasional newsletter, for my thoughts and explanations on assorted topics in software engineering and computer systems. It also receives notifications about new blog posts from my blog. Content clusters around my areas of expertise and interest in computer systems engineering, including testing, performance, and engineering system architecture and organization design, but I also wander further afield from time to time. In addition to my blog, I aspire to use this newsletter as a place to work through thoughts in a rougher form, and flesh out work-in-progress ideas; in practice, much of the time it just gets the blog posts links. | Varies |
 | **My thoughts on Vertical Slices, CQRS, Semantic Diffusion and other fancy words** | [↗](https://www.architecture-weekly.com/p/my-thoughts-on-vertical-slices-cqrs) | Vertical Slices in software architecture are pictured right now as the best thing since sliced bread. I won’t try to hide that, like it. I've written about CQRS and Vertical Slices over the years - how to slice the codebase effectively, shown examples, and explained why generic doesn't mean simple, yet…I still get questions about Vertical Slices Architecture (VSA). After a recent Discord discussion, I want to share some additional thoughts on how I see Vertical Slices Architecture, how it relates to CQRS, what different slicing strategies are, and (of course) the tradeoffs. | Varies |
 | **Nodestonanoseconds** | [↗](https://nodestonanoseconds.substack.com) | Description unavailable (Blocked by Cloudflare). | Varies |
+| **One Shop, 10 Million Users: 10 System Design Concepts That Actually Matter** | [↗](https://preetchokshi.hashnode.dev) | Imagine you run an online shop. On day one, one server and one database are enough. Then a sale goes... | Varies |
 | **Orkhan Huseynli** | [↗](https://medium.com/@orkhanscience) | Read writing from Orkhan Huseynli on Medium. Software Engineer, History enthusiast. LinkedIn: https://www.linkedin.com/in/huseynli Substack: https://orkhanscience.substack.com | Varies |
 | **Orkhan Huseynli** | [↗](https://orkhanscience.medium.com) | Read writing from Orkhan Huseynli on Medium. Software Engineer, History enthusiast. LinkedIn: https://www.linkedin.com/in/huseynli Substack: https://orkhanscience.substack.com | Varies |
 | **PostgreSQL Jsonb – Powerful Storage for Semi-Structured Data** | [↗](https://www.architecture-weekly.com/p/postgresql-jsonb-powerful-storage) | Object-oriented or relational? Why not both? Let's look on PostgreSQL JSONB column type and how it can help you to deliver your applications faster. We dived into how it's stored, when and why it can be as performant as regular approach, and cases when we need to do tradeoffs. | Varies |

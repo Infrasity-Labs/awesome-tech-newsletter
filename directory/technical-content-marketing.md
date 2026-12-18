@@ -2,7 +2,7 @@
 
 Writing, documentation and content strategy for technical products.
 
-[← Back to the directory](../README.md) · **7 newsletters**
+[← Back to the directory](../README.md) · **8 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -12,4 +12,5 @@ Writing, documentation and content strategy for technical products.
 | **Making Your Writing Work Harder For You** | [↗](https://training.kalzumeus.com/newsletters/archive/content-marketing-strategy) | Using teaching -- via writing, speaking, and the like -- to sell more software. | Varies |
 | **Should you write blog posts or email newsletters?** | [↗](http://customer.io/blog/Blog-post-or-newsletter-content-marketing.html) | Stay ahead with the latest tips, best practices, updates, and expert insights to optimize your messaging strategy. | Varies |
 | **Show HN: Engineering.fyi – Search across tech engineering blogs in one place** | [↗](https://engineering.fyi/) | Show HN: Engineering.fyi – Search across tech engineering blogs in one place | Varies |
+| **Show HN: I built a site to find the best newsletters** | [↗](https://inboxworld.io/) | Play Snake instantly in your browser at Arcade.now. Free, with no download or signup. | Varies |
 | **Show HN: Summarize your Git commit history with ChatGPT** | [↗](https://www.npmjs.com/package/git-ai-summary) | Show HN: Summarize your Git commit history with ChatGPT | Varies |

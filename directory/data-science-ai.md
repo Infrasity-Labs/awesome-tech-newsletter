@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **468 newsletters**
+[← Back to the directory](../README.md) · **469 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -298,6 +298,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Show HN: AI Weekly – Hand-picked resources and news on AI in your inbox** | [↗](http://aiweekly.co/issues/2) | Andrew Ng on life, creativity and failure. AI news, research, and analysis — delivered 3x/week to 45,000+ professionals. | Varies |
 | **Show HN: AICurate – AI news curation platform for associations** | [↗](https://www.aicurate.news) | AICurate lets professional associations and organizations create their own AI-curated news hubs. Configure your industries, topics, and sources - the platform discovers, curates, and delivers relevant articles to your members via a branded portal and email digests. | Varies |
 | **Show HN: Alba – Earn and bid on unique software using idle AI credits** | [↗](https://alba-run.vercel.app/) | A Claude Code plugin that builds micro-MVPs autonomously. Earn tokens for every task, trade projects in live auctions. | Varies |
+| **Show HN: An AI marketing tool for non-marketing people** | [↗](https://markebility.com/) | We get local service businesses found on Google and make the phone ring. Google Business Profile management, local SEO, and fast websites for the trades. | Varies |
 | **Show HN: An extension for transforming website content into bilingual text** | [↗](https://www.biread.com) | Biread: Language learning tool offer free AI translates web pages between English and over 100 other languages. Learn from native materials, including YouTube. | Varies |
 | **Show HN: Apricot – because RSS won't come back unless we move it forward** | [↗](https://app.theapricot.io) | Use Apricot's AI-powered web app to find the best content for any occasion. | Varies |
 | **Show HN: Are AI competitor newsletters useful?** | [↗](https://newsletrix.com/) | Newsletrix is an AI newsletter analytics dashboard that checks competitor newsletters, detects ESPs, scores subject lines, and delivers SWOT insights. Free plan, no credit card. | Varies |

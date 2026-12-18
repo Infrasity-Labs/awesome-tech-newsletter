@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **283 newsletters**
+[← Back to the directory](../README.md) · **284 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -82,6 +82,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Filip K: Freedom Newsletter** | [↗](https://filipk.beehiiv.com) | Merging technology, economics and self-improvement in the pursuit of freedom | Varies |
 | **Fine-tuning a 1.7B model at 3.2 GB VRAM — building FineTune Studio** | [↗](https://pranjulrathour.hashnode.dev) | How FineTune Studio runs QLoRA fine-tuning end to end in a browser, on hardware a student can actually afford, with honest base-vs-tuned evaluation. | Varies |
 | **Five ways Claude prompt caching quietly breaks on Amazon Bedrock** | [↗](https://harisfarooq.substack.com) | Requests still return 200. You just pay full price again. Five causes from this quarter's bug reports, and a limit I measured: 21 blocks hit, 22 miss. | Varies |
+| **From pixels to centimetres: calibrating a behaviour video without fooling yourself** | [↗](https://videotracking.hashnode.dev) | Every distance, speed and zone time that comes out of a video tracker is only as good as the... | Varies |
 | **Getting Started with Clojure** | [↗](https://itsvinayak.hashnode.dev) | Introduction Clojure is a functional programming language and dialect of the Lisp... | Varies |
 | **GPQA Diamond Has 198 Questions: What the Hugging Face Leaderboard's 115 Rows Can and Cannot Rank** | [↗](https://epochai.substack.com) | An audit of the Hugging Face GPQA Diamond leaderboard: 115 unverified rows, 198 questions, and which open-model gaps survive sampling noise. | Varies |
 | **gpt-5 and o3 shut down December 11: a find-and-replace would rewrite 274 table rows** | [↗](https://sunnatulla.hashnode.dev) | OpenAI shuts down gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro on December 11. The dated... | Varies |
