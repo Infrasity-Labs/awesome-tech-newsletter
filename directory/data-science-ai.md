@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **469 newsletters**
+[← Back to the directory](../README.md) · **473 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -127,6 +127,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Engraved** | [↗](https://engraved.ghost.io) | Jonas Degrave's commentary on machine learning and the quest for artificial intelligence. | Varies |
 | **Erikexplores** | [↗](https://erikexplores.substack.com) | Software development, space exploration, green energy and microprocessors | Varies |
 | **Esimit Karlgusta** | [↗](https://medium.com/@karlgusta) | Read writing from Esimit Karlgusta on Medium. Founder @ Hireva \| Building an AI resume optimization platform that helps job seekers beat ATS filters and land more interviews | Varies |
+| **execlock 0.5.0: one audit of everything your AI tools run, install and leak** | [↗](https://gkcodes.hashnode.dev) | When I released execlock, it did one thing. It listed every file your AI coding tools run without... | Varies |
 | **Ezebunandu** | [↗](https://ezebunandu.substack.com) | Exploring technology through beginner's eyes. | Varies |
 | **Favorite Machine Learning and Data Science Blogs, Podcasts and Newsletters** | [↗](http://businessoverbroadway.com/favorite-data-science-and-machine-learning-blogs-podcasts-and-newsletters) | Favorite Machine Learning and Data Science Blogs, Podcasts and Newsletters | Varies |
 | **Find leaked secrets in Git and rotate them before they are used** | [↗](https://rokkhe.hashnode.dev) | This article was first published on the Rokkhe blog on Hashnode. It was drafted with AI assistance... | Varies |
@@ -199,6 +200,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Inside a network of AI-generated newsletters targeting "small town America"** | [↗](https://www.niemanlab.org/2025/01/inside-a-network-of-ai-generated-newsletters-targeting-small-town-america/) | Good Daily, which operates in 47 states and 355 towns and cities across the U.S., is run by one person. | Varies |
 | **Intrepidai** | [↗](https://intrepidai.substack.com) | Fueling robotics ambitions. Stories from intrepid developers. | Varies |
 | **Is Meta destroying its engineering organization?** | [↗](https://newsletter.pragmaticengineer.com/p/why-is-meta-destroying-its-engineering) | Leadership at the social media giant has been on an AI-fueled rampage through its engineering org. We report what’s happened | Varies |
+| **Is the "AI developer"a threat to jobs – or a marketing stunt?** | [↗](https://newsletter.pragmaticengineer.com/p/is-the-ai-developera-threat-to-jobs) | One startup released “the first AI software engineer,” while another aims to build a “superhuman software engineer.” As intimidating as these sound: what if it’s more marketing than reality? | Varies |
 | **Jak wdrożyć NovaReach AI Authority Engine™ – praktyczna metodologia budowania autorytetu marki w SEO, GEO i AI Search** | [↗](https://krzysztofgumiela.substack.com) | SEO przestaje być wyłącznie walką o pozycję pojedynczej strony w wynikach wyszukiwania. Wraz z... | Varies |
 | **Jan Schmitz** | [↗](https://medium.com/@janschmitz_80340) | Read writing from Jan Schmitz on Medium. Building PinkLion, portfolio tracking for retail investors. Writing about applied AI, bootstrapping SaaS. - pinklion.xyz | Varies |
 | **Jasebroderick** | [↗](https://jasebroderick.substack.com) | Working on my art | Varies |
@@ -401,6 +403,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **the outside edge** | [↗](https://robindhara.substack.com) | A founder-operator lens on the world of trust, transparency and craft in AI, Media, Finance and Business at the sharp edge of storytelling. | Varies |
 | **The path to AI FDE #01: Anatomy of an LLM app request** | [↗](https://dhanushkumarsivaji.substack.com) | I've spent 8+ years building React/TypeScript front ends. Now I'm learning applied AI in public,... | Varies |
 | **The Pragmatic Engineer** | [↗](https://newsletter.pragmaticengineer.com) | Big Tech and startups, from the inside. Highly relevant for software engineers, AI engineers and engineering leaders, useful for those working in tech. | Varies |
+| **The Pulse #85: is the "AI developer"a threat to jobs – or a marketing stunt?** | [↗](https://newsletter.pragmaticengineer.com/p/the-pulse-85) | One startup released “the first AI software engineer,” while another aims to build a “superhuman software engineer.” As intimidating as these sound: what if it’s more marketing than reality? | Varies |
 | **The real cost of AI inference is not the token price** | [↗](https://ahmedjaffar.substack.com) | Most teams track their AI spend the wrong way. They look at the price per million tokens and call... | Varies |
 | **The Real Cost of AI-Generated Code Nobody Talks About: Maintenance** | [↗](https://alexrogov.hashnode.dev) | Coverage theater, review fatigue, and the duplicate-implementation problem that shows up months after AI-generated code ships. | Varies |
 | **The Systemic Collapse of the AI Industry: A Crisis of Ideology, Hardware, Finance, and Ethics** | [↗](https://olehpolishchuk.substack.com) | MANIFESTO AND THE CONCEPT OF REASONABLE SUFFICIENCY By Oleh Polishchuk (Senior Subject... | Varies |
@@ -432,6 +435,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **We let AI write the code. We just don't let it check its own work.** | [↗](https://lingchong.substack.com) | prompt → context → harness — the word keeps changing, the bar never moved. The actual rules four of us use to ship AI-written code we can stand behind. | Varies |
 | **We Need an FAA for Artificial Intelligence regulation is needed to keep AI safe** | [↗](https://www.bloomberg.com/opinion/newsletters/2025-07-07/the-us-needs-an-faa-for-ai-talent-war-chatbot-safety) | We Need an FAA for Artificial Intelligence regulation is needed to keep AI safe | Varies |
 | **We shipped faster. The debt did too.** | [↗](https://jeelvankhede.hashnode.dev) | AI sped up how fast I ship code. It never sped up how fast I understand it. Six months in, the debt caught up. | Varies |
+| **We tested our AI assistant with AI users and an AI judge — here's what broke** | [↗](https://asndop.hashnode.dev) | We tested our website's AI assistant with simulated users and a fact-checking AI judge. What broke, why our 94% local score fell to 71%, and what fixed it. | Varies |
 | **Weavr** | [↗](https://weavr.substack.com) | Description unavailable (Blocked by Cloudflare). | Varies |
 | **Weekly AI** | [↗](https://marinamele.substack.com) | The weekly AI roundup to stay ahead of the latest news and innovations. Clear summaries, key trends, top product releases. | Varies |
 | **Weekly Machine Learning Open Source Roundup** | [↗](https://blog.pocketcluster.io/category/index/) | Weekly Machine Learning Open Source Roundup | Varies |

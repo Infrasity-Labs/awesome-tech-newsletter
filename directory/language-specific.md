@@ -2,7 +2,7 @@
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.
 
-[← Back to the directory](../README.md) · **257 newsletters**
+[← Back to the directory](../README.md) · **258 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -102,6 +102,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **Java Weekly 29/15: Java9, String Performance, CDI 2.0** | [↗](http://www.thoughts-on-java.org/java-weekly-2915/) | I’m sorry to tell you that I will no longer publish the Java Weekly series. I know that a lot of you liked this series and I really enjoyed writing it. But based on my understanding of 2 recent court decisions and the blog posts of several German lawyers, publishing links to other websites puts me at... | Varies |
 | **Java Weekly 48: Modern APIs, Entity Graph, Agile Specs and More** | [↗](http://www.thoughts-on-java.org/2014/12/java-weekly-48.html) | I’m sorry to tell you that I will no longer publish the Java Weekly series. I know that a lot of you liked this series and I really enjoyed writing it. But based on my understanding of 2 recent court decisions and the blog posts of several German lawyers, publishing links to other websites puts me at... | Varies |
 | **Java Weekly: Missing stream method, Java 9 overview and more** | [↗](http://www.thoughts-on-java.org/2014/09/java-weekly-11-missing-stream-method.html) | I’m sorry to tell you that I will no longer publish the Java Weekly series. I know that a lot of you liked this series and I really enjoyed writing it. But based on my understanding of 2 recent court decisions and the blog posts of several German lawyers, publishing links to other websites puts me at... | Varies |
+| **JavaWeekly 19/15: Jigsaw, Java8 concurrency, vJUG book club** | [↗](http://www.thoughts-on-java.org/javaweekly-1915-jigsaw-java8-concurrency-vjug-book-club/) | JavaWeekly 19/15: Jigsaw, Java8 concurrency, vJUG book club | Varies |
 | **JetBrains April 2014 Newsletter – IntelliJ IDEA 13.1 and Java 8, WebStorm 8...** | [↗](http://info.jetbrains.com/rs/jetbrains/images/2014_04_April_JetBrains_Newsletter.html) | JetBrains April 2014 Newsletter – IntelliJ IDEA 13.1 and Java 8, WebStorm 8... | Varies |
 | **JVM Weekly** | [↗](https://vived.substack.com) | From the latest updates in JVM languages like Java, Kotlin, and Scala to emerging technologies like GraalVM and Quarkus, this newsletter covers a wide range of topics that are of interest to developers and tech enthusiasts. | Varies |
 | **Karlijn Willems** | [↗](https://medium.com/@kacawi) | Read writing from Karlijn Willems on Medium. Data Scientist @Quantexa | Varies |

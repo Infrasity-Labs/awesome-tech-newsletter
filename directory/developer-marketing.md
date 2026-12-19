@@ -2,7 +2,7 @@
 
 Marketing to developers: content, community, developer relations and brand for technical audiences.
 
-[← Back to the directory](../README.md) · **41 newsletters**
+[← Back to the directory](../README.md) · **42 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -15,6 +15,7 @@ Marketing to developers: content, community, developer relations and brand for t
 | **Derek Haynes** | [↗](https://medium.com/@dlite) | Read writing from Derek Haynes on Medium. Working on whisk-ml.org. | Varies |
 | **Developer Relations - The Book** | [↗](https://devrelbook.substack.com) | Book Development Diary & DevRel Musings | Varies |
 | **Developer Relations vs. Public Relations** | [↗](https://newsletter.aravind.dev/issues/developer-relations-vs-public-relations-773623) | Developer Relations vs. Public Relations | Varies |
+| **Developers Remote Work Report [pdf]** | [↗](https://www.offerzen.com/marketing/tools/2020_OfferZen_Remote_Work_Poll_Report_SA_Newsletter.pdf) | Developers Remote Work Report [pdf] | Varies |
 | **DevRel in AI: What Works for AI Companies** | [↗](https://harpreetsahota.substack.com) | A plain-language guide to DevRel (developer relations) at AI companies: what earns developer trust, what wastes budget, and the work I've built. | Varies |
 | **DevRel Weekly** | [↗](https://devrelweekly.com/) | DevRel Weekly | Varies |
 | **DevRel Weekly Year One: Patterns, Projections, Plans** | [↗](https://www.marythengvall.com/blog/2019/2/8/devrel-weekly-year-one-patterns-projections-and-plans) | It’s been just over one year since I launched DevRel Weekly and what a year it’s been! The Developer Relations industry has matured a lot in the last few years and this past year was no exception. Keep reading to dig into the data about what's happened in the DevRel industry in the past year and | Varies |

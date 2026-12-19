@@ -2,7 +2,7 @@
 
 Distributed systems, scalability and software architecture, from first principles to real-world case studies.
 
-[← Back to the directory](../README.md) · **77 newsletters**
+[← Back to the directory](../README.md) · **78 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -55,6 +55,7 @@ Distributed systems, scalability and software architecture, from first principle
 | **Show HN: A writing coach that's not allowed to write your sentences** | [↗](https://app.oghmere.com/try/HACKERNEWS2026) | Paste a page of your writing and get a full editorial review — what works, and the questions worth asking about the rest. No account needed. | Varies |
 | **Show HN: I’m building an autonomous business run by ChatGPT** | [↗](https://airfeed.co/) | Show HN: I’m building an autonomous business run by ChatGPT | Varies |
 | **Show HN: The raw truth about self-publishing first technical book** | [↗](https://newsletter.fractionalarchitect.io/p/45-the-raw-truth-about-self-publishing) | Want to write a technical book? Think twice. Here is my story of self-publishing a software architecture book—from the initial decision through writing, pricing, and real sales numbers. | Varies |
+| **Show HN: Whiteboard (YC W26) – code review for the 10k-line PR** | [↗](https://whiteboard.build/) | Whiteboard turns pull requests into visual, interactive RFCs. Start with the architecture, then click any diagram to zoom down to the diff. | Varies |
 | **Software Architecture and Philosophical Anthropology** | [↗](https://michaelmangialardi.substack.com) | On Humans and Agents | Varies |
 | **Software Architecture Is About Things Hard to Change** | [↗](https://tomasjurasek.substack.com) | Software Design Notes is a practical publication about modern software architecture and system design. It focuses on mental models, architecture primitives, and real-world trade-offs learned from modernizing large, distributed systems. | Varies |
 | **Software Architecture with Grady Booch** | [↗](https://newsletter.pragmaticengineer.com/p/software-architecture-with-grady-booch) | Today, I’m thrilled to be joined by Grady Booch, a true legend in software development. Grady is the Chief Scientist for Software Engineering at IBM, where he leads groundbreaking research in embodied cognition. | Varies |

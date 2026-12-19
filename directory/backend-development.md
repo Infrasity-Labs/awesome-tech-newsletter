@@ -2,7 +2,7 @@
 
 Servers, APIs and databases, and the languages and frameworks behind them.
 
-[← Back to the directory](../README.md) · **227 newsletters**
+[← Back to the directory](../README.md) · **228 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -180,6 +180,7 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **Show HN: Free Coffee via Octopus Energy's Internal GraphQL API** | [↗](https://frontbot.com/blog/how-i-automated-octopus-energy-coffee/) | A one-shot technical teardown of automating Octoplus coffee reward claims. | Varies |
 | **Show HN: Get real-time alerts when your keywords are mentioned on HN and Reddit** | [↗](https://pingnews.io/) | Show HN: Get real-time alerts when your keywords are mentioned on HN and Reddit | Varies |
 | **Show HN: GraphQL Tweetletter – Weekly digest of most interesting GraphQL Tweets** | [↗](https://tweets.dgraph.io/) | Show HN: GraphQL Tweetletter – Weekly digest of most interesting GraphQL Tweets | Varies |
+| **Show HN: Helo – An email API from former Postmark folks** | [↗](https://www.helohq.com) | We obsess over getting your emails to the inbox (so you don't have to). Start sending in minutes. Only pay for what you use. | Varies |
 | **Show HN: Hidden Signal – Newsletter digest with web dashboard and scheduling** | [↗](https://hiddensignal.app) | Behold My Awesome Project! | Varies |
 | **Show HN: HNBrew – Daily/weekly Hacker News digest emails (hndigest replacement)** | [↗](https://hnbrew.com) | Get the top Hacker News stories delivered to your inbox. Your daily brew of the best tech news. | Varies |
 | **Show HN: I built Pokémon Sleep with Rails, but for boosting focus** | [↗](https://www.focumon.com?from=hackernews) | Turn your daily goals into a multiplayer adventure! Boost productivity while collecting 100+ monsters! | Varies |
