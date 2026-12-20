@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **284 newsletters**
+[← Back to the directory](../README.md) · **288 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -56,6 +56,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Changing one number from 32 to 34 made a Postgres query 6,000 faster. Here's exactly why.** | [↗](https://depthfirst.hashnode.dev) | Who this is for: anyone who has seen a Postgres query that should be fast but isn't, and EXPLAIN... | Varies |
 | **ChatGPT serves 800 million users from one Postgres primary. Here's how 🐘** | [↗](https://mahmad.hashnode.dev) | The five fixes OpenAI used to scale PostgreSQL for ChatGPT, explained with an interactive diagram you can break. | Varies |
 | **Checklist tối ưu tốc độ WordPress: 9 việc mình luôn làm cho mọi website mới** | [↗](https://muatheme.hashnode.dev) | Một website WordPress chậm thường không chậm vì một nguyên nhân lớn, mà vì nhiều thứ nhỏ cộng lại:... | Varies |
+| **Checkly vs Cronitor vs UptimeRobot (December 2026): Free Synthetic Monitoring & Cron Alerting APIs Compared** | [↗](https://kiyoru365.substack.com) | Non-Affiliate Disclosure: This post contains no affiliate links — zero. No vendor paid for or... | Varies |
 | **CISA KEV catalog: a working sysadmin's guide to actually using it** | [↗](https://the-patch-window.beehiiv.com) | Most enterprise teams know the CISA Known Exploited Vulnerabilities catalog the same way they know... | Varies |
 | **Claude Code keeps a diary of why your cache broke** | [↗](https://six502.substack.com) | On Monday I told the internet that editing CLAUDE.md makes Claude Code throw its prompt cache away.... | Varies |
 | **Claude Code, Codex and Antigravity passed every test. Then I broke their code 120 times.** | [↗](https://agenticlab.substack.com) | Originally published at... | Varies |
@@ -67,6 +68,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **creative coding space** | [↗](https://medium.com/creative-coding-space) | generating art from code // playgrd.com // instagram.com/playgrdstar/ | Varies |
 | **Creative Mornings** | [↗](https://duckduckgo.com/?q=!ducky+%22Creative+Mornings%22+newsletter) | Get inspired, no matter where you are. | Varies |
 | **Creative Mornings** | [↗](https://duckduckgo.com/?q=!ducky+"Creative+Mornings"+newsletter) | Get inspired, no matter where you are. | Varies |
+| **Cron jobs explained: how to make your website do things on a schedule** | [↗](https://webhostgb.substack.com) | Five time fields, then the command to run. Every website has jobs that need doing at set times.... | Varies |
 | **Cron'd Claude Agents: A Maintenance Log** | [↗](https://labyrinthanalytics.substack.com) | Running a fleet of twenty Claude agents on a launchd schedule teaches you fast that scheduler... | Varies |
 | **Data contracts for agents: what they miss and how to test meaning** | [↗](https://andrewrjones.substack.com) | TL;DR. A data contract is a written, checked agreement between the people who produce or own a... | Varies |
 | **Day 2 of Demolishing my Stack of Unfinished Projects** | [↗](https://codenificient.hashnode.dev) | Published on Jul 13th, 2022 As they say, another day, another dollar Today was a good day... | Varies |
@@ -170,6 +172,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Placeholders are not labels — Web HIG tip #4** | [↗](https://thewebhig.hashnode.dev) | A placeholder looks like a label right up until the user starts typing. Then the only hint about what... | Varies |
 | **Plain Japanese in, ComfyUI workflow out** | [↗](https://plainaiphone.substack.com) | This week the Japanese timeline was less about new models and more about wiring them into tools people already use. | Varies |
 | **Pointer** | [↗](https://www.pointer.io/) | A reading club for software developers focusing on engineering leadership and best practices. | Bi-weekly |
+| **Preserving Foreign 3PL and Fraud Holds in Self Serve Shopify Order Editing** | [↗](https://stackopsdev.hashnode.dev) | Letting Shopify shoppers fix a shipping address or swap a size right after checkout cuts support... | Varies |
 | **Printing Bangla receipts on a cheap thermal printer straight from the browser** | [↗](https://tukri.hashnode.dev) | Tukri is a point-of-sale app for small shops in Bangladesh. Shopkeepers asked for receipts to come... | Varies |
 | **Production Incident #001: Disk 100% Full, Writes Failing, CPU Normal** | [↗](https://abdullahbinamin.hashnode.dev) | This is a production scenario based on a common failure pattern, written as an incident drill. The... | Varies |
 | **Putting a Live Interpreter Inside Any Meeting App: Lessons from Routing Translated Speech on macOS and Windows** | [↗](https://parley.hashnode.dev) | I built Parley, a desktop live interpreter, because I join a lot of international meetings and my... | Varies |
@@ -263,6 +266,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Vasu’s Newsletter** | [↗](https://vasupasupuleti.substack.com) | I write about technology, leadership, and career growth. Deep dives into things I'm genuinely working through. | Varies |
 | **Vertical Models Just Stole the Inference Stack** | [↗](https://gradientflow.substack.com) | Timestral, CERN Flare, and Kronos prove domain-specific models restructure deployment, not just benchmarks. | Varies |
 | **Voice-agent orchestration without speculative side effects** | [↗](https://iamdgarcia.substack.com) | A design walkthrough of voice-agent preparation, authorized lookups, obsolete evidence and verified completion. Pseudocode, not a latency benchmark. | Varies |
+| **We rotate free promotions across our iOS apps, three days free each with one day between, and the schedule only says the earliest** | [↗](https://sidegiants.substack.com) | Fixed calendar dates for rotating free promotions pile up prep work. We schedule an order instead: each app finishes a checklist, takes the next open slot, stays free three days, and the next starts a day later. | Varies |
 | **What 6 Months in Production Taught Me About Biometric Gate Control: Race Conditions, Ghost Fingerprints, and Building a System That Actually Works** | [↗](https://imlakshay08-complete-ruby-on-rails.hashnode.dev) | A follow-up to my previous two posts on connecting a ZK fingerprint device to Rails. This one is... | Varies |
 | **What Actually Happens When You UPDATE a Row in PostgreSQL?** | [↗](https://guidetodevelopment.hashnode.dev) | Most developers think of a PostgreSQL table like this: users id \| age 1 \|... | Varies |
 | **What an anonymous feedback inbox should store — and what it should not** | [↗](https://plopino.hashnode.dev) | A practical account of rate limits, safe rendering, permissions, and deliberate data omissions in a small anonymous feedback inbox. | Varies |

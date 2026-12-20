@@ -2,7 +2,7 @@
 
 Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 
-[← Back to the directory](../README.md) · **219 newsletters**
+[← Back to the directory](../README.md) · **221 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -148,6 +148,7 @@ Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 | **Scheduling HN Digest Slack Message Using AWS Lambda** | [↗](https://medium.freecodecamp.org/scheduling-slack-messages-using-aws-lambda-e56a8eb22818) | By Slobodan Stojanovic Migrating to serverless brings a lot of questions. How do you do some of the non-serverless tasks, such as a cronjob in a serverless application? Let’s say you have a small Slack app that sends the top five stories from Hacker ... | Varies |
 | **Securing Azure Functions: Use Managed Identities Over Connection Strings** | [↗](https://techworldofflorian.substack.com) | How to secure Azure Functions without connection strings. A practical guide to connecting Storage Accounts using Managed Identities and Azure RBAC. | Varies |
 | **Self-Hosting LLMs on Kubernetes: When vLLM Beats Managed APIs on Cost** | [↗](https://thecybersidekick.beehiiv.com) | Self-host LLMs on Kubernetes with vLLM to cut inference costs 60-80%. Learn breakeven analysis, GPU scheduling, and production architecture for platform engineers. | Varies |
+| **Self-hosting n8n with Docker Compose, and the two things to set up on day one** | [↗](https://samortiz.hashnode.dev) | Self-hosting n8n is about ten minutes if Docker is already on the box. The part people skip is what... | Varies |
 | **September roundup of Azure and AWS releases** | [↗](https://n4stack.io/2018/10/02/cloudstackd-september-newsletter/) | September roundup of Azure and AWS releases | Varies |
 | **Sheep Code** | [↗](https://sheepcode.substack.com) | Hear our insights on software engineering, cloud, and tech. | Varies |
 | **Show HN: An easy to read overview of your AWS Reserved Instances** | [↗](https://www.cloudforecast.io/blog/AWS-Reserved-Instances-Weekly-Report/) | Track AWS reserved instances with weekly reports, proactive alerts, and historic views to spot underused or expiring investments fast. | Varies |
@@ -225,3 +226,4 @@ Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 | **Your Server Says "Running." So Why Can't You Connect?** | [↗](https://hksoldev.hashnode.dev) | A simple guide to cloud networking: VCNs, subnets, route tables, gateways, and security lists, using... | Varies |
 | **Your Terraform State Is Lying to You. I Built the Tool That Proves It.** | [↗](https://edwinjonathand-devops.hashnode.dev) | The Quiet Failure Mode Every AWS Team Pretends Doesn't Exist I Found the Gap Every DevOps... | Varies |
 | **Zenny’s Weekly Cloud Link Roundup – DevOps Culture, IaaS, OpenShift, SugarCRM** | [↗](http://blog.zenoss.com/2012/05/zennys-cloud-links-55-devops-culture-iaas-openshift-sugarcrm/?utm_source=News.Ycombinator.com&utm_medium=Social+Media&utm_content=cl55&utm_campaign=Hacker+News+Link ) | Zenny’s Weekly Cloud Link Roundup – DevOps Culture, IaaS, OpenShift, SugarCRM | Varies |
+| **Zero-Downtime GKE 1.36 Lifecycle Lab: Offline kind Proofing, Real Quota Traps & Readiness Probe RCA** | [↗](https://rajeevmishra.hashnode.dev) | TL;DR: Most Kubernetes tutorials stop at kubectl apply and never show what fails in real cloud... | Varies |
