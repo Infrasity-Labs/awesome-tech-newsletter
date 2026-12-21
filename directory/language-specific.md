@@ -2,7 +2,7 @@
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.
 
-[← Back to the directory](../README.md) · **258 newsletters**
+[← Back to the directory](../README.md) · **259 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -146,6 +146,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **PHP Weekly sent to 8.5k people** | [↗](http://phpweekly.com/archive/2014-02-20.html) | Archive. February 20, 2014. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
 | **PHP Weekly – August 8, 2013** | [↗](http://phpweekly.com/archive/2013-08-08.html) | Archive. August 8, 2013. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
 | **PHP Weekly. Curated news inspired by pythonweekly.com** | [↗](http://www.phpweekly.com) | PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
+| **Polymarket vs Kalshi Spreads and Prices: A Daily Odds Digest in Python** | [↗](https://cobaltfern.hashnode.dev) | Pull Kalshi and Polymarket markets in one normalized call, rank markets by bid/ask spread, line up the same question on both venues, and turn it into a daily digest in Python. Includes what it costs and where cross-venue comparisons go wrong. | Varies |
 | **Practicing Ruby, The Newsletter** | [↗](http://blog.rubybestpractices.com/posts/gregory/028-practicing-ruby.html) | Practicing Ruby, The Newsletter | Varies |
 | **Pycoder's Weekly Python Projects of 2012** | [↗](http://pycoders.com/2012/) | Your weekly dose of all things Python! A free weekly email newsletter for those interested in Python development and various topics around Python. | Varies |
 | **PyCoder’s Weekly Issue #347 (Python Newsletter)** | [↗](https://pycoders.com/issues/347) | CPython Governance, Python in 2018, Cool Projects, and More | Varies |

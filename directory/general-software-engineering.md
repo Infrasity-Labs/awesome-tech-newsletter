@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **288 newsletters**
+[← Back to the directory](../README.md) · **292 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -121,6 +121,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **I Built Kafka From Scratch to Understand how it actually works** | [↗](https://engineeringlair.hashnode.dev) | But Why?? I had used Kafka enough to know the terminology: topics, partitions, producers,... | Varies |
 | **I got tired of writing form backends, so I built Backforms** | [↗](https://backforms-blog.hashnode.dev) | Let me guess how your last "simple" contact form went. You finish the landing page. The design looks... | Varies |
 | **I listened to 200 Hausa recordings before training a voice on them** | [↗](https://bgod.hashnode.dev) | I am building a Hausa text-to-speech model for my MSc at Usmanu Danfodiyo University, Sokoto. Before... | Varies |
+| **I put nine web page tools into one Chrome extension** | [↗](https://tweakcss.hashnode.dev) | Edit a page live, measure it, take screenshots, and check its accessibility and SEO, without leaving the tab. | Varies |
 | **I put SSO in front of eleven self-hosted services — then locked myself out of all of them** | [↗](https://souveraenes-homelab.beehiiv.com) | Eleven self-hosted services. Eleven logins. And — being honest here — at least four of them had a... | Varies |
 | **I Rewrote One Exam Question Fifty Ways. First, the Answer Key Was Wrong.** | [↗](https://ramses203.substack.com) | Two readers said the same thing. Under the 3x-price comparison, Vinh said the next experiment should... | Varies |
 | **I Scored 1,000 Cold Leads and Only 40 Were Worth a Reply — Here's the Signal That Separated Them** | [↗](https://wuki.beehiiv.com) | P.S. If you want more sales-and-growth workflows like this one delivered to your inbox every week,... | Varies |
@@ -216,8 +217,10 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Software will eat software in a remote-first world** | [↗](https://themargins.substack.com) | The technology of business and the business of technology, by Ranjan Roy and Can Duruk. | Varies |
 | **Software=Magic for Most People, and We Often Forget That** | [↗](https://zerotousers.substack.com) | Each week, I talk about acquisition channels that work & are likely to work in the future. | Varies |
 | **SQLite error "no such column": usually missing quotes, plus 4 other causes** | [↗](https://craftstack.hashnode.dev) | You want the visitors who went into the room called Vault, so you write: SELECT name FROM visitors... | Varies |
+| **Stop Predicting Pixels: What a JEPA World Model Keeps and What It Throws Away** | [↗](https://pepperwoodpress.substack.com) | Yesterday's essay was about how small prediction errors build up along a rollout. Partway through I... | Varies |
 | **tech job drop 🌎 🚀** | [↗](https://farath.substack.com) | Discover fresh, cool tech jobs 🦄 | Varies |
 | **Telegram is becoming my control plane for vibe coding** | [↗](https://shreyshahh.substack.com) | The IDE is where code changes. Telegram is where the loops run. Telegram is becoming the control... | Varies |
+| **That black box doesn't redact your PDF: where the text really lives, and how to check** | [↗](https://flexfiles.hashnode.dev) | Every few months a court filing or a government report goes public with black bars over the sensitive... | Varies |
 | **The "Ghost Memory" Bug in Modern Browsers: How Hidden RAM Leaks Silently Slow Down Your Web Apps (And How to Fix It)** | [↗](https://agdenethmihiranga.hashnode.dev) | Have you ever noticed that a web application slows down after prolonged use? This is often caused by... | Varies |
 | **The 5-Layer Stack Behind Agents That Ship** | [↗](https://practicalainotes.substack.com) | Originally published on my site:... | Varies |
 | **The Average Is Nobody's Result** | [↗](https://harryfloyd.substack.com) | Computer-aided detection changed nothing on average. Split the readers and it helped the weak and hurt the best. Averages are mixtures, not effects. | Varies |
@@ -270,6 +273,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **What 6 Months in Production Taught Me About Biometric Gate Control: Race Conditions, Ghost Fingerprints, and Building a System That Actually Works** | [↗](https://imlakshay08-complete-ruby-on-rails.hashnode.dev) | A follow-up to my previous two posts on connecting a ZK fingerprint device to Rails. This one is... | Varies |
 | **What Actually Happens When You UPDATE a Row in PostgreSQL?** | [↗](https://guidetodevelopment.hashnode.dev) | Most developers think of a PostgreSQL table like this: users id \| age 1 \|... | Varies |
 | **What an anonymous feedback inbox should store — and what it should not** | [↗](https://plopino.hashnode.dev) | A practical account of rate limits, safe rendering, permissions, and deliberate data omissions in a small anonymous feedback inbox. | Varies |
+| **What Automated Accessibility Checkers Miss, and a 20-Minute Manual Test to Cover It** | [↗](https://pulxon.hashnode.dev) | Originally published on Pulxon Accessibility Notes. You ran an automated accessibility checker,... | Varies |
 | **What building an Australian tradie marketplace taught me about consent, RLS and static rendering** | [↗](https://quotepulse.hashnode.dev) | QuotePulse is a two-sided marketplace for local projects in Australia: a homeowner posts a job once,... | Varies |
 | **What Happens When 1 Million People Click Buy at Once?** | [↗](https://thebytemechanics.hashnode.dev) | Load balancers, through one tap in a big sale: round robin, health checks, the server that... | Varies |
 | **What I learned building a real talent funnel from SRS and Figma to QA, handover, and closing without a perfect ending.** | [↗](https://shakiran.hashnode.dev) | Hey everyone, If you followed my weekly Hashnode series, you already know the short version: eight... | Varies |

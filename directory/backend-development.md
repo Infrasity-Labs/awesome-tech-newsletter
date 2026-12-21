@@ -2,7 +2,7 @@
 
 Servers, APIs and databases, and the languages and frameworks behind them.
 
-[← Back to the directory](../README.md) · **228 newsletters**
+[← Back to the directory](../README.md) · **230 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -81,6 +81,7 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **How To Build Algorithmic Trading Systems in the US: A Developer's Guide to Forex APIs"** | [↗](https://microstructurendcode.hashnode.dev) | If you are a developer building an algorithmic trading system, connecting to a forex broker’s API... | Varies |
 | **How to build prototypes as a back-end engineer** | [↗](https://buildtechcareer.substack.com) | Build Tech Career is for experienced software engineers who want to move closer to real AI/ML systems work. | Varies |
 | **How to Detect and Fix Node.js Memory Leaks in Production (Step-by-Step Guide)** | [↗](https://mohamedbouhachimi.hashnode.dev) | Node.js is renowned for its high performance, event-driven architecture, and non-blocking I/O... | Varies |
+| **How to Get the Real Length of Every MLB Game from the Free MLB Stats API** | [↗](https://choruswire.hashnode.dev) | MLB publishes the official time of every game through its free, public Stats API. No key is needed.... | Varies |
 | **How to Handle OTP in Selenium Java with a Real SMS Number API** | [↗](https://sms-otp-testing.hashnode.dev) | Disclosure: I work with HeroSMS, the virtual number provider used in the examples below. Written... | Varies |
 | **How to query Romania's court portal (portal.just.ro SOAP API) — and what 7,435 labour rulings show** | [↗](https://nocturntools.hashnode.dev) | (RO: ghid în engleză pentru API-ul SOAP portal.just.ro — căutare dosare după nume de firmă, plafonul... | Varies |
 | **How to Test a Node.js and TypeScript API with Vitest and Supertest** | [↗](https://liciacodes.hashnode.dev) | Introduction When building an application, it's easy to verify that something works by... | Varies |
@@ -150,6 +151,7 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **Optimising Django Database Performance** | [↗](http://blueprintforge.com/blog/2012/01/24/measuring-optimising-database-performance-in-django/?utm_source=Python+Weekly+Newsletter&utm_campaign=daf70a523d-Python_Weekly_Issue_19_January_26_2012&utm_medium=email) | Database performance is a crucial factor in web application performance, and can mean the difference between a responsive web application and a slow … | Varies |
 | **Per-customer limits in a Python API: DRF's auth order and LiteLLM's token counts** | [↗](https://usagerail.hashnode.dev) | In a 40-line API key and rate limit middleware for Hono, the handler already knows which customer is... | Varies |
 | **Picking the Right Version (So Your Database Doesn't Hate You)** | [↗](https://yasir323.hashnode.dev) | I used to type uuid.uuid4() for years without giving it a second thought. It works, it's unique, ship... | Varies |
+| **PostgreSQL Connection Pooling with PgBouncer in Transaction Mode: What Spring Boot Apps Must Change** | [↗](https://backendautomationlab.substack.com) | PgBouncer in transaction pooling mode is one of the highest-leverage fixes for a Spring Boot service... | Varies |
 | **Programmer Weekly** | [↗](https://duckduckgo.com/?q=!ducky+%22Programmer+Weekly%22+newsletter) | A free weekly newsletter featuring the best hand curated links for programmers | Varies |
 | **Programming Digest** | [↗](https://duckduckgo.com/?q=!ducky+%22Programming+Digest%22+newsletter) | Keeps up to date with the programming world. | Varies |
 | **Programming Digest** | [↗](https://duckduckgo.com/?q=!ducky+"Programming+Digest"+newsletter) | Keeps up to date with the programming world. | Varies |

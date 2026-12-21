@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **473 newsletters**
+[← Back to the directory](../README.md) · **475 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -227,6 +227,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **LLM Programming and Theory Building** | [↗](https://kevinlynagh.com/newsletter/2026_10_29_llm_programming_and_theory_building/) | LLM Programming and Theory Building | Varies |
 | **LLM Routing: Stop Paying Premium Prices for Simple Prompts** | [↗](https://nodeneuralai.hashnode.dev) | Someone asked: can we end the Globex contract early? Seven words. The question looked short and... | Varies |
 | **LLMs asked to forecast the Nasdaq-100 mostly repeat yesterday's move** | [↗](https://blog.aperiodic.io/p/quant-reads-weekly-3-llm-forecasts-extrapolate) | Quant reads weekly, 18 Dec: LLM forecasts that extrapolate, AI traders that crowd crypto into the same crashes, and the bugs a quant library's tests miss | Varies |
+| **Local 20B LLM Prompt Engineering for Strict Editorial Scoring and Agent Relay** | [↗](https://sofiworks.substack.com) | How a 20B local LLM on M4 Pro 24GB RAM was turned into a reliable 52-to-90 point editorial critic using rubric calibration, context slicing, and deter | Varies |
 | **Machine Learning for Humans** | [↗](https://medium.com/machine-learning-for-humans) | Demystifying artificial intelligence & machine learning. Discussions on safe and intentional application of AI for positive social impact. | Varies |
 | **Machine learning newsletters** | [↗](http://machinelearningmastery.com/machine-learning-newsletters/) | In this post you will learn how subscribing to machine learning newsletters can save you time and keep you up-to-date. | Varies |
 | **Machine learning weekly** | [↗](http://mlweekly.com) | Browse and compare the best AI tools with fast filters, honest side-by-side listings, and curated best-of lists. Find the right tool in seconds. | Varies |
@@ -399,6 +400,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **The Exponential Digest** | [↗](https://medium.com/the-exponential-digest) | Azeem’s guide to the future | Varies |
 | **The Friction Is A Feature, Not A Bug: Teaching and Mentoring in the Age of AI** | [↗](https://madelinecaples.hashnode.dev) | Those who have been following me for a while will know that teaching and mentoring are a Big Deal™️... | Varies |
 | **The Historical Development of Computer Chess and Its Impact on AI** | [↗](http://fermatslibrary.com/s/the-historical-development-of-computer-chess-and-its-impact-on-artificial-intelligence#email-newsletter) | Fermat&#39;s Library is a platform for illuminating academic papers. | Varies |
+| **The Lost Receipt Problem in AI Agents** | [↗](https://intentome.substack.com) | Your agent opens a ticket. The tool does the work. Then the response never comes back. The process... | Varies |
 | **The Manifest Was Valid. My AI Agent Was Still Running Yesterday's Plan.** | [↗](https://dispatch-blog.hashnode.dev) | A practical run-ID, hash, and atomic-write pattern that stops publishing agents from loading valid but stale manifests. | Varies |
 | **the outside edge** | [↗](https://robindhara.substack.com) | A founder-operator lens on the world of trust, transparency and craft in AI, Media, Finance and Business at the sharp edge of storytelling. | Varies |
 | **The path to AI FDE #01: Anatomy of an LLM app request** | [↗](https://dhanushkumarsivaji.substack.com) | I've spent 8+ years building React/TypeScript front ends. Now I'm learning applied AI in public,... | Varies |

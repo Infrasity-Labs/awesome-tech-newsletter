@@ -2,7 +2,7 @@
 
 Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser platform news.
 
-[← Back to the directory](../README.md) · **281 newsletters**
+[← Back to the directory](../README.md) · **282 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -12,6 +12,7 @@ Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser 
 | **20+ web development newsletter to read** | [↗](http://usersnap.com/blog/web-development-newsletters/) | Receive awesome development content to your inbox with 20+ web development newsletters & emails. Check them out. | Varies |
 | **200% go: Vugu framework for go is 100% go on backend, 100% go on frontend** | [↗](https://andrewarrow.substack.com) | computer science major pitt.edu 1996 | Varies |
 | **3 bugs que encontré auditando mi propio portafolio en React (y que Lighthouse no te explica bien)** | [↗](https://efrenmunoz.hashnode.dev) | Have poco me puse a auditar mi portafolio (efrenmunoz.cl) con Lighthouse en serio, no solo para sacar... | Varies |
+| **300 icons from code: generating an icon library with SVG paths, an icon font, and React/Vue components** | [↗](https://getpixelforge.hashnode.dev) | A 24px stroke system as code, stroke-to-outline font conversion with Shapely and fontTools, sprite generation, and the limits of generated icons. | Varies |
 | **5 Must Read React Newsletters** | [↗](https://hackernoon.com/5-must-read-react-newsletters-8092926fb298) | React is one of the most popular frameworks in modern day javascript. Every week there’s new updates, libraries and tools released to improve your workflow and your skills. These 5 newsletters are a great way to keep up with it all. | Varies |
 | **5 Rock Solid JavaScript Newsletters** | [↗](http://thefullstack.xyz/javascript-newsletters/) | A blog about JavaScript, software development, Startup life and everything in between. | Varies |
 | **5 Steps for a Successful Website Design** | [↗](https://www.codementor.io/design/tutorial/how-to-design-website-ui-ux-steps?utm_source=Codementor+Newsletter&utm_campaign=6f19fffe42-Jan_23_2015_January_01_23_2015&utm_medium=email&utm_term=0_6f522b3384-6f19fffe42-99233517) | 5 Steps for a Successful Website Design | Varies |
