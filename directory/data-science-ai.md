@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **475 newsletters**
+[← Back to the directory](../README.md) · **477 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -213,6 +213,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Justjake** | [↗](https://justjake.substack.com) | Random musings | Varies |
 | **JVM’s Open Source All-Stars, June 2023: LLM Edition** | [↗](https://vived.io/jvms-open-source-all-stars-june-2023-llm-edition-jvm-weekly-vol-140/) | If you think Java hasn't gotten on the hype train associated with LLM - you're thinking wrong. That's why today we're going to take a look after new open-source projects that are just getting proper traction. | Varies |
 | **Kaggle Competitions: How and where to begin?** | [↗](http://www.analyticsvidhya.com/blog/2015/06/start-journey-kaggle/?utm_campaign=Artificial%2BIntelligence%2BWeekly&utm_medium=email&utm_source=Artificial_Intelligence_Weekly_5) | This article illustrates skills needed to solve kaggle problems in kaggle competitions like titanic and more with their difficulty level. | Varies |
+| **Kaiser nurses set to strike across California over union's AI concerns** | [↗](https://calmatters.org/newsletter/kaiser-nurses-strike-artificial-intelligence/) | Kaiser nurses set to strike across California over union's AI concerns | Varies |
 | **Katenai** | [↗](https://katenai.substack.com) | Price, performance, and capacity optimization per workload across all clouds  - centralized or decentralized | Varies |
 | **Kittenbeloved** | [↗](https://kittenbeloved.substack.com) | Serious ideas, playfully considered. | Varies |
 | **Kähler AI Community** | [↗](https://kahler.substack.com) | General market commentary about the AI industry, and advanced mathematics related to AI. | Varies |
@@ -245,6 +246,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **MKT1 Newsletter with Emily Kramer** | [↗](https://mkt1.substack.com) | How to build AI-native B2B startup marketing functions. Deeply-researched long-form content, in-depth guides, actionable frameworks, and even an MCP Server. By Emily Kramer, an ex-marketing exec and current advisor. Click to read MKT1 Newsletter with Emily Kramer, a Substack publication with tens of thousands of subscribers. | Varies |
 | **ML Review** | [↗](https://medium.com/mlreview) | Highlights from Machine Learning Research, Projects and Learning Materials. From and For ML Scientists, Engineers an Enthusiasts. | Varies |
 | **Mldoom** | [↗](https://mldoom.substack.com) | Description unavailable (Blocked by Cloudflare). | Varies |
+| **Most People Use AI as a Tool. I Am Building It as a System.** | [↗](https://saitejabandaru.hashnode.dev) | Why I am writing here every week — and what "system" actually means when the demo ends. Most people... | Varies |
 | **My live performance with generative AI audio** | [↗](https://timmb.com/newsletter-agency-of-chaos-unmoved-actualised/) | My first live performance with AI audio. In the error and distortion I hear the struggle of a living being: effort, intention, agency. | Varies |
 | **Nathan's AI newsletter: tech, research and startups, Jan thru March 2017** | [↗](https://www.getrevue.co/profile/nathanbenaich/issues/nathan-s-ai-newsletter-jan-mar-2017-42746) | Nathan's AI newsletter: tech, research and startups, Jan thru March 2017 | Varies |
 | **Neurometric** | [↗](https://neurometric.substack.com) | A substack for Neurometric - AI system orchestration and workflow SLMs | Varies |

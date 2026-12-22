@@ -2,7 +2,7 @@
 
 Distributed systems, scalability and software architecture, from first principles to real-world case studies.
 
-[← Back to the directory](../README.md) · **78 newsletters**
+[← Back to the directory](../README.md) · **79 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -18,6 +18,7 @@ Distributed systems, scalability and software architecture, from first principle
 | **Daniel Rusnok's newsletter** | [↗](https://danielrusnok.ck.page/c4f1bfc359) | No description available. | Varies |
 | **Decentralized Prediction Markets, Blockchain and Architecture: ConsenSys Weekly** | [↗](http://us11.campaign-archive2.com/?u=947c9b18fc27e0b00fc2ad055&id=37222693df) | Decentralized Prediction Markets, Blockchain and Architecture: ConsenSys Weekly | Varies |
 | **Deduplication in Distributed Systems: Myths, Realities, and Practical Solutions** | [↗](https://www.architecture-weekly.com/p/deduplication-in-distributed-systems) | This week, we'll discuss the deduplication strategies. We'll see whether they're useful and consider scenarios where you may need them. We'll also do a reality check with the promises of exactly-once delivery made by messaging vendors. TLDR: they're broken. | Varies |
+| **Design bit.ly in 45 Minutes (System Design Interview)** | [↗](https://vaibhavmahalle.substack.com) | A 45-minute staff-level system design interview walkthrough for designing a URL shortener... | Varies |
 | **Design Systems Collective** | [↗](https://medium.com/design-systems-collective) | A welcoming community for designers and developers passionate about scalable, consistent design. Explore articles, insights, and resources to build and refine your design systems. Join us to connect, learn, and shape the future of systematic design together. | Varies |
 | **Document Your Architecture Decisions with ADRs** | [↗](https://newsletter.fractionalarchitect.io/p/12-document-it-architecture-decision) | Capturing and storing architectural decisions can simplify the lives of future team members. We can keep a historical record of why certain architectural choices were made and at what time. | Varies |
 | **Documenting Software Architectures** | [↗](https://newsletter.techworld-with-milan.com/p/documenting-software-architectures) | The Architects Choice | Varies |

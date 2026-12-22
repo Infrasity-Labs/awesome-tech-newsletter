@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **292 newsletters**
+[← Back to the directory](../README.md) · **294 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -33,6 +33,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Adding Homemade TLS to a Homemade Web Server** | [↗](https://open.substack.com) | Original series: Building Your Own Web Server + Rebuilding TLS from Scratch This article connects... | Varies |
 | **Adrien Cadet** | [↗](https://medium.com/@CadetAdrien) | Read writing from Adrien Cadet on Medium. Junior Software Engineer | Varies |
 | **Advanced Prompt Engineering Techniques** | [↗](https://rahulvijayvergiya.hashnode.dev) | Why Do We Need Advanced Prompting? Imagine you hire a new assistant. If you simply... | Varies |
+| **Agent Harness Engineering: Why the Harness Beats the Model** | [↗](https://prakash4946.hashnode.dev) | Swap the model and you get a slightly better demo. Fix the harness and you get a system you can... | Varies |
 | **Agentic Coding with Discipline and Skill** | [↗](https://agenticcoding.substack.com) | Bring the practice of agentic coding to the next level so it's production-ready. | Varies |
 | **Agents, harnessed** | [↗](https://codagent.beehiiv.com) | Newsletter about coding agent harnesses and harness engineering. | Varies |
 | **An image compressor for strict KB ranges (like 20–50 KB) that runs in the tab** | [↗](https://darkmeteor.hashnode.dev) | How do you compress an image under a strict KB cap? I built this because I got tired of... | Varies |
@@ -225,6 +226,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **The 5-Layer Stack Behind Agents That Ship** | [↗](https://practicalainotes.substack.com) | Originally published on my site:... | Varies |
 | **The Average Is Nobody's Result** | [↗](https://harryfloyd.substack.com) | Computer-aided detection changed nothing on average. Split the readers and it helped the weak and hurt the best. Averages are mixtures, not effects. | Varies |
 | **The Checker Cannot Be the Doer: Why Financial Operations Needs Independent Proof** | [↗](https://sherifkozman.substack.com) | For twenty five years, I have worked on the plumbing of technology. From dial up networks to... | Varies |
+| **The Context Layer Is an Event Store** | [↗](https://datacreation.substack.com) | Tasman says no product can build your context layer because the content doesn't exist. Half right. Lobu's governed why is a versioned, access-controlled event store that mirrors the warehouse. | Varies |
 | **The Documentation System Every Startup Should Have** | [↗](https://virginiamwegahashnodedev.hashnode.dev) | Key Takeaways Most documentation advice is written by people whose job is only documentation. This... | Varies |
 | **The dry run with nothing to roll back** | [↗](https://agbad.hashnode.dev) | A production Postgres migration, a column name that meant two different things, and a shell builtin... | Varies |
 | **The Engineer Who Waits and the Engineer Who Hunts** | [↗](https://danielholt.substack.com) | I manage two teams. They are structured almost identically — same size, same roles, same tools, same... | Varies |
