@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **477 newsletters**
+[← Back to the directory](../README.md) · **478 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -464,6 +464,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **What is left now that everybody codes** | [↗](https://madppiper.substack.com) | Everything is fine. Image: Grand Theft Auto VI, © Rockstar Games One thing the AI hype doesn’t... | Varies |
 | **What is observability for LLM applications, why does it matter and how do you do it with Langfuse** | [↗](https://zachwelshman.substack.com) | Originally published on Zach Welshman's Substack, where I share other work Subscribe free here to... | Varies |
 | **Whatever, Jamie** | [↗](https://buttondown.email/whatever_jamie) | Pulling himself away from opensource to do something creative for once, this is the newsletter in which Jamie talks about Whatever. From news, to ideas, to hopes, to memories, anything goes. He said he'll try to be entertaining, and if nothing else, every issue comes with a cartoon, so you can't lose. | Varies |
+| **When AI Writes the Code, Do You Still Need a Framework?** | [↗](https://gbor517420.substack.com) | Originally published on my Substack. Full source code and measurement reports are available on... | Varies |
 | **When Fine-Tuning Stops Working: The Architecture Lesson That Took Our Healthcare AI From 60% to 92% Recall** | [↗](https://tech4biz-solutions.hashnode.dev) | We had a healthcare claims platform stuck at 45% recall on medical coding. Not 45% on a benchmark.... | Varies |
 | **When should software engineers start retraining for other jobs?** | [↗](https://ealpha.substack.com) | How I apply professional engineering methodologies to trading and investing. | Varies |
 | **Which websites does AI search quote for your business? How to find them** | [↗](https://313automations-blog.hashnode.dev) | When someone asks ChatGPT, Perplexity or Google's AI Mode for "the best [service] in [city]", an... | Varies |

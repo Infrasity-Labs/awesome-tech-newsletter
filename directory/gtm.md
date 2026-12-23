@@ -2,7 +2,7 @@
 
 Go-to-market for technical products: positioning, sales, growth and revenue.
 
-[← Back to the directory](../README.md) · **127 newsletters**
+[← Back to the directory](../README.md) · **128 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -11,6 +11,7 @@ Go-to-market for technical products: positioning, sales, growth and revenue.
 | **7 Great Newsletters for Startup Founders** | [↗](https://www.jitbit.com/maxblog/20-7-weekly-newsletters-for-startup-founders/) | 7 Great Newsletters for Startup Founders - Wednesday, 28 January 2015 - Max's blog | Varies |
 | **A Founder’s Blueprint to Creating a Technical Sales Team** | [↗](https://thegrowthmind.substack.com) | I have found that technical founders tend to treat Go-To-Market (GTM) as an afterthought (or a black... | Varies |
 | **A marketing newsletter for SaaS startups** | [↗](https://www.copyroundup.com/newsletter) | A marketing newsletter for SaaS startups | Varies |
+| **A Newsletter about SEO, Growth Hacking and Startups** | [↗](http://www.kevin-indig.com/the-newsletter/) | A Newsletter about SEO, Growth Hacking and Startups | Varies |
 | **A Proposed SEC Rule Is Roiling the Venture Capital World** | [↗](https://www.bloomberg.com/news/newsletters/2023-01-18/a-proposed-sec-rule-is-roiling-the-vc-world) | A Proposed SEC Rule Is Roiling the Venture Capital World | Varies |
 | **A Young VC** | [↗](https://ayoungvc.substack.com) | A junior VC sharing his perspective on a range of topics: life, psychology, politics, tech, music & investing | Varies |
 | **Anthropic's Seven Founders Plan $250M Sales Each** | [↗](https://freemalta.com/news/digest/breaking/anthropics-seven-founders-plan-250m-rcv602) | The S-1 says each co-founder will sell 3.38 million shares in the IPO. | Varies |

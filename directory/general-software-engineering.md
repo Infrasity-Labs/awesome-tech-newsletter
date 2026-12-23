@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **294 newsletters**
+[← Back to the directory](../README.md) · **295 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -281,6 +281,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **What I learned building a real talent funnel from SRS and Figma to QA, handover, and closing without a perfect ending.** | [↗](https://shakiran.hashnode.dev) | Hey everyone, If you followed my weekly Hashnode series, you already know the short version: eight... | Varies |
 | **When Falco Runs Out of Metadata** | [↗](https://whenitruns.substack.com) | user.uid, user.loginuid, and fd.name under absent metadata on Falco 0.44.1 — plus the reported 4294967295 and /<NA> forms (0.31.0–0.40.0) | Varies |
 | **When Kafka Hits 100% Disk and the Volume Won't Grow** | [↗](https://mriduliti.hashnode.dev) | The alert didn't come from consumer lag. It came from disk — two of three brokers on our production... | Varies |
+| **When the Error Log Gets the Vault Key: a Leak in Cryptomator's Hub Unlock Path** | [↗](https://fdellorto.hashnode.dev) | At the end of October I was going through the source code of Cryptomator's desktop app, and in the... | Varies |
 | **Where Does a Vision Model Keep Its Knowledge? A Developer's History of Computer Vision** | [↗](https://joshua-nwachinemere.hashnode.dev) | In 2001, Paul Viola and Michael Jones described a face detector that ran at 15 frames per second on... | Varies |
 | **Why browser PDF editors fake text editing (and why I kept PDFium read-only)** | [↗](https://oasispdf.hashnode.dev) | Most web PDF editors don't actually edit text. They just slap a white box over the page and put a new... | Varies |
 | **Why Does My Pod Take Exactly 30 Seconds to Die?** | [↗](https://controlplane-eng.hashnode.dev) | You run kubectl delete pod, and the pod sits in Terminating. You count. It disappears at almost... | Varies |

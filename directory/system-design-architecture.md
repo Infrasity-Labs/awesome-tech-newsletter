@@ -2,7 +2,7 @@
 
 Distributed systems, scalability and software architecture, from first principles to real-world case studies.
 
-[← Back to the directory](../README.md) · **79 newsletters**
+[← Back to the directory](../README.md) · **80 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -75,6 +75,7 @@ Distributed systems, scalability and software architecture, from first principle
 | **We all wanted to be Netflix, who do we want to be next?** | [↗](https://www.architecture-weekly.com/p/we-all-wanted-to-be-netflix-who-do) | I recently realised that there’s an aspect of GenAI tooling that’s not spoken about much, and I think that’s important to where we are going as an industry. | Varies |
 | **We Should Learn Multiple Programming Languages** | [↗](https://www.architecture-weekly.com/p/why-we-should-learn-multiple-programming) | Should you learn multiple languages or be a specialist in one? Should we be adding a new language to our project right after it makes sense from technical perspective? The answer is as always: it depends. Read more to know my take on what. | Varies |
 | **Weekly Digest on Data Engineering and Distributed Systems** | [↗](https://www.getrevue.co/profile/dataeng) | Weekly Digest on Data Engineering and Distributed Systems | Varies |
+| **What happens to board 417?** | [↗](https://donbale.substack.com) | TL;DR — I’m brushing up on system design by following a circuit board through an inspection line.... | Varies |
 | **What I learned from the book Software Architecture: The Hard Parts** | [↗](https://newsletter.techworld-with-milan.com/p/what-i-learned-from-the-software) | I recently read "Software Architecture: The Hard Parts" by Neal Ford, Mark Richards, Pramod Sadalage, and Zhamak Dehghani, and this is my review of it. | Varies |
 | **What Is Clean Architecture?** | [↗](https://newsletter.techworld-with-milan.com/p/what-is-clean-architecture) | and more than 40 resources to learn it well. | Varies |
 | **What is good software architecture?** | [↗](https://newsletter.pragmaticengineer.com/p/what-is-good-software-architecture) | What good architecture looks like, how to improve your skill at building it –and why Architects are not always the answer. Guest post by Matthew Hawthorne, who built large systems at Netflix & Twitter | Varies |
