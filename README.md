@@ -36,16 +36,16 @@
 
 | Category | Newsletters | New | |
 |:--|--:|--:|:--|
-| [General Software Engineering](#general-software-engineering) | **295** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/general-software-engineering-dark.svg">   <img alt="295 newsletters" src="./.github/assets/bars/general-software-engineering-light.svg"> </picture> |
+| [General Software Engineering](#general-software-engineering) | **299** | +4 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/general-software-engineering-dark.svg">   <img alt="299 newsletters" src="./.github/assets/bars/general-software-engineering-light.svg"> </picture> |
 | [Backend Development](#backend-development) | **230** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/backend-development-dark.svg">   <img alt="230 newsletters" src="./.github/assets/bars/backend-development-light.svg"> </picture> |
-| [System Design & Architecture](#system-design--architecture) | **80** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/system-design-architecture-dark.svg">   <img alt="80 newsletters" src="./.github/assets/bars/system-design-architecture-light.svg"> </picture> |
+| [System Design & Architecture](#system-design--architecture) | **80** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/system-design-architecture-dark.svg">   <img alt="80 newsletters" src="./.github/assets/bars/system-design-architecture-light.svg"> </picture> |
 | [Language Specific](#language-specific) | **259** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/language-specific-dark.svg">   <img alt="259 newsletters" src="./.github/assets/bars/language-specific-light.svg"> </picture> |
 | [DevOps & Cloud](#devops--cloud) | **221** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/devops-cloud-dark.svg">   <img alt="221 newsletters" src="./.github/assets/bars/devops-cloud-light.svg"> </picture> |
-| [GTM](#gtm) | **128** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/gtm-dark.svg">   <img alt="128 newsletters" src="./.github/assets/bars/gtm-light.svg"> </picture> |
+| [GTM](#gtm) | **129** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/gtm-dark.svg">   <img alt="129 newsletters" src="./.github/assets/bars/gtm-light.svg"> </picture> |
 | [Developer Marketing](#developer-marketing) | **42** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/developer-marketing-dark.svg">   <img alt="42 newsletters" src="./.github/assets/bars/developer-marketing-light.svg"> </picture> |
 | [Technical Content Marketing](#technical-content-marketing) | **8** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/technical-content-marketing-dark.svg">   <img alt="8 newsletters" src="./.github/assets/bars/technical-content-marketing-light.svg"> </picture> |
 | [Frontend Development](#frontend-development) | **282** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/frontend-development-dark.svg">   <img alt="282 newsletters" src="./.github/assets/bars/frontend-development-light.svg"> </picture> |
-| [Data Science & AI](#data-science--ai) | **478** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/data-science-ai-dark.svg">   <img alt="478 newsletters" src="./.github/assets/bars/data-science-ai-light.svg"> </picture> |
+| [Data Science & AI](#data-science--ai) | **479** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/data-science-ai-dark.svg">   <img alt="479 newsletters" src="./.github/assets/bars/data-science-ai-light.svg"> </picture> |
 
 <sub>Bars share one scale. Each category links to its full list.</sub>
 
@@ -61,24 +61,27 @@
 ## General Software Engineering
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.<br>
-<sub><b>295</b> newsletters · <b>1</b> new since the last run · <a href="directory/general-software-engineering.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>299</b> newsletters · <b>4</b> new since the last run · <a href="directory/general-software-engineering.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **When the Error Log Gets the Vault Key: a Leak in Cryptomator's Hub Unlock Path** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://fdellorto.hashnode.dev) | At the end of October I was going through the source code of Cryptomator's desktop app, and in the... | Varies |
+| **Anthropic's Rattle Doesn't Need Claude: DeepSeek's Proof Passed for $0.0155** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://honestaireview.hashnode.dev) | The loudest fear about Anthropic's Rattle is lock-in to Claude. I gave DeepSeek V4.1 Flash Anthropic's own proof skill, and its proof passed on the first try. | Varies |
+| **Audit .mcp.json uvx & npx Launchers and Pin Local Agent Configs Offline (Vettalon v0.11.0 MC001/MC002/PN001–PN004)** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://louis-li.hashnode.dev) | How to audit unpinned uvx/npx MCP launchers (MC001/MC002), record local config hashes with toolchain pin, and detect drift via audit (PN001–PN004). | Varies |
+| **Owning a Complete Product Alone in a Start-Up: Decisions I'd Repeat** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://appamvenkatesh.hashnode.dev) | When you are the only developer on a product, there is nobody to hand a problem to. The bug in... | Varies |
+| **Why Markdown Flavors Break (And How I Built a Converter + Web Editor to Fix It)** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://amalbenny.hashnode.dev) | You write a release note once. It looks right on GitHub. You send it to Slack and get literal... | Varies |
 | **3AM Files: Merged Before Coffee** | [↗](https://honeykiran.substack.com) | Hypothetical Tuesday. None of this happened — which is exactly why it keeps happening. Nothing... | Varies |
 | **A 7M-Param Model Just Beat GPT on ARC. Now What?** | [↗](https://interestingengineering.substack.com) | Samsung's tiny recursive model outscored frontier LLMs on ARC-AGI while GitHub's minimind hit 57k stars. What this means for builders. | Varies |
 | **A Case for Monolith** | [↗](https://charlesfonseca.substack.com) | I write because I can't stop. Systems, Programming, Database, Cloud. | Varies |
 | **A Queue Is a Promise About the Future** | [↗](https://rodrigovidal.substack.com) | Accepting work is easy. Finishing it on time is the promise. An application does not have to finish... | Varies |
-| **A user couldn't read my app. He was right.** | [↗](https://wafflehacker.substack.com) | A little while back somebody wrote in about AntiFreeze via the Signal support channel: Hi! Thanks... | Varies |
-| **Adding Homemade TLS to a Homemade Web Server** | [↗](https://open.substack.com) | Original series: Building Your Own Web Server + Rebuilding TLS from Scratch This article connects... | Varies |
-| **Adrien Cadet** | [↗](https://medium.com/@CadetAdrien) | Read writing from Adrien Cadet on Medium. Junior Software Engineer | Varies |
 
 <details>
 <summary><b>Show 12 more</b></summary>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
+| **A user couldn't read my app. He was right.** | [↗](https://wafflehacker.substack.com) | A little while back somebody wrote in about AntiFreeze via the Signal support channel: Hi! Thanks... | Varies |
+| **Adding Homemade TLS to a Homemade Web Server** | [↗](https://open.substack.com) | Original series: Building Your Own Web Server + Rebuilding TLS from Scratch This article connects... | Varies |
+| **Adrien Cadet** | [↗](https://medium.com/@CadetAdrien) | Read writing from Adrien Cadet on Medium. Junior Software Engineer | Varies |
 | **Advanced Prompt Engineering Techniques** | [↗](https://rahulvijayvergiya.hashnode.dev) | Why Do We Need Advanced Prompting? Imagine you hire a new assistant. If you simply... | Varies |
 | **Agentic Coding with Discipline and Skill** | [↗](https://agenticcoding.substack.com) | Bring the practice of agentic coding to the next level so it's production-ready. | Varies |
 | **Agents, harnessed** | [↗](https://codagent.beehiiv.com) | Newsletter about coding agent harnesses and harness engineering. | Varies |
@@ -88,13 +91,10 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **BroncoCTF : Spot the difference Writeup** | [↗](https://exploitnotes.hashnode.dev) | Challenge We're given two files, file1.txt and file2.txt, each containing what looks... | Varies |
 | **Caleb's Commentary** | [↗](https://calebfenton.substack.com) | Bitcoin, economics, freedom, self-improvement | Varies |
 | **Can a Mac Mini Handle 100 Million Rows?** | [↗](https://ruhika.hashnode.dev) | I made ClickHouse and Postgres Fight to Find Out 🥊 One Mac Mini. Two databases. 100 million rows of... | Varies |
-| **CB Insights** | [↗](https://duckduckgo.com/?q=!ducky+%22CB+Insights%22+newsletter) | The easy way to stay ahead of all things tech | Varies |
-| **CB Insights** | [↗](https://duckduckgo.com/?q=!ducky+"CB+Insights"+newsletter) | The easy way to stay ahead of all things tech | Varies |
-| **Common Web Application Technologies** | [↗](https://zeroprotocolcyber.substack.com) | Introduction Modern web applications are rarely built with a single technology. A typical... | Varies |
 
 </details>
 
-**[View all 295 newsletters in General Software Engineering →](directory/general-software-engineering.md)**
+**[View all 299 newsletters in General Software Engineering →](directory/general-software-engineering.md)**
 
 ## Backend Development
 
@@ -137,11 +137,10 @@ Servers, APIs and databases, and the languages and frameworks behind them.<br>
 ## System Design & Architecture
 
 Distributed systems, scalability and software architecture, from first principles to real-world case studies.<br>
-<sub><b>80</b> newsletters · <b>1</b> new since the last run · <a href="directory/system-design-architecture.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>80</b> newsletters · <a href="directory/system-design-architecture.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **What happens to board 417?** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://donbale.substack.com) | TL;DR — I’m brushing up on system design by following a circuit board through an inspection line.... | Varies |
 | **Animesh Gaitonde** | [↗](https://medium.com/@animeshgaitonde) | Read writing from Animesh Gaitonde on Medium. SDE-3/Tech Lead @ Amazon\| ex-Airbnb \| ex-Microsoft. Writes about Distributed Systems, Programming Languages & Tech Interviews | Varies |
 | **Architecture Weekly** | [↗](https://www.architecture-weekly.com/) | Weekly Software Architecture resources to boost your knowledge and developer skills. Click to read Architecture Weekly, by Oskar Dudycz, a Substack publication with tens of thousands of subscribers. | Varies |
 | **ByteByteGo System Design Alliance** | [↗](https://medium.com/bytebytego-system-design-alliance) | Explain complex systems with simple term. | Varies |
@@ -149,13 +148,13 @@ Distributed systems, scalability and software architecture, from first principle
 | **Compilers Aren't Just for Programming Languages** | [↗](https://www.architecture-weekly.com/p/compilation-isnt-just-for-programming) | ...but also for building Adaptive Streaming Pipelines. I wrote today on how building event-driven pipeline lead me to writing my own compiler. Oh well, small one, simple one, but still. Learn on surprising places besides programming languages when compiling happens and helps your apps! | Varies |
 | **Daniel Rusnok's newsletter** | [↗](https://danielrusnok.ck.page/c4f1bfc359) | No description available. | Varies |
 | **Design Systems Collective** | [↗](https://medium.com/design-systems-collective) | A welcoming community for designers and developers passionate about scalable, consistent design. Explore articles, insights, and resources to build and refine your design systems. Join us to connect, learn, and shape the future of systematic design together. | Varies |
+| **Document Your Architecture Decisions with ADRs** | [↗](https://newsletter.fractionalarchitect.io/p/12-document-it-architecture-decision) | Capturing and storing architectural decisions can simplify the lives of future team members. We can keep a historical record of why certain architectural choices were made and at what time. | Varies |
 
 <details>
 <summary><b>Show 12 more</b></summary>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Document Your Architecture Decisions with ADRs** | [↗](https://newsletter.fractionalarchitect.io/p/12-document-it-architecture-decision) | Capturing and storing architectural decisions can simplify the lives of future team members. We can keep a historical record of why certain architectural choices were made and at what time. | Varies |
 | **Documenting Software Architectures** | [↗](https://newsletter.techworld-with-milan.com/p/documenting-software-architectures) | The Architects Choice | Varies |
 | **Evolve Your Software Architecture** | [↗](https://newsletter.fractionalarchitect.io/p/17-dont-stand-still-evolve-your-architecture) | One of the basic things you need to understand is that architecture is not given once and for all. A change in your business model will affect what your architecture looks like. | Varies |
 | **Fixing bugs in Event Sourcing is hard, for real?** | [↗](https://www.architecture-weekly.com/p/fixing-bugs-in-event-sourcing-is) | Every system ends up with bad data. | Varies |
@@ -167,6 +166,7 @@ Distributed systems, scalability and software architecture, from first principle
 | **Kelvin Andrian** | [↗](https://medium.com/@kelvinandrian) | Read writing from Kelvin Andrian on Medium. | Varies |
 | **Kousik Nath** | [↗](https://medium.com/@kousiknath) | Read writing from Kousik Nath on Medium. Deep discussions on problem solving, distributed systems, computing concepts, real life systems designing. Developer @Uber. https://in.linkedin.com/in/kousikn | Varies |
 | **Kousik Nath** | [↗](https://kousiknath.medium.com) | Read writing from Kousik Nath on Medium. Deep discussions on problem solving, distributed systems, computing concepts, real life systems designing. Developer @Uber. https://in.linkedin.com/in/kousikn | Varies |
+| **Lambda vs. Kappa Architecture** | [↗](https://www.newsletter.swirlai.com/p/sai-13-lambda-vs-kappa-architecture) | Lambda vs. Kappa Architecture, MLOps Maturity Model: Level 1. | Varies |
 
 </details>
 
@@ -251,11 +251,11 @@ Infrastructure, CI/CD, containers, observability and the major cloud platforms.<
 ## GTM
 
 Go-to-market for technical products: positioning, sales, growth and revenue.<br>
-<sub><b>128</b> newsletters · <b>1</b> new since the last run · <a href="directory/gtm.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>129</b> newsletters · <b>1</b> new since the last run · <a href="directory/gtm.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **A Newsletter about SEO, Growth Hacking and Startups** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](http://www.kevin-indig.com/the-newsletter/) | A Newsletter about SEO, Growth Hacking and Startups | Varies |
+| **Mark Cuban's $150-a-month primary care proposal** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://www.beckerspayer.com/payer/mark-cubans-150-a-month-primary-care-proposal/?origin=PayerE&utm_source=PayerE&utm_medium=email&utm_content=newsletter&oly_enc_id=2547H3733001F6G) | Mark Cuban's $150-a-month primary care proposal | Varies |
 | **7 Great Newsletters for Startup Founders** | [↗](https://www.jitbit.com/maxblog/20-7-weekly-newsletters-for-startup-founders/) | 7 Great Newsletters for Startup Founders - Wednesday, 28 January 2015 - Max's blog | Varies |
 | **A marketing newsletter for SaaS startups** | [↗](https://www.copyroundup.com/newsletter) | A marketing newsletter for SaaS startups | Varies |
 | **A Young VC** | [↗](https://ayoungvc.substack.com) | A junior VC sharing his perspective on a range of topics: life, psychology, politics, tech, music & investing | Varies |
@@ -284,7 +284,7 @@ Go-to-market for technical products: positioning, sales, growth and revenue.<br>
 
 </details>
 
-**[View all 128 newsletters in GTM →](directory/gtm.md)**
+**[View all 129 newsletters in GTM →](directory/gtm.md)**
 
 ## Developer Marketing
 
@@ -383,11 +383,11 @@ Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser 
 ## Data Science & AI
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.<br>
-<sub><b>478</b> newsletters · <b>1</b> new since the last run · <a href="directory/data-science-ai.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>479</b> newsletters · <b>1</b> new since the last run · <a href="directory/data-science-ai.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **When AI Writes the Code, Do You Still Need a Framework?** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://gbor517420.substack.com) | Originally published on my Substack. Full source code and measurement reports are available on... | Varies |
+| **How to pool free-tier Gemini, Groq, and OpenRouter keys without hitting 429s** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://floating4.hashnode.dev) | If you run a few self-hosted AI tools—n8n workflows, Paperless-AI, Open WebUI, or coding agents—on... | Varies |
 | **A memory limit shouldn't be an invitation** | [↗](https://nia1503032.substack.com) | A PHP flaw turns a sensible ceiling into an attacker's trigger. Any AI assistant offering to help with the settings needs to understand why. | Varies |
 | **A Secure Azure Landing Zone for AI Workloads** | [↗](https://gisli78.substack.com) | Before the first model call, I lock down the platform: Azure AI Foundry (AIServices) behind a private... | Varies |
 | **ActiveWizards — AI & ML for startups** | [↗](https://medium.com/activewizards-machine-learning-company) | Helping organizations to implement AI, engineering and data science initiatives | Varies |
@@ -416,7 +416,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 
 </details>
 
-**[View all 478 newsletters in Data Science & AI →](directory/data-science-ai.md)**
+**[View all 479 newsletters in Data Science & AI →](directory/data-science-ai.md)**
 
 <!-- DIRECTORY:END -->
 

@@ -2,7 +2,7 @@
 
 Go-to-market for technical products: positioning, sales, growth and revenue.
 
-[← Back to the directory](../README.md) · **128 newsletters**
+[← Back to the directory](../README.md) · **129 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -57,6 +57,7 @@ Go-to-market for technical products: positioning, sales, growth and revenue.
 | **LaunchLab.io – Weekly growth guides for startups and entrepreneurs** | [↗](http://launchlab.io) | LaunchLab.io – Weekly growth guides for startups and entrepreneurs | Varies |
 | **List of the best growth marketing newsletters** | [↗](https://twitter.com/colinjamesb/status/1402648538811486211) | I asked marketing Twitter to list their favourite growth marketing newsletters. The result? A top tier growth marketing education 👀 Follow along to become a better marketer 👇 | Varies |
 | **LZ Sees Surprising Result in Search for Dark Matter** | [↗](https://www.bnl.gov/newsroom/news.php?a=123133&utm_source=join1440&utm_medium=email&utm_placement=newsletter&user_id=66c4bf745d78644b3aa57b08) | Particle interaction could be interpreted as a signal from a dark matter candidate — but more data is needed. | Varies |
+| **Mark Cuban's $150-a-month primary care proposal** | [↗](https://www.beckerspayer.com/payer/mark-cubans-150-a-month-primary-care-proposal/?origin=PayerE&utm_source=PayerE&utm_medium=email&utm_content=newsletter&oly_enc_id=2547H3733001F6G) | Mark Cuban's $150-a-month primary care proposal | Varies |
 | **Marketing for Indie Hackers** | [↗](https://marketing-for-indie-hackers.ck.page/8d99bec8e6) | A newsletter for indie hackers looking to make their first 100 users. | Varies |
 | **Mattermark Weekly #11 - Exploring VC Portfolio Composition & Traction Metrics** | [↗](http://us7.campaign-archive1.com/?u=77ac33b633dba06cf18997355&id=aaf65c4a04&e=1c0690ef80) | Mattermark Weekly #11 - Exploring VC Portfolio Composition & Traction Metrics | Varies |
 | **Media First Brand** | [↗](https://mediafirstbrand.substack.com) | Know how brands like Slack, Harvard, Airbnb, Tim Ferris, Neil Patel, etc nail their content marketing and publishing game for your next content inspiration. Read our case studies & deep-dive examples shared twice a month. | Varies |

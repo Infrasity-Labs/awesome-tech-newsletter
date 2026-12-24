@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **295 newsletters**
+[← Back to the directory](../README.md) · **299 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -40,6 +40,8 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **An iOS keyboard extension cannot learn the host app's bundle ID. The containing app can.** | [↗](https://allrebuilt.substack.com) | I spent six and a half hours last night looking for a value in the wrong process. Here is the map, so... | Varies |
 | **Android Authority Weekly** | [↗](https://duckduckgo.com/?q=!ducky+%22Android+Authority+Weekly%22+newsletter) | Android news, reviews, articles, and more! | Varies |
 | **Android Authority Weekly** | [↗](https://duckduckgo.com/?q=!ducky+"Android+Authority+Weekly"+newsletter) | Android news, reviews, articles, and more! | Varies |
+| **Anthropic's Rattle Doesn't Need Claude: DeepSeek's Proof Passed for $0.0155** | [↗](https://honestaireview.hashnode.dev) | The loudest fear about Anthropic's Rattle is lock-in to Claude. I gave DeepSeek V4.1 Flash Anthropic's own proof skill, and its proof passed on the first try. | Varies |
+| **Audit .mcp.json uvx & npx Launchers and Pin Local Agent Configs Offline (Vettalon v0.11.0 MC001/MC002/PN001–PN004)** | [↗](https://louis-li.hashnode.dev) | How to audit unpinned uvx/npx MCP launchers (MC001/MC002), record local config hashes with toolchain pin, and detect drift via audit (PN001–PN004). | Varies |
 | **Auto-Fill "Last Contacted" From Gmail in Google Sheets (30 Lines of Apps Script)** | [↗](https://karunalabs.hashnode.dev) | If you track clients, leads or candidates in a Google Sheet, you probably have a Last contacted... | Varies |
 | **Better Engineers** | [↗](https://betterengineers.substack.com) | A Programmer's Journey of Perfections <br>Follow <br>LinkedIn: https://www.linkedin.com/in/devd04/<br>X : https://x.com/BetterEngineer1 | Varies |
 | **Beyond Good Looks: How to Build a Business Website That Actually Works** | [↗](https://thecreativeunit.substack.com) | A business website is often the first place potential customers interact with a company. Before... | Varies |
@@ -166,6 +168,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Only 1.4% of junior job ads tell you the salary. I measured 19,072 of them** | [↗](https://remotenotamerica.substack.com) | Job ads almost never state pay before you apply. Measured across 19,072 postings: juniors see a number 1.4% of the time versus 17.3% for seniors, 'competitive salary' appears in 22.6% of ads, and the real predictor of pay transparency is which ATS the company happens to run. | Varies |
 | **Open Source Watch** | [↗](https://opensourcewatch.beehiiv.com) | What's what with open-source news. | Varies |
 | **Our reply matching ignored what the customer actually wrote. Jev fixed it for $0.00027.** | [↗](https://chatrail.hashnode.dev) | I haven't written about how ChatRail gets built before. This is the first one, and it starts with a... | Varies |
+| **Owning a Complete Product Alone in a Start-Up: Decisions I'd Repeat** | [↗](https://appamvenkatesh.hashnode.dev) | When you are the only developer on a product, there is nobody to hand a problem to. The bug in... | Varies |
 | **Pagination SEO in 2026: rel=next is dead, and these 5 checks matter instead** | [↗](https://seottohq.substack.com) | Google stopped using rel=next/prev years ago, but pagination still breaks indexing. Five checks for paginated archives and listings, with a script to test them. | Varies |
 | **Parallel connections made my speed test 2x slower** | [↗](https://buildingutilorax.hashnode.dev) | I built a speed test last week. It told me my download was 8.2 Mbps. Speedtest.net, on the same line,... | Varies |
 | **Parsing Indian bank-statement PDFs in the browser with PDF.js (no uploads)** | [↗](https://statementdock.hashnode.dev) | Bank statements are about the most sensitive documents a small business has: account numbers,... | Varies |
@@ -288,6 +291,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Why exporting support tickets is a security risk and how to fix it local first** | [↗](https://anslem.hashnode.dev) | When a critical bug, billing dispute, or compliance issue happens, someone on the team inevitably... | Varies |
 | **Why HTTP/1.1 Eventually Became a Bottleneck** | [↗](https://aniksikder.hashnode.dev) | To understand HTTP/2 and HTTP/3, we first need to understand the problem they were designed to... | Varies |
 | **Why in-memory MCP sessions fail behind a load balancer (NestJS demo)** | [↗](https://shilpamareddy.hashnode.dev) | Reproduce the MCP 'Server not initialized' error behind a round-robin proxy, then serve the same tools with no session from NestJS. | Varies |
+| **Why Markdown Flavors Break (And How I Built a Converter + Web Editor to Fix It)** | [↗](https://amalbenny.hashnode.dev) | You write a release note once. It looks right on GitHub. You send it to Slack and get literal... | Varies |
 | **WordPress 7.1 for Developers: What Shipped and What Didn't** | [↗](https://iamvijaymishra.substack.com) | Originally published on Substack. I also write on Medium (profile). More WordPress work at... | Varies |
 | **You Might Not Need Kafka: Building a Job Queue with PostgreSQL** | [↗](https://littlegod.hashnode.dev) | It's easy to reach for the popular tool before asking what your system actually needs. For job... | Varies |
 | **You're Writing Paper Commands Wrong** | [↗](https://eande171.hashnode.dev) | You've probably written a CommandExecutor before. Everyone who's touched Bukkit has. Declare the... | Varies |

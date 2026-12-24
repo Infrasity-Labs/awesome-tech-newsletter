@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **478 newsletters**
+[← Back to the directory](../README.md) · **479 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -179,6 +179,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **How to explain DevOps to non-tech people** | [↗](https://ashpatel.substack.com) | Practical advice for designing your SRE team and functions | Varies |
 | **How to Increase Newsletter Engagement?** | [↗](https://generativeai.net/newsletter) | Stay ahead of the curve with our newsletter on the latest in Generative AI - news, ideas, and future tech, with direct links to read more. Don't miss out on the cutting-edge advancements in AI. Subscribe now! 📱💻 | Varies |
 | **How to Make Your AI Know Baseball: Upgrade the Model or Feed It Data via MCP? Time and Cost Compared** | [↗](https://ondutylabs.hashnode.dev) | Ask Claude Sonnet 5.5 how many home runs Aaron Judge hit in 2022 and it answers 62. That's correct.... | Varies |
+| **How to pool free-tier Gemini, Groq, and OpenRouter keys without hitting 429s** | [↗](https://floating4.hashnode.dev) | If you run a few self-hosted AI tools—n8n workflows, Paperless-AI, Open WebUI, or coding agents—on... | Varies |
 | **How to Verify AI Agent Work: State Machines, Approval Gates, and Least-Privilege Access** | [↗](https://ctrotech.substack.com) | Six patterns for verifying AI agent work in production, drawn from the July 2026 incidents: state machines, orchestration-layer approval gates, least-privilege MCP, sandboxing, test-first workflows, and verifying against sources of truth. | Varies |
 | **How we keep AI chatbots inside Safari on a teen's iPhone (without a VPN or MDM)** | [↗](https://teencue.hashnode.dev) | Most teens now talk to AI chatbots every day. Pew Research found in early 2026 that about 64% of US... | Varies |
 | **How We Use NLP to Create Article Summaries for Our Newsletter** | [↗](https://thetechonomics.com/2020/06/03/how-we-use-nlp-to-create-article-summaries-for-our-newsletter/) | How We Use NLP to Create Article Summaries for Our Newsletter | Varies |
