@@ -2,7 +2,7 @@
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.
 
-[← Back to the directory](../README.md) · **259 newsletters**
+[← Back to the directory](../README.md) · **261 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -86,6 +86,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **How we built a Zero-Dependency, Air-Gapped SDK suite (Go, TypeScript, Python, Java) for Real-Time Financial Reconciliation** | [↗](https://omnesight.hashnode.dev) | In enterprise infrastructure—specifically across commercial banks, telecom operators, and payment... | Varies |
 | **https://bhayanak.hashnode.dev/swiftload-downloader-fast-modern-download-manager-in-go-swift** | [↗](https://bhayanak.hashnode.dev) | bhayanak.hashnode.dev | Varies |
 | **I added one server to my cache and 80% of the keys moved** | [↗](https://mannietech.hashnode.dev) | Adding a 5th server with hash % N moved 80% of cache keys. A hash ring moved 17%. Real numbers from a runnable Python demo, and the fix. | Varies |
+| **I Tested 649 Trading Strategies on Random Data. The Winner Looked 99.98% Real.** | [↗](https://algoedgeinsights.beehiiv.com) | Backtest overfitting explained with Python: why the best of many tries is almost always lucky, and the test that catches it. | Varies |
 | **Igor Mandrigin** | [↗](https://medium.com/@mandrigin) | Read writing from Igor Mandrigin on Medium. independent developer & security researcher with passion for blockchain: https://ffconsulting.org | Varies |
 | **Import Python Weekly Issue 83** | [↗](http://importpython.com/newsletter/no/83/) | Discover the Power of Python | Varies |
 | **Import Python Weekly Newsletter – Issue No 17** | [↗](http://importpython.com/newsletter/no/17/) | Discover the Power of Python | Varies |
@@ -119,6 +120,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **LeoNagano** | [↗](https://before90s.substack.com) | Honest writings about life, tech, business...also burnout, meaningless life, etc | Varies |
 | **Manage Rust on servers with Python** | [↗](https://reemote.hashnode.dev) | Cargo is Rust's package manager and build tool: it resolves dependencies, compiles crates and... | Varies |
 | **March issue: SwiftMonthly the newsletter for swift devs** | [↗](http://swiftmonthly.com/issues/latest/?i=m16) | March issue: SwiftMonthly the newsletter for swift devs | Varies |
+| **Measuring Hidden Correlation Risk, HHI Effective Bets & Tax-Aware Rebalancing in Pure Python (Zero NumPy/Pandas)** | [↗](https://simlifetraderlab.substack.com) | A portfolio can look diversified on paper and still behave like one big bet. Seven tickers can be 72%... | Varies |
 | **Medium** | [↗](https://medium.com/@JoeKreydt) | No description available. | Varies |
 | **Medium** | [↗](https://nf-x.medium.com) | No description available. | Varies |
 | **Medium** | [↗](https://medium.com/@asitdhal) | No description available. | Varies |

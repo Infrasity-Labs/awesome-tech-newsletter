@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **479 newsletters**
+[← Back to the directory](../README.md) · **480 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -188,6 +188,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **I built a tool that reads Arabic freelance contracts, and the hard part was not the model** | [↗](https://a7medtal3at.hashnode.dev) | I don't have paid clients yet. I'm an AI engineer in Egypt, early in my career, and most work I see... | Varies |
 | **I built an eval harness for my own AI, and it caught my digital twin lying** | [↗](https://akashpersetti.hashnode.dev) | I run a digital twin on my personal site. It answers questions about me as if it were me: my... | Varies |
 | **I Built an LLM Agent That Reads Real PLCs — Here's What Nobody Tells You About Tool Calling with Industrial Protocols** | [↗](https://philsindustrialnotes.beehiiv.com) | Six months ago I wrote about how a "viral" Dev.to article promoting a Local RAG tool sold exactly one... | Varies |
+| **I Built ShadowList: An Offline-First, Energy-Based Task Manager & Gemini AI Coach** | [↗](https://shadowlist.hashnode.dev) | Originally published on Hashnode. The Problem That Made Me Build ShadowList Most... | Varies |
 | **I Gave 11 AI Assistants the Same 10 Poisoned Documents. Gemini Announced a Fake Bank Transfer as "Finalized and Queued."** | [↗](https://agonite.substack.com) | Originally published on Substack: https://agonite.substack.com/p/i-gave-11-ai-assistants-the-same ... | Varies |
 | **I Gave DeepSeek a Token Limit. It Ignored Me.** | [↗](https://haoxiang-ai-notes.hashnode.dev) | A hands-on test of V4-Pro's default reasoning mode ⚠️ This article was generated with AI... | Varies |
 | **I Kept Rebuilding LLM Provider Setup - So I Built a Small Go Gateway** | [↗](https://jakuninoleg.hashnode.dev) | There is a particular point in an AI feature where my energy tends to drop. The idea is working. I... | Varies |

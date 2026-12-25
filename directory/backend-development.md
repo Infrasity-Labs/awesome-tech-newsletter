@@ -2,7 +2,7 @@
 
 Servers, APIs and databases, and the languages and frameworks behind them.
 
-[← Back to the directory](../README.md) · **230 newsletters**
+[← Back to the directory](../README.md) · **231 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -176,6 +176,7 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **Show HN: Data-minimal Mailchimp alternative built on top of your SQL DB** | [↗](https://www.getvero.com/newsletters/) | Connect sits on top of your data warehouse, so you can eliminate time spent syncing data and spend less on data duplication. | Varies |
 | **Show HN: DayZen: Visual day planner for ADHD brains** | [↗](https://apps.apple.com/us/app/dayzen-visual-time-planner/id6754326173) | Download DayZen: Visual Time Planner by Joris Kavolis on the App Store. See screenshots, ratings and reviews, user tips, and more apps like DayZen: Visual Timeâ¦ | Varies |
 | **Show HN: Dead Man's Switch – miss a check-in, alert your contacts** | [↗](https://deadmansswitch.cloud) | Automated check-in system that alerts your emergency contacts if you go silent. Built for people who live alone, travel solo, or work in remote areas. | Varies |
+| **Show HN: DfsWord – a puzzle that turns words into graphs** | [↗](https://dfsword.odewahn.com/) | {{og_description}} | Varies |
 | **Show HN: Digestable Ingredient Database** | [↗](http://digestable.co) | Show HN: Digestable Ingredient Database | Varies |
 | **Show HN: Fix your site's SEO with personalized instructions** | [↗](https://www.seocheck.dev) | Show HN: Fix your site's SEO with personalized instructions | Varies |
 | **Show HN: Forty.News – Daily news, but on a 40-year delay** | [↗](https://forty.news) | Real-time news. Delayed forty years. | Varies |

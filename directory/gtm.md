@@ -2,7 +2,7 @@
 
 Go-to-market for technical products: positioning, sales, growth and revenue.
 
-[← Back to the directory](../README.md) · **129 newsletters**
+[← Back to the directory](../README.md) · **130 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -48,6 +48,7 @@ Go-to-market for technical products: positioning, sales, growth and revenue.
 | **How to Get Promoted as a Marketer** | [↗](https://www.gtmdigest.com/post/how-to-get-promoted-as-a-marketer) | How to Get Promoted as a Marketer | Varies |
 | **How to go-to-market for B2B founders and teams** | [↗](https://www.gtmdigest.com/post/how-to-go-to-market-for-b2b-founders) | How to go-to-market for B2B founders and teams | Varies |
 | **How to vet a startup when you're interviewing there** | [↗](https://www.gtmdigest.com/post/17-questions-to-help-you-choose-the-right-gtm-role) | How to vet a startup when you're interviewing there | Varies |
+| **I Am Older, Grumpier, and More Grateful This Christmas** | [↗](https://www.theatlantic.com/newsletters/2026/12/aging-cranky-and-grateful-at-christmas/689978/) | I Am Older, Grumpier, and More Grateful This Christmas | Varies |
 | **I made a newsletter sharing founder success stories and side hustles** | [↗](https://www.the5to9.xyz/) | I made a newsletter sharing founder success stories and side hustles | Varies |
 | **Inside Mattermark’s Ubiquitous Newsletter: Principles and Process** | [↗](http://nextviewventures.com/blog/mattermark-daily-danielle-morrill-newsletter-startups-vc/) | Go behind-the-scenes with the process used by Mattermark to curate their popular daily newsletter, with over 80K VC and entrepreneur subscribers. | Varies |
 | **Interview with Mike Reid of Frog Capital (audio)** | [↗](http://www.guardian.co.uk/technology/blog/audio/2009/apr/14/tech-weekly-podcast-venture-capital) | Mike Reid from Frog Capital answers questions about getting money into your startup businesses. Plus an Elevator Pitch from Picli.com, and this week's news. | Varies |
