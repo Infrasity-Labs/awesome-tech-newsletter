@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **480 newsletters**
+[← Back to the directory](../README.md) · **481 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -185,6 +185,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **How We Use NLP to Create Article Summaries for Our Newsletter** | [↗](https://thetechonomics.com/2020/06/03/how-we-use-nlp-to-create-article-summaries-for-our-newsletter/) | How We Use NLP to Create Article Summaries for Our Newsletter | Varies |
 | **Hugging Face CEO hears from 10 AI founders weekly wanting to sell their startups** | [↗](https://fortune.com/2024/06/14/hugging-face-ceo-10-founders-week/) | “This year, in particular, it has increased quite a lot,” the CEO said. | Varies |
 | **Humane AI** | [↗](https://medium.com/humane-ai) | Humane AI is a newsletter about social and human rights implications of Artificial Intelligence. Subscribe here: https://www.royapakzad.co/newsletter/. | Varies |
+| **I Built a 19 MB Rust + Tauri Desktop App Where AI Coding Agents Hand Off Work (With a Hard Dollar Cap)** | [↗](https://ai-office.hashnode.dev) | Running one AI coding agent in a terminal is fun. Running four or five at once turns into chaos... | Varies |
 | **I built a tool that reads Arabic freelance contracts, and the hard part was not the model** | [↗](https://a7medtal3at.hashnode.dev) | I don't have paid clients yet. I'm an AI engineer in Egypt, early in my career, and most work I see... | Varies |
 | **I built an eval harness for my own AI, and it caught my digital twin lying** | [↗](https://akashpersetti.hashnode.dev) | I run a digital twin on my personal site. It answers questions about me as if it were me: my... | Varies |
 | **I Built an LLM Agent That Reads Real PLCs — Here's What Nobody Tells You About Tool Calling with Industrial Protocols** | [↗](https://philsindustrialnotes.beehiiv.com) | Six months ago I wrote about how a "viral" Dev.to article promoting a Local RAG tool sold exactly one... | Varies |

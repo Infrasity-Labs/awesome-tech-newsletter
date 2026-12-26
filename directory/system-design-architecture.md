@@ -2,7 +2,7 @@
 
 Distributed systems, scalability and software architecture, from first principles to real-world case studies.
 
-[← Back to the directory](../README.md) · **80 newsletters**
+[← Back to the directory](../README.md) · **81 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -83,6 +83,7 @@ Distributed systems, scalability and software architecture, from first principle
 | **What Is the Two Generals Problem in Distributed Systems?** | [↗](https://newsletter.scalablethread.com/p/what-is-the-two-generals-problem) | Understanding How Networks Behave in Distributed Systems | Varies |
 | **Whole Architecture Weekly content is free now** | [↗](https://www.architecture-weekly.com/p/whole-architecture-weekly-content) | 💣 Boom here comes the big news! The only constant in the world is change. I made the Architecture Weekly a fully free newsletter. Yes, that also include all the past articles and videos free. Why did I do it? Check more inside! | Varies |
 | **Why Enterprise Architecture Interoperability Fails—And How to Enforce It at Scale** | [↗](https://mashaigra.hashnode.dev) | Prevent payload misalignment, serialization mismatches, and breaking API changes with compiler-verified contracts and strict protocol patterns. | Varies |
+| **Why most people fail system design interviews, from the interviewer’s side** | [↗](https://engineeringenablement.substack.com) | Most candidates know enough. What they lack is an order that the interviewer can follow. What a stream of thoughts sounds like from the other chair, and how to stop it. | Varies |
 | **Why WhatsApp Was Able to Support 50B Messages a Day with 32 Engineers** | [↗](https://newsletter.systemdesign.one/p/whatsapp-engineering) | #1: Learn More - Awesome WhatsApp Engineering (6 minutes) | Varies |
 | **Why You Can't Have Both Speed and Ordering in Distributed Systems** | [↗](https://www.architecture-weekly.com/p/the-order-of-things-why-you-cant) | Ordering or performance, pick one wisely! Selecting both is impossible. At least in distributed systems, aiming to handle a bigger load. Why? We discussed this in detail today, taking PostgreSQL, MongoDB, and Kafka, and analysing the tradeoffs they chose! | Varies |
 | **Your microservices aren’t decoupled** | [↗](https://robertpaschal.substack.com) | If your gRPC .proto contracts live inside one service’s repo, your services are coupled — no matter what the architecture diagram says. | Varies |

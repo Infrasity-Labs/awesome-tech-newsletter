@@ -2,7 +2,7 @@
 
 Writing, documentation and content strategy for technical products.
 
-[← Back to the directory](../README.md) · **8 newsletters**
+[← Back to the directory](../README.md) · **11 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -13,4 +13,7 @@ Writing, documentation and content strategy for technical products.
 | **Should you write blog posts or email newsletters?** | [↗](http://customer.io/blog/Blog-post-or-newsletter-content-marketing.html) | Stay ahead with the latest tips, best practices, updates, and expert insights to optimize your messaging strategy. | Varies |
 | **Show HN: Engineering.fyi – Search across tech engineering blogs in one place** | [↗](https://engineering.fyi/) | Show HN: Engineering.fyi – Search across tech engineering blogs in one place | Varies |
 | **Show HN: I built a site to find the best newsletters** | [↗](https://inboxworld.io/) | Play Snake instantly in your browser at Arcade.now. Free, with no download or signup. | Varies |
+| **Show HN: Junco, turn newsletters into short audio episodes** | [↗](https://www.tryjunco.com/) | The Junco iOS app turns your newsletters into a daily podcast. Connect Gmail or forward, then listen on your commute. 3 episodes free. | Varies |
 | **Show HN: Summarize your Git commit history with ChatGPT** | [↗](https://www.npmjs.com/package/git-ai-summary) | Show HN: Summarize your Git commit history with ChatGPT | Varies |
+| **Show HN: Synaps Media – Managed Ghost CMS Hosting** | [↗](https://www.synapsmedia.com/) | Managed Ghost® hosting with servers in Germany. Updates, backups, CDN and newsletter sending included. From €9/month, or €7/month billed yearly. 14-day free trial. | Varies |
+| **Show HN: Unread, turns your unread newsletters into a daily podcast** | [↗](https://app.unread.live) | Turn your unread newsletters into a daily podcast. Forward them to Unread and listen to everything you missed — delivered to any podcast app via RSS. | Varies |

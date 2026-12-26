@@ -2,7 +2,7 @@
 
 Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser platform news.
 
-[← Back to the directory](../README.md) · **282 newsletters**
+[← Back to the directory](../README.md) · **283 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -42,6 +42,7 @@ Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser 
 | **Balalaika IT – lazy bi-weekly newsletter for full-stack web devs** | [↗](https://blog.balalaikait.com/balalaika-it-newsletter-11) | Balalaika IT – lazy bi-weekly newsletter for full-stack web devs | Varies |
 | **Boost Note** | [↗](https://medium.com/boostnote) | Boost Note is a powerful, lightspeed collaborative workspace for developer teams. | Varies |
 | **Breaking the Ice with AngularUI Utils \| ng-newsletter** | [↗](http://www.ng-newsletter.com/posts/angular-ui-utils.html) | Find the best Australian online casino sites for 2026. Compare top pokies, real money bonuses, fastest payouts and trusted PayID casino options for Aussies. | Varies |
+| **Build an Angular analytics dashboard in minutes with NexiumUI** | [↗](https://nexiumui.hashnode.dev) | Every Angular project I worked on needed the same building blocks: KPI tiles, charts, tables, forms,... | Varies |
 | **Business of Software Blog: correction, recession or depression, but there will be winners** | [↗](http://blog.businessofsoftware.org/2008/10/bos-weekly-dige.html) | Business of Software Blog: correction, recession or depression, but there will be winners | Varies |
 | **BxJS Weekly: Weekly JavaScript News** | [↗](https://bxjs.dev/) | BxJS Weekly: Weekly JavaScript News | Varies |
 | **Common food thickeners–thought to pass right through us–are digested** | [↗](https://phys.org/news/2025-08-common-food-thickeners-thought-digested.html) | Common food thickeners–thought to pass right through us–are digested | Varies |

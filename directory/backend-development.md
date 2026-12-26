@@ -2,7 +2,7 @@
 
 Servers, APIs and databases, and the languages and frameworks behind them.
 
-[← Back to the directory](../README.md) · **231 newsletters**
+[← Back to the directory](../README.md) · **232 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -164,6 +164,7 @@ Servers, APIs and databases, and the languages and frameworks behind them.
 | **Scraping Workday Career Sites Without a Browser: Notes on the wday/cxs JSON API** | [↗](https://adpulselabs.hashnode.dev) | Every time a hiring-data pipeline hits a Fortune 500 careers page, the URL ends in myworkdayjobs.com... | Varies |
 | **Segment SQL, Powered by Amazon Redshift** | [↗](https://segment.com/blog/segment-sql-amazon-redshift/?utm_source=newsletter&utm_medium=email&utm_campaign=redshift) | Redshift Warehouse Destination | Varies |
 | **Serving Real-Time Forex Rates Without Hammering Your API: A FastAPI + MongoDB Caching Strategy** | [↗](https://float-forex.hashnode.dev) | Any app that serves live data — currency rates, crypto prices, stock tickers, weather — eventually... | Varies |
+| **Shipping a Zero-Dependency Node.js and TypeScript MCP Server on npm With Zero Stderr Noise** | [↗](https://nyxsynth.hashnode.dev) | We just published nyxsynth-mcp@0.4.0 on npm (https://www.npmjs.com/package/nyxsynth-mcp) with... | Varies |
 | **Show HN: 3D map of which newsletters link to the same things** | [↗](https://reletter.com/graph) | Explore a 3D map of email newsletters. Two newsletters are joined when they linked to the same pages, and clusters show who reads and shares the same things. | Varies |
 | **Show HN: A rich daily digest feed for Hacker News** | [↗](https://feeds.leonid.codes/hacker_news.html) | Show HN: A rich daily digest feed for Hacker News | Varies |
 | **Show HN: Analog Reader – Turn newsletters into printable newspapers** | [↗](https://www.analogreader.com/) | Turn the newsletters you love into a printable weekly newspaper. Read it once. Get your week back. | Varies |
