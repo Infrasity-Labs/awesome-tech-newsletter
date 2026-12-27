@@ -2,7 +2,7 @@
 
 Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 
-[← Back to the directory](../README.md) · **221 newsletters**
+[← Back to the directory](../README.md) · **223 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -31,6 +31,7 @@ Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 | **Bootstrapping the open-source Sandbox on top of Docker** | [↗](http://blog.dotcloud.com/bootstrapping-the-open-source-sandbox-on-top-of-docker?utm_source=DotCloud+Monthly+Newsletter&utm_campaign=8c590c258e-Bootstrapping_the_andbox_on_top_of_Docker5_22_2013&utm_medium=email&utm_term=0_fd39123620-8c590c258e-235454877) | Bootstrapping the open-source Sandbox on top of Docker | Varies |
 | **Build Newsletter: Containers, Mobile Apps, App Design, Data and Scale–December '14** | [↗](http://blog.pivotal.io/cloud-foundry-pivotal/features/build-newsletter-containers-mobile-apps-app-design-data-scale-december-2014) | Build Newsletter: Containers, Mobile Apps, App Design, Data and Scale–December '14 | Varies |
 | **Claude Code 2.1.341: sandbox hides saved logins, new gateway header hook** | [↗](https://madebybrain.hashnode.dev) | Claude Code 2.1.341 changes sandbox defaults for SSH and cloud logins, adds customHeadersHelper for gateways and fixes scheduled and background sessions. | Varies |
+| **CLF-C02 Sample Questions with Explanations: What an Effective Study Session Looks Like** | [↗](https://examprepnotes.hashnode.dev) | Learn how to study for AWS CLF-C02 with sample questions, answer-first practice, and a simple method to log and review every miss. | Varies |
 | **Cloud Launcher – Google Cloud Platform** | [↗](https://cloud.google.com/launcher/explore?mkt_tok=3RkMMJWWfF9wsRoiuq7McO%2FhmjTEU5z16eklUKCwhJt41El3fuXBP2XqjvpVQcdgPL%2FMRw8FHZNpywVWM8TILtQYt8FtKAzgAG0%3D#%2Fexplore%3Futm_source=newsletter&utm_medium=email&utm_campaign=2015-q2-cloud-global-us-gcp-newsletter-aw-en&utm_content=april+newsletter) | Spend smart, procure faster and retire committed Google Cloud spend with Google Cloud Marketplace. Browse the catalog of over 2000 SaaS, VMs, development stacks, and Kubernetes apps optimized to run on Google Cloud. | Varies |
 | **Cloud Technology and Security Alert News Digest** | [↗](http://cloudacademy.com/blog/cloud-technology-and-security-alert-news-digest-issue-2/) | Insights on the evolving tech landscape of AI, Cyber and Data and more from our experts in training, upskilling & digital transformation. | Varies |
 | **Cloud Technology and Security Alert News Digest** | [↗](http://cloudacademy.com/blog/cloud-technology-and-security-alert-news-digest-issue-1/) | Insights on the evolving tech landscape of AI, Cyber and Data and more from our experts in training, upskilling & digital transformation. | Varies |
@@ -88,6 +89,7 @@ Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 | **Google Compute Engine** | [↗](https://cloud.google.com/newsletter/archive/2013/4) | Google Cloud lets you build and host applications and websites, store data, and analyze data on Google's scalable infrastructure. | Varies |
 | **Hacker News, except for cloud news** | [↗](https://cloudweekly.news/) | Data Room provides mechanisms for managing business solutions focused on the client and ensuring the unification of disparate data sets and their analysis for the most effective marketing strategies. | Varies |
 | **Handling a Regional Outage: Comparing the Response from AWS, Azure and GCP** | [↗](https://newsletter.pragmaticengineer.com/p/handling-a-regional-outage-comparing) | This year, AWS, Azure, and Google Cloud have all suffered comparable regional outages. How did they respond, and why do Azure’s processes stand out compared to its rivals? | Varies |
+| **How I Migrated ~40 TB from AWS Aurora to Databricks Without Disrupting the Product** | [↗](https://waleedali.hashnode.dev) | Lessons from leading a production lakehouse migration: architecture, risk management and results. | Varies |
 | **How I Passed the CKA in 2026** | [↗](https://yltw.hashnode.dev) | I sat the Certified Kubernetes Administrator exam recently. As of writing this, I don't actually know... | Varies |
 | **How Kubernetes Is Built** | [↗](https://newsletter.pragmaticengineer.com/p/how-kubernetes-is-built-with-kat) | Kat Cosgrove shares what Kubernetes actually does, how it’s structured and scaled, and why it’s become one of the most successful open-source projects in the world. | Varies |
 | **How OpenAI Scaled Kubernetes to 7,500 Nodes by Removing One Plugin** | [↗](https://newsletter.betterstack.com/p/how-openai-scaled-kubernetes-to-7500) | The one change that improved OpenAI's network. | Varies |

@@ -37,15 +37,15 @@
 | Category | Newsletters | New | |
 |:--|--:|--:|:--|
 | [General Software Engineering](#general-software-engineering) | **299** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/general-software-engineering-dark.svg">   <img alt="299 newsletters" src="./.github/assets/bars/general-software-engineering-light.svg"> </picture> |
-| [Backend Development](#backend-development) | **232** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/backend-development-dark.svg">   <img alt="232 newsletters" src="./.github/assets/bars/backend-development-light.svg"> </picture> |
-| [System Design & Architecture](#system-design--architecture) | **81** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/system-design-architecture-dark.svg">   <img alt="81 newsletters" src="./.github/assets/bars/system-design-architecture-light.svg"> </picture> |
-| [Language Specific](#language-specific) | **261** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/language-specific-dark.svg">   <img alt="261 newsletters" src="./.github/assets/bars/language-specific-light.svg"> </picture> |
-| [DevOps & Cloud](#devops--cloud) | **221** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/devops-cloud-dark.svg">   <img alt="221 newsletters" src="./.github/assets/bars/devops-cloud-light.svg"> </picture> |
+| [Backend Development](#backend-development) | **233** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/backend-development-dark.svg">   <img alt="233 newsletters" src="./.github/assets/bars/backend-development-light.svg"> </picture> |
+| [System Design & Architecture](#system-design--architecture) | **81** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/system-design-architecture-dark.svg">   <img alt="81 newsletters" src="./.github/assets/bars/system-design-architecture-light.svg"> </picture> |
+| [Language Specific](#language-specific) | **262** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/language-specific-dark.svg">   <img alt="262 newsletters" src="./.github/assets/bars/language-specific-light.svg"> </picture> |
+| [DevOps & Cloud](#devops--cloud) | **223** | +2 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/devops-cloud-dark.svg">   <img alt="223 newsletters" src="./.github/assets/bars/devops-cloud-light.svg"> </picture> |
 | [GTM](#gtm) | **130** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/gtm-dark.svg">   <img alt="130 newsletters" src="./.github/assets/bars/gtm-light.svg"> </picture> |
 | [Developer Marketing](#developer-marketing) | **42** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/developer-marketing-dark.svg">   <img alt="42 newsletters" src="./.github/assets/bars/developer-marketing-light.svg"> </picture> |
-| [Technical Content Marketing](#technical-content-marketing) | **11** | +3 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/technical-content-marketing-dark.svg">   <img alt="11 newsletters" src="./.github/assets/bars/technical-content-marketing-light.svg"> </picture> |
-| [Frontend Development](#frontend-development) | **283** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/frontend-development-dark.svg">   <img alt="283 newsletters" src="./.github/assets/bars/frontend-development-light.svg"> </picture> |
-| [Data Science & AI](#data-science--ai) | **481** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/data-science-ai-dark.svg">   <img alt="481 newsletters" src="./.github/assets/bars/data-science-ai-light.svg"> </picture> |
+| [Technical Content Marketing](#technical-content-marketing) | **11** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/technical-content-marketing-dark.svg">   <img alt="11 newsletters" src="./.github/assets/bars/technical-content-marketing-light.svg"> </picture> |
+| [Frontend Development](#frontend-development) | **283** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/frontend-development-dark.svg">   <img alt="283 newsletters" src="./.github/assets/bars/frontend-development-light.svg"> </picture> |
+| [Data Science & AI](#data-science--ai) | **481** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/data-science-ai-dark.svg">   <img alt="481 newsletters" src="./.github/assets/bars/data-science-ai-light.svg"> </picture> |
 
 <sub>Bars share one scale. Each category links to its full list.</sub>
 
@@ -99,11 +99,11 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 ## Backend Development
 
 Servers, APIs and databases, and the languages and frameworks behind them.<br>
-<sub><b>232</b> newsletters · <b>1</b> new since the last run · <a href="directory/backend-development.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>233</b> newsletters · <b>1</b> new since the last run · <a href="directory/backend-development.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Shipping a Zero-Dependency Node.js and TypeScript MCP Server on npm With Zero Stderr Noise** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://nyxsynth.hashnode.dev) | We just published nyxsynth-mcp@0.4.0 on npm (https://www.npmjs.com/package/nyxsynth-mcp) with... | Varies |
+| **Spring Batch 6 Stopped Recording My Jobs — The Restart Began From Row One** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://hobbiespark.substack.com) | A Spring Batch job moved from Spring Boot 3.5 to Spring Boot 4.1 with its dependencies untouched... | Varies |
 | **Albert Wong** | [↗](https://medium.com/@atwong) | Read writing from Albert Wong on Medium. #eCommerce #Java #Database #k8s #Automation. Hobbies: #BoardGames #Comics #Skeet #VideoGames #Pinball #Magic #YelpElite #Travel #Candy | Varies |
 | **Albert Wong** | [↗](https://atwong.medium.com) | Read writing from Albert Wong on Medium. #eCommerce #Java #Database #k8s #Automation. Hobbies: #BoardGames #Comics #Skeet #VideoGames #Pinball #Magic #YelpElite #Travel #Candy | Varies |
 | **API Complexity Is a Lie** | [↗](https://apichangelog.substack.com) | Curated API moves. Unfiltered expert takes. | Varies |
@@ -132,16 +132,15 @@ Servers, APIs and databases, and the languages and frameworks behind them.<br>
 
 </details>
 
-**[View all 232 newsletters in Backend Development →](directory/backend-development.md)**
+**[View all 233 newsletters in Backend Development →](directory/backend-development.md)**
 
 ## System Design & Architecture
 
 Distributed systems, scalability and software architecture, from first principles to real-world case studies.<br>
-<sub><b>81</b> newsletters · <b>1</b> new since the last run · <a href="directory/system-design-architecture.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>81</b> newsletters · <a href="directory/system-design-architecture.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Why most people fail system design interviews, from the interviewer’s side** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://engineeringenablement.substack.com) | Most candidates know enough. What they lack is an order that the interviewer can follow. What a stream of thoughts sounds like from the other chair, and how to stop it. | Varies |
 | **Animesh Gaitonde** | [↗](https://medium.com/@animeshgaitonde) | Read writing from Animesh Gaitonde on Medium. SDE-3/Tech Lead @ Amazon\| ex-Airbnb \| ex-Microsoft. Writes about Distributed Systems, Programming Languages & Tech Interviews | Varies |
 | **Architecture Weekly** | [↗](https://www.architecture-weekly.com/) | Weekly Software Architecture resources to boost your knowledge and developer skills. Click to read Architecture Weekly, by Oskar Dudycz, a Substack publication with tens of thousands of subscribers. | Varies |
 | **ByteByteGo System Design Alliance** | [↗](https://medium.com/bytebytego-system-design-alliance) | Explain complex systems with simple term. | Varies |
@@ -149,13 +148,13 @@ Distributed systems, scalability and software architecture, from first principle
 | **Compilers Aren't Just for Programming Languages** | [↗](https://www.architecture-weekly.com/p/compilation-isnt-just-for-programming) | ...but also for building Adaptive Streaming Pipelines. I wrote today on how building event-driven pipeline lead me to writing my own compiler. Oh well, small one, simple one, but still. Learn on surprising places besides programming languages when compiling happens and helps your apps! | Varies |
 | **Daniel Rusnok's newsletter** | [↗](https://danielrusnok.ck.page/c4f1bfc359) | No description available. | Varies |
 | **Design Systems Collective** | [↗](https://medium.com/design-systems-collective) | A welcoming community for designers and developers passionate about scalable, consistent design. Explore articles, insights, and resources to build and refine your design systems. Join us to connect, learn, and shape the future of systematic design together. | Varies |
+| **Document Your Architecture Decisions with ADRs** | [↗](https://newsletter.fractionalarchitect.io/p/12-document-it-architecture-decision) | Capturing and storing architectural decisions can simplify the lives of future team members. We can keep a historical record of why certain architectural choices were made and at what time. | Varies |
 
 <details>
 <summary><b>Show 12 more</b></summary>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Document Your Architecture Decisions with ADRs** | [↗](https://newsletter.fractionalarchitect.io/p/12-document-it-architecture-decision) | Capturing and storing architectural decisions can simplify the lives of future team members. We can keep a historical record of why certain architectural choices were made and at what time. | Varies |
 | **Documenting Software Architectures** | [↗](https://newsletter.techworld-with-milan.com/p/documenting-software-architectures) | The Architects Choice | Varies |
 | **Evolve Your Software Architecture** | [↗](https://newsletter.fractionalarchitect.io/p/17-dont-stand-still-evolve-your-architecture) | One of the basic things you need to understand is that architecture is not given once and for all. A change in your business model will affect what your architecture looks like. | Varies |
 | **Fixing bugs in Event Sourcing is hard, for real?** | [↗](https://www.architecture-weekly.com/p/fixing-bugs-in-event-sourcing-is) | Every system ends up with bad data. | Varies |
@@ -167,6 +166,7 @@ Distributed systems, scalability and software architecture, from first principle
 | **Kelvin Andrian** | [↗](https://medium.com/@kelvinandrian) | Read writing from Kelvin Andrian on Medium. | Varies |
 | **Kousik Nath** | [↗](https://medium.com/@kousiknath) | Read writing from Kousik Nath on Medium. Deep discussions on problem solving, distributed systems, computing concepts, real life systems designing. Developer @Uber. https://in.linkedin.com/in/kousikn | Varies |
 | **Kousik Nath** | [↗](https://kousiknath.medium.com) | Read writing from Kousik Nath on Medium. Deep discussions on problem solving, distributed systems, computing concepts, real life systems designing. Developer @Uber. https://in.linkedin.com/in/kousikn | Varies |
+| **Lambda vs. Kappa Architecture** | [↗](https://www.newsletter.swirlai.com/p/sai-13-lambda-vs-kappa-architecture) | Lambda vs. Kappa Architecture, MLOps Maturity Model: Level 1. | Varies |
 
 </details>
 
@@ -175,10 +175,11 @@ Distributed systems, scalability and software architecture, from first principle
 ## Language Specific
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.<br>
-<sub><b>261</b> newsletters · <a href="directory/language-specific.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>262</b> newsletters · <b>1</b> new since the last run · <a href="directory/language-specific.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
+| **Java Interview Question: The Billing Job That Ran Twice** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://javabulletin.substack.com) | Scenario Your team runs a nightly billing job across three application servers. Only one... | Varies |
 | **1 Year of Fatbobman's Swift Weekly** | [↗](https://fatbobman.com/en/weekly/issue-052/) | Reflecting on one year of publishing Fatbobman's Swift Weekly with focus on learning and sharing. This issue also features Swift Package Index interview, SwiftLee blog growth journey, VoiceOver and Voice Control optimization, and SwiftUI Translation framework â curated by Fatbobman's Swift Weekly. | Varies |
 | **404trends** | [↗](https://404trends.beehiiv.com) | Weekly dose of the hottest trends backed by data and actionable insights. Join the 404trends community of impatient entrepreneurs, game changers, indie hackers and everyone who thinks of "Page Not Found" as a challenge | Varies |
 | **40th Issue of PHP Weekly** | [↗](http://phpweekly.com/archive/2014-01-23.html) | Archive. January 23, 2014. PHP Weekly is a free mailer sent out each week with PHP News, events, articles, links and more. | Varies |
@@ -186,13 +187,13 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **A First Look at Reactive Cocoa 3.0** | [↗](http://blog.scottlogic.com/2015/04/24/first-look-reactive-cocoa-3.html?utm_campaign=iOS_Dev_Weekly_Issue_195&utm_medium=email&utm_source=iOS%2BDev%2BWeekly) | This blog post takes a look at the new ReactiveCocoa 3.0 swift interface, which introduces generics, a pipe-forward operator and an interesting use of curried functions. | Varies |
 | **Aaron 0928** | [↗](https://medium.com/@Aaron0928) | Read writing from Aaron 0928 on Medium. A software engineer who has been working for 8 years, worked for google, facebook, and likes to study all kinds of technology. | Varies |
 | **Abinash** | [↗](https://nocoffeecraft.substack.com) | Building for people. | Varies |
-| **Adam Jacob** | [↗](https://medium.com/@adamhjk) | Read writing from Adam Jacob on Medium. Former CTO at Chef, Open Source nerd, Sustainable Free and Open Source Communities advocate. | Varies |
 
 <details>
 <summary><b>Show 12 more</b></summary>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
+| **Adam Jacob** | [↗](https://medium.com/@adamhjk) | Read writing from Adam Jacob on Medium. Former CTO at Chef, Open Source nerd, Sustainable Free and Open Source Communities advocate. | Varies |
 | **Ahmed Besbes** | [↗](https://medium.com/@ahmedbesbes) | Read writing from Ahmed Besbes on Medium. Medium Top Writer (+2M views) \| I write about python and productionizing ML code into scalable apps. Exclusive content here: https://thetechbuffet.substack.com/ | Varies |
 | **All Things TypeScript Newsletter – Issue #4** | [↗](https://allthingstypescript.dev/issues/all-things-typescript-newsletter-issue-4-1095551) | Good morning and welcome to another issue of All Things Typescript. | Varies |
 | **Andrew Vittiglio** | [↗](https://medium.com/@avittig) | Read writing from Andrew Vittiglio on Medium. | Varies |
@@ -204,33 +205,34 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **Awesome Python** | [↗](https://duckduckgo.com/?q=!ducky+"Awesome+Python"+newsletter) | The most popular Python news, articles and packages | Varies |
 | **bardonadam** | [↗](https://medium.com/@bardonadam) | Read writing from bardonadam on Medium. | Varies |
 | **Benjamin Cane** | [↗](https://medium.com/@madflojo) | Read writing from Benjamin Cane on Medium. Builder of payments systems & open-source contributor. Writing mostly micro-posts on Medium. Follow on LinkedIn: https://www.linkedin.com/in/bencane | Varies |
-| **Benjamin Cane** | [↗](https://madflojo.medium.com) | Read writing from Benjamin Cane on Medium. Builder of payments systems & open-source contributor. Writing mostly micro-posts on Medium. Follow on LinkedIn: https://www.linkedin.com/in/bencane | Varies |
 
 </details>
 
-**[View all 261 newsletters in Language Specific →](directory/language-specific.md)**
+**[View all 262 newsletters in Language Specific →](directory/language-specific.md)**
 
 ## DevOps & Cloud
 
 Infrastructure, CI/CD, containers, observability and the major cloud platforms.<br>
-<sub><b>221</b> newsletters · <a href="directory/devops-cloud.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>223</b> newsletters · <b>2</b> new since the last run · <a href="directory/devops-cloud.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
+| **CLF-C02 Sample Questions with Explanations: What an Effective Study Session Looks Like** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://examprepnotes.hashnode.dev) | Learn how to study for AWS CLF-C02 with sample questions, answer-first practice, and a simple method to log and review every miss. | Varies |
+| **How I Migrated ~40 TB from AWS Aurora to Databricks Without Disrupting the Product** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://waleedali.hashnode.dev) | Lessons from leading a production lakehouse migration: architecture, risk management and results. | Varies |
 | **2020.24 Cloud Approaching – Rakudo Weekly News** | [↗](https://rakudoweekly.blog/2020/06/15/2020-24-cloud-approaching/) | In 10 days the Conference in the Cloud will start! If you want to experience that interactively, you can still sign up, tickets are only 10 US$! You can even join the Hallway Track! These are the p… | Varies |
 | **2020.26 Cloud Gone – Rakudo Weekly News** | [↗](https://rakudoweekly.blog/2020/06/29/2020-26-cloud-gone/) | The Conference in the Cloud is over. All that’s left is a number of videos (and some slides): Min-Maxing your Diet with Raku by J.E. Turcotte.Asynchronously Parallelish Testing in Raku by Vad… | Varies |
 | **A new weekly email newsletter about devops** | [↗](http://devopsweekly.com/) | Devops Weekly List Email Forms | Varies |
 | **Abid Moon** | [↗](https://abidmoon.hashnode.dev) | I’m a DevOps Engineer & digital marketer who grows brands and website traffic using content, search and social media marketing. 👍 | Varies |
 | **An Alternate History of “DevOps”** | [↗](https://michaeldehaan.substack.com) | Michael Dehaan | Varies |
 | **Async Jobs with AWS SageMaker** | [↗](https://cloudweekly.io/p/advanced-sagemaker-architecture) | Async Jobs with AWS SageMaker | Varies |
-| **AWS Outage: A Digital Wake-Up Call** | [↗](https://devopstour.hashnode.dev) | Let's face it, when a webpage doesn't load or a streaming video lags forever, our first instinct is... | Varies |
-| **AWS Security Digest Newsletter** | [↗](https://awssecuritydigest.com/) | Every AWS security change, blog, CVE and IAM tweak, plated into one short read every Monday. Pull up a chair with 6,700+ AWS security people. | Varies |
 
 <details>
 <summary><b>Show 12 more</b></summary>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
+| **AWS Outage: A Digital Wake-Up Call** | [↗](https://devopstour.hashnode.dev) | Let's face it, when a webpage doesn't load or a streaming video lags forever, our first instinct is... | Varies |
+| **AWS Security Digest Newsletter** | [↗](https://awssecuritydigest.com/) | Every AWS security change, blog, CVE and IAM tweak, plated into one short read every Monday. Pull up a chair with 6,700+ AWS security people. | Varies |
 | **Aymen El Amri** | [↗](https://medium.com/@eon01) | Read writing from Aymen El Amri on Medium. Polymath, Author, Software Engineer, Entrepreneur, www.faun.dev | Varies |
 | **Cloud Launcher – Google Cloud Platform** | [↗](https://cloud.google.com/launcher/explore?mkt_tok=3RkMMJWWfF9wsRoiuq7McO%2FhmjTEU5z16eklUKCwhJt41El3fuXBP2XqjvpVQcdgPL%2FMRw8FHZNpywVWM8TILtQYt8FtKAzgAG0%3D#%2Fexplore%3Futm_source=newsletter&utm_medium=email&utm_campaign=2015-q2-cloud-global-us-gcp-newsletter-aw-en&utm_content=april+newsletter) | Spend smart, procure faster and retire committed Google Cloud spend with Google Cloud Marketplace. Browse the catalog of over 2000 SaaS, VMs, development stacks, and Kubernetes apps optimized to run on Google Cloud. | Varies |
 | **Cloud Technology and Security Alert News Digest** | [↗](http://cloudacademy.com/blog/cloud-technology-and-security-alert-news-digest-issue-2/) | Insights on the evolving tech landscape of AI, Cyber and Data and more from our experts in training, upskilling & digital transformation. | Varies |
@@ -241,12 +243,10 @@ Infrastructure, CI/CD, containers, observability and the major cloud platforms.<
 | **Daniel Thiry** | [↗](https://medium.com/@danielthiry92) | Read writing from Daniel Thiry on Medium. | Varies |
 | **Deepak/ದೀಪಕ್/दीपक/دیپک** | [↗](https://medium.com/@debugjois) | Read writing from Deepak/ದೀಪಕ್/दीपक/دیپک on Medium. https://deepakjois.name | Varies |
 | **Deploying LLMs to Private Servers** | [↗](https://cloudweekly.io/p/deploying-llms) | Deploying LLMs to Private Servers | Varies |
-| **Deploying NextJS on AWS Lambda Using SST** | [↗](https://cloudweekly.io/p/deploying-nextjs-aws-lambda-using-sst) | Deploying NextJS on AWS Lambda Using SST | Varies |
-| **DevOps and Kubernetes: We’ve Been Doing It Wrong** | [↗](https://www.devopsdigest.com/devops-and-kubernetes-weve-been-doing-it-wrong) | Platform engineering as a replacement for DevOps has become a hot topic, with provocative critics stoking the controversy by pronouncing DevOps dead. The underlying reason for these pronouncements is that the once-radical DevOps model is at odds with the new cloud-native container management model to which the now-obsolete DevOps model is being applied. Let's take a closer | Varies |
 
 </details>
 
-**[View all 221 newsletters in DevOps & Cloud →](directory/devops-cloud.md)**
+**[View all 223 newsletters in DevOps & Cloud →](directory/devops-cloud.md)**
 
 ## GTM
 
@@ -327,27 +327,27 @@ Marketing to developers: content, community, developer relations and brand for t
 ## Technical Content Marketing
 
 Writing, documentation and content strategy for technical products.<br>
-<sub><b>11</b> newsletters · <b>3</b> new since the last run · <a href="directory/technical-content-marketing.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>11</b> newsletters · <a href="directory/technical-content-marketing.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Show HN: Junco, turn newsletters into short audio episodes** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://www.tryjunco.com/) | The Junco iOS app turns your newsletters into a daily podcast. Connect Gmail or forward, then listen on your commute. 3 episodes free. | Varies |
-| **Show HN: Synaps Media – Managed Ghost CMS Hosting** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://www.synapsmedia.com/) | Managed Ghost® hosting with servers in Germany. Updates, backups, CDN and newsletter sending included. From €9/month, or €7/month billed yearly. 14-day free trial. | Varies |
-| **Show HN: Unread, turns your unread newsletters into a daily podcast** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://app.unread.live) | Turn your unread newsletters into a daily podcast. Forward them to Unread and listen to everything you missed — delivered to any podcast app via RSS. | Varies |
 | **Abraham Dahunsi Blog** | [↗](https://abrahamd.hashnode.dev) | I enjoy solving problems by writing code and breakdown technical contents by writing. | Varies |
 | **Big Mistakes I Made Writing Technical Articles** | [↗](https://maximilianocontieri.com/5-big-mistakes-i-made-writing-technical-articles?source=newsletter) | TL;DR: Read your articles on a mobile device. Today Davide Bellone mentioned one of my articles on Twitter. https://twitter.com/BelloneDavide/status/1392135734518325249 I frequently read my articles again and make small adjustments. To my surprise,... | Varies |
 | **Digesting Technical Content** | [↗](https://abyteofcoding.com/blog/digesting-technical-content/) | An article on how to learn and retain technical knowledge. | Varies |
 | **Making Your Writing Work Harder For You** | [↗](https://training.kalzumeus.com/newsletters/archive/content-marketing-strategy) | Using teaching -- via writing, speaking, and the like -- to sell more software. | Varies |
 | **Should you write blog posts or email newsletters?** | [↗](http://customer.io/blog/Blog-post-or-newsletter-content-marketing.html) | Stay ahead with the latest tips, best practices, updates, and expert insights to optimize your messaging strategy. | Varies |
+| **Show HN: Engineering.fyi – Search across tech engineering blogs in one place** | [↗](https://engineering.fyi/) | Show HN: Engineering.fyi – Search across tech engineering blogs in one place | Varies |
+| **Show HN: I built a site to find the best newsletters** | [↗](https://inboxworld.io/) | Play Snake instantly in your browser at Arcade.now. Free, with no download or signup. | Varies |
+| **Show HN: Junco, turn newsletters into short audio episodes** | [↗](https://www.tryjunco.com/) | The Junco iOS app turns your newsletters into a daily podcast. Connect Gmail or forward, then listen on your commute. 3 episodes free. | Varies |
 
 <details>
 <summary><b>Show 3 more</b></summary>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Show HN: Engineering.fyi – Search across tech engineering blogs in one place** | [↗](https://engineering.fyi/) | Show HN: Engineering.fyi – Search across tech engineering blogs in one place | Varies |
-| **Show HN: I built a site to find the best newsletters** | [↗](https://inboxworld.io/) | Play Snake instantly in your browser at Arcade.now. Free, with no download or signup. | Varies |
 | **Show HN: Summarize your Git commit history with ChatGPT** | [↗](https://www.npmjs.com/package/git-ai-summary) | Show HN: Summarize your Git commit history with ChatGPT | Varies |
+| **Show HN: Synaps Media – Managed Ghost CMS Hosting** | [↗](https://www.synapsmedia.com/) | Managed Ghost® hosting with servers in Germany. Updates, backups, CDN and newsletter sending included. From €9/month, or €7/month billed yearly. 14-day free trial. | Varies |
+| **Show HN: Unread, turns your unread newsletters into a daily podcast** | [↗](https://app.unread.live) | Turn your unread newsletters into a daily podcast. Forward them to Unread and listen to everything you missed — delivered to any podcast app via RSS. | Varies |
 
 </details>
 
@@ -356,11 +356,10 @@ Writing, documentation and content strategy for technical products.<br>
 ## Frontend Development
 
 Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser platform news.<br>
-<sub><b>283</b> newsletters · <b>1</b> new since the last run · <a href="directory/frontend-development.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>283</b> newsletters · <a href="directory/frontend-development.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Build an Angular analytics dashboard in minutes with NexiumUI** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://nexiumui.hashnode.dev) | Every Angular project I worked on needed the same building blocks: KPI tiles, charts, tables, forms,... | Varies |
 | **20+ newsletters for web developers and designers** | [↗](https://usersnap.com/blog/web-development-newsletters/) | Receive awesome development content to your inbox with 20+ web development newsletters & emails. Check them out. | Varies |
 | **20+ web development newsletter to read** | [↗](http://usersnap.com/blog/web-development-newsletters/) | Receive awesome development content to your inbox with 20+ web development newsletters & emails. Check them out. | Varies |
 | **5 Must Read React Newsletters** | [↗](https://hackernoon.com/5-must-read-react-newsletters-8092926fb298) | React is one of the most popular frameworks in modern day javascript. Every week there’s new updates, libraries and tools released to improve your workflow and your skills. These 5 newsletters are a great way to keep up with it all. | Varies |
@@ -368,13 +367,13 @@ Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser 
 | **5 Steps for a Successful Website Design** | [↗](https://www.codementor.io/design/tutorial/how-to-design-website-ui-ux-steps?utm_source=Codementor+Newsletter&utm_campaign=6f19fffe42-Jan_23_2015_January_01_23_2015&utm_medium=email&utm_term=0_6f522b3384-6f19fffe42-99233517) | 5 Steps for a Successful Website Design | Varies |
 | **7 Weekly Newsletters for Front-end Developers** | [↗](http://codecondo.com/weekly-newsletters-front-end-developers/#ww) | 7 Weekly Newsletters for Front-end Developers | Varies |
 | **A Better JavaScript Newsletter** | [↗](https://esguy.com/one) | A Better JavaScript Newsletter | Varies |
+| **A Gutenburg-Powered Newsletter – CSS-Tricks** | [↗](https://css-tricks.com/a-gutenburg-powered-newsletter/) | I like Gutenberg, the new WordPress editor. I'm not oblivious to all the conversation around accessibility, UX, and readiness, but I know how hard it is to | Varies |
 
 <details>
 <summary><b>Show 12 more</b></summary>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **A Gutenburg-Powered Newsletter – CSS-Tricks** | [↗](https://css-tricks.com/a-gutenburg-powered-newsletter/) | I like Gutenberg, the new WordPress editor. I'm not oblivious to all the conversation around accessibility, UX, and readiness, but I know how hard it is to | Varies |
 | **A JavaScript Developer's Newsletter – Issue #8** | [↗](https://www.getrevue.co/profile/rwieruch/issues/robin-wieruch-a-developer-s-newsletter-issue-8-91425) | A JavaScript Developer's Newsletter – Issue #8 | Varies |
 | **A tiny JavaScript newsletter, dispatched weekly** | [↗](http://tinyjs.email) | A tiny JavaScript newsletter, dispatched weekly | Varies |
 | **Alik Chebotar** | [↗](https://medium.com/@alik.chebotar) | Read writing from Alik Chebotar on Medium. Software Engineer, Hacker, Traveler. https://ochebotar.github.io/ | Varies |
@@ -386,6 +385,7 @@ Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser 
 | **Daily and Weekly Front-End Dev Resources** | [↗](http://freshbrewedcode.com/elijahmanor/2012/01/19/daily-and-weekly-front-end-dev-resources/) | This domain may be for sale! | Varies |
 | **Designing & Coding Your Own HTML Newsletters** | [↗](http://blog.templatemonster.com/2013/03/11/designing-coding-html-newsletters/) | The process of creating your own newsletter is not easy. If you do not have a lot of experience then you will need to put aside time devoted solely to studying these techniques. So check out the tutorial on how to code an HTML newsletter. | Varies |
 | **Disqus Email Digests: A Rant** | [↗](http://diggingintwo.blogspot.com/2013/05/disqus-digests.html#comment-891133693) | Disqus Email Digests: A Rant | Varies |
+| **Diving into Webpack** | [↗](http://web-design-weekly.com/2014/09/24/diving-webpack/) | Of late there has been a little bit of hype around this “webpack” thing. Hopefully this post gives you an overview of what it is, how to use it and if it’s worth all the hype. | Varies |
 
 </details>
 
@@ -394,11 +394,10 @@ Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser 
 ## Data Science & AI
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.<br>
-<sub><b>481</b> newsletters · <b>1</b> new since the last run · <a href="directory/data-science-ai.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>481</b> newsletters · <a href="directory/data-science-ai.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **I Built a 19 MB Rust + Tauri Desktop App Where AI Coding Agents Hand Off Work (With a Hard Dollar Cap)** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://ai-office.hashnode.dev) | Running one AI coding agent in a terminal is fun. Running four or five at once turns into chaos... | Varies |
 | **A memory limit shouldn't be an invitation** | [↗](https://nia1503032.substack.com) | A PHP flaw turns a sensible ceiling into an attacker's trigger. Any AI assistant offering to help with the settings needs to understand why. | Varies |
 | **A Secure Azure Landing Zone for AI Workloads** | [↗](https://gisli78.substack.com) | Before the first model call, I lock down the platform: Azure AI Foundry (AIServices) behind a private... | Varies |
 | **ActiveWizards — AI & ML for startups** | [↗](https://medium.com/activewizards-machine-learning-company) | Helping organizations to implement AI, engineering and data science initiatives | Varies |
@@ -406,13 +405,13 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Adamtornhill** | [↗](https://adamtornhill.substack.com) | Description unavailable (Blocked by Cloudflare). | Varies |
 | **Addyo** | [↗](https://addyo.substack.com) | Addy Osmani's newsletter on elevating your effectiveness. Join his community of 600,000 readers across social media. | Varies |
 | **AgentWallex: Content Day (Articles going live)** | [↗](https://agentwallex.hashnode.dev) | The $65M Question: Why AI Agents Shouldn't Hold Private Keys Two weeks. $65M in funding.... | Varies |
+| **Ahmed Fessi** | [↗](https://medium.com/@AhmedF) | Read writing from Ahmed Fessi on Medium. Author \| FinTech Chief Information Officer \| Data & Digital Leader \| Enterprise Architect \| https://www.linkedin.com/in/ahmedfessi/ | Varies |
 
 <details>
 <summary><b>Show 12 more</b></summary>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Ahmed Fessi** | [↗](https://medium.com/@AhmedF) | Read writing from Ahmed Fessi on Medium. Author \| FinTech Chief Information Officer \| Data & Digital Leader \| Enterprise Architect \| https://www.linkedin.com/in/ahmedfessi/ | Varies |
 | **AI & Marketing with Annika Helendi** | [↗](https://annikahelendi.substack.com) | Rooting for the underdog. I want small teams to do big things and win. Join me in replacing AI overwhelm with AI advantage - https://www.aimarketingmasters.com/ | Varies |
 | **AI Agent Circuit Breakers** | [↗](https://agenticmotion.hashnode.dev) | AI Agent Circuit Breakers You deploy your shiny new autonomous research agent on Friday... | Varies |
 | **AI Coding Digest** | [↗](https://jellyfish.co/blog/ai-coding-digest-may-23-2025/) | This week in Jellyfish's AI Coding Digest, we're covering updates from Microsoft Build, Google I/O and much more. | Varies |
@@ -424,6 +423,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **AI-Aggregated Newsletter from 50 Sources** | [↗](https://www.neuraltimes.org/newsletter) | TONGKATWIN bekerja sama dengan Neural Times sebagai agen Slot777 terpercaya yang menawarkan kemudahan penarikan dana hari ini melalui system aman dan professional. | Varies |
 | **AIFeed (A GPT-3 augmented content generator)** | [↗](https://aifeed.substack.com) | Viral articles generated purely by AI | Varies |
 | **Alvin** | [↗](https://medium.com/alvin-ai) | Alvin provides a range of tools that help you cut cloud costs, reduce complexity, and produce the high quality data you need to power complex AI and analytics use cases. | Varies |
+| **Amanjain** | [↗](https://amanjain.substack.com) | Description unavailable (Blocked by Cloudflare). | Varies |
 
 </details>
 

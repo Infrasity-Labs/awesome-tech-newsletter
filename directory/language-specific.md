@@ -2,7 +2,7 @@
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.
 
-[← Back to the directory](../README.md) · **261 newsletters**
+[← Back to the directory](../README.md) · **262 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -96,6 +96,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **James O'Toole** | [↗](https://medium.com/@jamesotoole) | Read writing from James O'Toole on Medium. | Varies |
 | **Jarrod Overson** | [↗](https://medium.com/@jsoverson) | Read writing from Jarrod Overson on Medium. I write about JavaScript, Rust, WebAssembly, Security. Also a speaker, O'Reilly Author, creator of Plato, CTO @Candle | Varies |
 | **Jarrod Overson** | [↗](https://jsoverson.medium.com) | Read writing from Jarrod Overson on Medium. I write about JavaScript, Rust, WebAssembly, Security. Also a speaker, O'Reilly Author, creator of Plato, CTO @Candle | Varies |
+| **Java Interview Question: The Billing Job That Ran Twice** | [↗](https://javabulletin.substack.com) | Scenario Your team runs a nightly billing job across three application servers. Only one... | Varies |
 | **Java Newsletter Insights – Java to the Future** | [↗](https://curatedjava.com/java-newsletter-insights-issue-19/) | Java Newsletter Insights – Java to the Future | Varies |
 | **Java Newsletter – Issue 18** | [↗](https://curatedjava.com/java-newsletter-insights-issue-18/) | Java Newsletter – Issue 18 | Varies |
 | **Java Testing Weekly 11 / 2016** | [↗](http://www.petrikainulainen.net/weekly/java-testing-weekly-11-2016/) | There are many software development blogs out there, but many of them don't publish testing articles on a regular basis. Also, I have noticed that some software developers don't read blogs written by software testers. That is a shame because I think that we can learn a lot from them. That is why I decided […] | Varies |
