@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **299 newsletters**
+[← Back to the directory](../README.md) · **300 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -20,6 +20,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **A Case for Monolith** | [↗](https://charlesfonseca.substack.com) | I write because I can't stop. Systems, Programming, Database, Cloud. | Varies |
 | **A Go test that passed 40,000 times, then lost a write under load** | [↗](https://hmdsefi.hashnode.dev) | Say a client writes a value and gets a success back. Later, the value is gone. It happens once in... | Varies |
 | **A hacker got inside 1Password through one employee's GitHub account** | [↗](https://vxsure.hashnode.dev) | 1Password's 25 Nov 2026 update, read closely: how the attacker got in, what was copied, why... | Varies |
+| **A lead score is a promise to the borrower** | [↗](https://gumitmadan.substack.com) | At a national mortgage lender, we increased the quality of our sales funnel by connecting Salesforce... | Varies |
 | **A live patch can load, report enabled and still not run its fix** | [↗](https://kazuru.hashnode.dev) | In an earlier post we watched the transition that a Linux live patch goes through before it is fully... | Varies |
 | **A Microsoft 365 Outage Poisoned 15 Hotel Guests With Chlorine. The Email Was Never the Problem.** | [↗](https://outputmode.hashnode.dev) | A Microsoft 365 outage poisoned 15 hotel guests with chlorine. It sounds like a joke. It isn't. Last... | Varies |
 | **A minus sign before an SCSS interpolation that Biome read as math** | [↗](https://ashokramsi.hashnode.dev) | Why Biome turned a list of negative SCSS interpolations into a subtraction, and the small parser check that fixed it. | Varies |

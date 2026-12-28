@@ -1,6 +1,6 @@
 {
-  "when": "27 Dec 2026, 04:43 UTC",
-  "added": 107,
+  "when": "28 Dec 2026, 05:09 UTC",
+  "added": 106,
   "new_urls": [
     "http://5thingsangular.github.io/",
     "http://aelogica.com/newsletter/rubymotion-review/",
@@ -78,24 +78,22 @@
     "https://cloudweekly.news/newsletter/002/",
     "https://dair.ai/NLP_Newsletter_10_en/",
     "https://eomail4.com/web-version?p=cc5ace33-38f6-11ec-96e5-06b4694bee2a&pt=campaign&t=1635544149&s=70916e0f18602880ddd109ad6ef6ce1bb5fef892374a85a93c69d2ab6bbb4e5e",
-    "https://examprepnotes.hashnode.dev",
     "https://fearn.ai/newsletter/building-formalization-infrastructure-for-patents",
     "https://frontendweekly.co/issues/361",
     "https://frontendweekly.co/issues/373",
     "https://frontendweekly.co/issues/376",
+    "https://getjatayu.app/",
+    "https://gumitmadan.substack.com",
     "https://hire.jonasgalvez.com.br/javascript-youtube-digest/1/",
     "https://hire.jonasgalvez.com.br/javascript-youtube-digest/1/?repost",
     "https://hire.jonasgalvez.com.br/javascript-youtube-digest/2/",
-    "https://hobbiespark.substack.com",
     "https://inside.com/ai",
-    "https://javabulletin.substack.com",
     "https://ponyfoo.com/weekly",
     "https://scattered-thoughts.net/writing/a-new-newsletter/",
     "https://sqlweekly.github.io",
     "https://storage.ghost.io",
     "https://thephilbert.io/2021/05/10/gcc-rust-weekly-status-report-14/",
     "https://thephilbert.io/2021/05/14/gcc-rust-weekly-status-report-15/",
-    "https://waleedali.hashnode.dev",
     "https://waylonwalker.com/newsletter",
     "https://www.colorsandfonts.com/newsletter.html",
     "https://www.datascienceweekly.org/newsletters/data-science-weekly-newsletter-issue-153",
@@ -108,6 +106,7 @@
     "https://www.kylegalbraith.com/learn-by-doing/volume/12/new-york-new-york-and-api-design-patterns.html",
     "https://www.monterail.com/blog/top-vuejs-development-articles-2018",
     "https://www.nebuly.com/blog/top-10-newsletters-on-machine-learning-and-ai-in-2023",
+    "https://zagiq.hashnode.dev",
     "https://zerodaypublishing.com"
   ]
 }
