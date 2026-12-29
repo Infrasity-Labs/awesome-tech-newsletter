@@ -2,7 +2,7 @@
 
 Newsletters tied to a single programming language or ecosystem, such as Python, Rust, Go, Java or Swift.
 
-[← Back to the directory](../README.md) · **262 newsletters**
+[← Back to the directory](../README.md) · **263 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -121,6 +121,7 @@ Newsletters tied to a single programming language or ecosystem, such as Python, 
 | **LeoNagano** | [↗](https://before90s.substack.com) | Honest writings about life, tech, business...also burnout, meaningless life, etc | Varies |
 | **Manage Rust on servers with Python** | [↗](https://reemote.hashnode.dev) | Cargo is Rust's package manager and build tool: it resolves dependencies, compiles crates and... | Varies |
 | **March issue: SwiftMonthly the newsletter for swift devs** | [↗](http://swiftmonthly.com/issues/latest/?i=m16) | March issue: SwiftMonthly the newsletter for swift devs | Varies |
+| **Marquei frango e o app sugeriu sardinha: o matching estrito que virou regra no menu app de receitas** | [↗](https://larissakcarvalho.hashnode.dev) | Dois bugs reais num app de receitas em TypeScript — e as regras, o código e os testes que... | Varies |
 | **Measuring Hidden Correlation Risk, HHI Effective Bets & Tax-Aware Rebalancing in Pure Python (Zero NumPy/Pandas)** | [↗](https://simlifetraderlab.substack.com) | A portfolio can look diversified on paper and still behave like one big bet. Seven tickers can be 72%... | Varies |
 | **Medium** | [↗](https://medium.com/@JoeKreydt) | No description available. | Varies |
 | **Medium** | [↗](https://nf-x.medium.com) | No description available. | Varies |

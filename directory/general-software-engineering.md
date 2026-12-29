@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **300 newsletters**
+[← Back to the directory](../README.md) · **302 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -108,6 +108,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **How to Draw a Circle in Minecraft Blocks: the Math Behind a Pixel Circle Generator** | [↗](https://pixelcircles.hashnode.dev) | A circle in Minecraft is a grid problem: every block is either placed or not. We build PixelCircles,... | Varies |
 | **How to get a daily alert for new YouTube videos about your brand (no server needed)** | [↗](https://makemoneyonline.substack.com) | Watch YouTube for new videos that mention your brand, product, competitors or topic, get only the videos you have not seen before, and post them to Slack or a sheet, without running your own server. | Varies |
 | **How to launch on Hacker News: a Show HN playbook for first-time founders** | [↗](https://startupwiki.substack.com) | Everyone talks about launching on Product Hunt. Almost nobody talks about Hacker News, and that's... | Varies |
+| **How to ship a release when the macOS build never gets a runner** | [↗](https://sachinwarp.hashnode.dev) | A release workflow that waits for every platform can be stopped by one macOS job that never gets a... | Varies |
 | **How We Built the Real-Time Sync Layer for Team App Building** | [↗](https://fami-blog.hashnode.dev) | A Socket.IO server beside Next.js, a two-stage auth handshake, and the tabId envelope that stops a client applying its own echoes. | Varies |
 | **How we deliver voice only to people nearby in a 2D virtual office (SFU subscription permissions, not mixing)** | [↗](https://hotoriplace.hashnode.dev) | In our 2D virtual office, voice reaches only nearby people because the media server refuses to... | Varies |
 | **How we got three WordPress plugins translated into Croatian in one evening** | [↗](https://hiperlinkdigital.hashnode.dev) | We publish three free WordPress plugins: Hiperlink Security, Hiperlink HUB3 Barcode and Hiperlink... | Varies |
@@ -198,6 +199,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **SKILL.md is not a compiler** | [↗](https://apparatusappello861559.substack.com) | If you use Cursor long enough, you will watch it ignore a rule you wrote down. You add a SKILL.md.... | Varies |
 | **Sleep Mode: The One State Every System Wants and No On Call Human Gets** | [↗](https://deploydaydigest.beehiiv.com) | Every machine we work with knows how to rest. Laptops close and sleep. Phones dim and sleep. Servers... | Varies |
 | **Smaller Context, Recoverable History: Inside an Agent Memory Handoff** | [↗](https://badbat4560.hashnode.dev) | A memory handoff replaces a large conversation window while keeping retained source segments... | Varies |
+| **SMOTE or Threshold Tuning for Imbalanced Data? Measured on 40 Runs** | [↗](https://blackshadow.hashnode.dev) | Class weights and SMOTE inflated predicted probabilities up to 13x, and SMOTE before the split faked... | Varies |
 | **Snowflake IDs Will Blow Your Mind 🤯** | [↗](https://marcosmendess.substack.com) | Subscribe for FREE in my blog: https://marcosmendess.substack.com/ Twitter (X) created Snowflake in... | Varies |
 | **Software 2.0 - Lessons learned building ML products** | [↗](https://karimfanous.substack.com) | A newsletter for heads of engineering at startups. I cover the joys and challenges of running software engineering organizations at fast-paced startups. | Varies |
 | **Software 3.0 Is the Era of Architects: Building in the Era of Orchestration** | [↗](https://opuslabs.substack.com) | Read writing from OpusLABS. Designer, Researcher, Technologist, World Citizen | Varies |

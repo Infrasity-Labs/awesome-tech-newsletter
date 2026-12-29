@@ -2,7 +2,7 @@
 
 Marketing to developers: content, community, developer relations and brand for technical audiences.
 
-[← Back to the directory](../README.md) · **42 newsletters**
+[← Back to the directory](../README.md) · **43 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -45,6 +45,7 @@ Marketing to developers: content, community, developer relations and brand for t
 | **Show HN: Sutra.team – The First OS for Autonomous Agents** | [↗](https://www.sutra.team/) | The First OS for Autonomous Agents | Varies |
 | **Show HN: What if your menu bar was a keyboard-controlled command center?** | [↗](https://extrabar.app/) | ExtraBar lets you customize your macOS menu bar with shortcuts, quick actions, and deep links. No permissions needed. | Varies |
 | **Show HN: ~$root-dir: a command-line community for devs, builders and creators** | [↗](https://www.root-dir.com) | Show HN: ~$root-dir: a command-line community for devs, builders and creators | Varies |
+| **So you wanna be a DevRel?** | [↗](https://shreshtxa.substack.com) | I googled "how to become a DevRel", and the top link was a Medium article from 8 years ago ("A... | Varies |
 | **The Developer’s Journey** | [↗](https://medium.com/the-developers-journey) | Feedback & tips for helping you to enjoy your job as a developer | Varies |
 | **The Quiet Part Out Loud** | [↗](https://amychanta.beehiiv.com) | Reflections and musings from 17+ years in the tech start-up space | Varies |
 | **What is RIM's target market?** | [↗](http://online.wsj.com/article/SB10001424052970204422404576597061591715344.html?mod=WSJ_hp_LEFTTopStories) | What is RIM's target market? | Varies |

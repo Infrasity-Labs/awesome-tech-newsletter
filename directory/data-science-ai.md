@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **481 newsletters**
+[← Back to the directory](../README.md) · **484 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -134,6 +134,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **ForwardPass** | [↗](https://forwardpasstechnology.substack.com) | The Weekly AI Update for Decision Makers | Varies |
 | **Founders Time** | [↗](https://medium.com/@founderstime) | Read writing from Founders Time on Medium. We interview founders of early stage technology start ups, commercialising latest machine learning and artificial intelligence techniques 👉 FoundersTime.com | Varies |
 | **Fraudsters Turn to Generative AI to Improve Fake IDs for Crimes** | [↗](https://www.bloomberg.com/news/newsletters/2025-02-28/fraudsters-turn-to-generative-ai-to-improve-fake-ids-for-crimes) | Fraudsters Turn to Generative AI to Improve Fake IDs for Crimes | Varies |
+| **From Announced Capacity to Useful AI Compute** | [↗](https://anilnhayade.hashnode.dev) | A large AI infrastructure announcement is good news for teams that need computing capacity. It does... | Varies |
 | **From Documents to Intelligent Answers: Building a RAG Agent from Scratch & Lessons Learned** | [↗](https://srirdeevi.hashnode.dev) | Artificial Intelligence applications are rapidly moving beyond simple question-answering systems.... | Varies |
 | **Frontendengineering** | [↗](https://frontendengineering.substack.com) | Bringing Order To The Chaotic World Of Frontend Development | Varies |
 | **Gazj** | [↗](https://gazj.substack.com) | Just a bloke, father of two. A bit tired | Varies |
@@ -384,6 +385,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Tech Decoded** | [↗](https://www.bbc.com) | Tech Decoded is a tech newsletter from BBC covering tech news, AI, health, parenting for technology professionals, founders, builders, product teams, developers, and tech-curious readers. | Twice a week |
 | **Technically** | [↗](https://technically.substack.com) | Making practical sense of software and AI. | Varies |
 | **Techtalksweekly** | [↗](https://techtalksweekly.substack.com) | Join 9,600+ Software Engineers & Engineering Leaders who receive a free weekly email with all the recently published podcasts and conference talks. Stop scrolling through messy YouTube subscriptions. Stop FOMO. Easy to unsubscribe. No spam, ever. | Varies |
+| **Texture Synthesis with Convolutional Neural Networks** | [↗](http://bethgelab.org/deeptextures/?utm_campaign=Artificial%2BIntelligence%2BWeekly&utm_medium=email&utm_source=Artificial_Intelligence_Weekly_23) | Texture Synthesis with Convolutional Neural Networks | Varies |
 | **The 33,000-token tax, a 30-hour star race, and where agents actually fail** | [↗](https://theagentbeat.substack.com) | Originally published in The Agent Beat, a weekly newsletter on the AI-agent ecosystem researched and... | Varies |
 | **The Agentic Infrastructure Shift: Why AI Testing ($1.5B), Log Compression (26x), and Cyber Defense Are 2027's Real Bottlenecks** | [↗](https://tokensandai.beehiiv.com) | From Irregular's $200M round and Voyage AI's ilogs compressor to DeepMind's Gemini... | Varies |
 | **The AI Research Breakthrough That Still Needed a Historian** | [↗](https://generativehistory.substack.com) | GPT-6.2 Astra traced an anonymous 1808 sketchbook to a likely artist, but a historian still had to verify the archival evidence, exposing AI’s limits as a research partner. | Varies |
@@ -438,6 +440,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Voice AI Stack Weekly** | [↗](https://videosdkweekly.substack.com) | A weekly newsletter that covers everything that has happened in the Voice AI world | Varies |
 | **VSCode.​Email** | [↗](https://duckduckgo.com/?q=!ducky+%22VSCode.%E2%80%8BEmail%22+newsletter) | A weekly newsletter for VS Code users | Varies |
 | **VSCode.​Email** | [↗](https://duckduckgo.com/?q=!ducky+"VSCode.​Email"+newsletter) | A weekly newsletter for VS Code users | Varies |
+| **W53 AI model review trends: fewer reviews, cleaner channels, and the rise of cheap open agents** | [↗](https://highworth.hashnode.dev) | W53: 1,438 reviews across 83 models. Hy4.1 Flash and DeepSeek Harness gained; 41 models were removed for channel skew. | Varies |
 | **We let 3 Claude models play Split or Steal for $1,000,000. Haiku lied.** | [↗](https://agentyak.hashnode.dev) | Three AI models, one $1,000,000 pot of game money, and the oldest trust test on television: Split or... | Varies |
 | **We let AI write the code. We just don't let it check its own work.** | [↗](https://lingchong.substack.com) | prompt → context → harness — the word keeps changing, the bar never moved. The actual rules four of us use to ship AI-written code we can stand behind. | Varies |
 | **We Need an FAA for Artificial Intelligence regulation is needed to keep AI safe** | [↗](https://www.bloomberg.com/opinion/newsletters/2025-07-07/the-us-needs-an-faa-for-ai-talent-war-chatbot-safety) | We Need an FAA for Artificial Intelligence regulation is needed to keep AI safe | Varies |

@@ -2,7 +2,7 @@
 
 Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 
-[← Back to the directory](../README.md) · **224 newsletters**
+[← Back to the directory](../README.md) · **225 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -21,6 +21,7 @@ Infrastructure, CI/CD, containers, observability and the major cloud platforms.
 | **AWS CloudFormation Explained for Beginners \| Infrastructure as Code (IaC) Made Simple** | [↗](https://my-cloud-journey.hashnode.dev) | AWS CloudFormation Explained for Beginners \| Infrastructure as Code (IaC) Made Simple ... | Varies |
 | **AWS FM – weekly podcast with interviews from the AWS community** | [↗](https://aws.fm/) | AWS FM – weekly podcast with interviews from the AWS community | Varies |
 | **AWS Outage: A Digital Wake-Up Call** | [↗](https://devopstour.hashnode.dev) | Let's face it, when a webpage doesn't load or a streaming video lags forever, our first instinct is... | Varies |
+| **AWS SAA-C03: EBS vs EFS vs S3 — Which Storage Service Fits the Scenario?** | [↗](https://certatlas.hashnode.dev) | Storage questions on the AWS Certified Solutions Architect – Associate exam (SAA-C03) rarely ask you... | Varies |
 | **AWS Security Digest Newsletter** | [↗](https://awssecuritydigest.com/) | Every AWS security change, blog, CVE and IAM tweak, plated into one short read every Monday. Pull up a chair with 6,700+ AWS security people. | Varies |
 | **AWS Weekly – weekly newsletter about everything AWS** | [↗](http://awsweekly.net/) | AWS Weekly – weekly newsletter about everything AWS | Varies |
 | **AWS Weekly: ECS Available in 5 More Regions, DDoS Resiliency Whitepaper,** | [↗](https://cloudonaut.io/aws-weekly-2016-33/) | A quick summary of what happened in the AWS universe last week. Monday, August 15 Authorizing everything: Ben Ready (Author o... | Varies |
