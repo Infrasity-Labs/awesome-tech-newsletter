@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **302 newsletters**
+[← Back to the directory](../README.md) · **305 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -82,6 +82,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **DynamoDB vector search without embeddings** | [↗](https://serverlessadvocate.substack.com) | Vector indexes are not only for embeddings. Project a latitude and longitude onto the unit sphere and Euclidean distance gives you the true great-circle ordering, which is more than a geohash manages anywhere near a cell boundary. | Varies |
 | **Erik Engheim** | [↗](https://medium.com/@erik-engheim) | Read writing from Erik Engheim on Medium. Geek dad, living in Oslo, Norway with passion for UX, Julia programming, science, teaching, reading and writing. | Varies |
 | **Erik Engheim** | [↗](https://erik-engheim.medium.com) | Read writing from Erik Engheim on Medium. Geek dad, living in Oslo, Norway with passion for UX, Julia programming, science, teaching, reading and writing. | Varies |
+| **Expire WordPress Posts on a Date, and Who Still Sees Them After It** | [↗](https://mewpexpert.hashnode.dev) | WordPress has post_date for the start of a post and nothing for the end. This tutorial adds an end... | Varies |
 | **Field-Level Precedence: A Conflict-Resolution Spec for Property Data** | [↗](https://dhruvralhan.substack.com) | Dhruv Ralhan is a real estate investor and BRRRR specialist in Austin, Texas, and Principal /... | Varies |
 | **Figma-to-Code at Scale: What Actually Drives Cost, Quota, and Quality** | [↗](https://gayatrikakumanu.hashnode.dev) | Or: why the "smart" way to fetch Figma designs turned out to be the expensive way. TL;DR: The... | Varies |
 | **Figma-to-code: the real shift happening** | [↗](https://christinevallaure.substack.com) | If you're shipping static sites, or building on a standard design system, the Figma MCP server is... | Varies |
@@ -265,6 +266,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **TLDR** | [↗](https://duckduckgo.com/?q=!ducky+"TLDR"+newsletter) | Byte sized news for techie folks | Varies |
 | **TLDR** | [↗](https://tldr.tech/) | Bite-sized news for busy techies covering software engineering, tech, and science. | Daily |
 | **TOCTOU in Payment Systems: When Validation Becomes Stale Before Commit** | [↗](https://emmanuelvalverderamos.substack.com) | The formal problem: CWE-367 Time-of-check to time-of-use (TOCTOU) is a formally catalogued class... | Varies |
+| **Tracing in .NET: Microsoft vs OpenTelemetry** | [↗](https://divanchik.hashnode.dev) | Tracing allows you to monitor the path of any incoming request, which is useful for tracking errors... | Varies |
 | **Transfer Orbit Newsletter** | [↗](https://transfer-orbit.ghost.io) | A newsletter about science fiction, books, and the future | Varies |
 | **Tres proyectos, tres formas distintas de romperme la cabeza** | [↗](https://gmarinelly.hashnode.dev) | Publicado originalmente en mi blog. Soy estudiante de Ingeniería en Computación y desarrollador.... | Varies |
 | **Trying Inkling 2 Mini and Bonsai 2 27B on my laptop** | [↗](https://bretkerr.substack.com) | I set up two open-weight models on my MacBook Pro in a few minutes, then ran speed tests and three coding tasks. | Varies |
@@ -295,6 +297,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Why HTTP/1.1 Eventually Became a Bottleneck** | [↗](https://aniksikder.hashnode.dev) | To understand HTTP/2 and HTTP/3, we first need to understand the problem they were designed to... | Varies |
 | **Why in-memory MCP sessions fail behind a load balancer (NestJS demo)** | [↗](https://shilpamareddy.hashnode.dev) | Reproduce the MCP 'Server not initialized' error behind a round-robin proxy, then serve the same tools with no session from NestJS. | Varies |
 | **Why Markdown Flavors Break (And How I Built a Converter + Web Editor to Fix It)** | [↗](https://amalbenny.hashnode.dev) | You write a release note once. It looks right on GitHub. You send it to Slack and get literal... | Varies |
+| **Why your unique email column still allows duplicate accounts** | [↗](https://akosian.substack.com) | Your users table has email text UNIQUE. Someone signs up as Sam@example.com. Later the same person... | Varies |
 | **WordPress 7.1 for Developers: What Shipped and What Didn't** | [↗](https://iamvijaymishra.substack.com) | Originally published on Substack. I also write on Medium (profile). More WordPress work at... | Varies |
 | **You Might Not Need Kafka: Building a Job Queue with PostgreSQL** | [↗](https://littlegod.hashnode.dev) | It's easy to reach for the popular tool before asking what your system actually needs. For job... | Varies |
 | **You're Writing Paper Commands Wrong** | [↗](https://eande171.hashnode.dev) | You've probably written a CommandExecutor before. Everyone who's touched Bukkit has. Declare the... | Varies |

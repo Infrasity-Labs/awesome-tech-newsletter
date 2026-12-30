@@ -2,10 +2,11 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **484 newsletters**
+[← Back to the directory](../README.md) · **489 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
+| **5 Oracle APEX Interview Questions, Answered in 30 Seconds Each** | [↗](https://interviewsprintkit.hashnode.dev) | Drafted with AI assistance and reviewed before publishing. APEX interviews rarely fail people on... | Varies |
 | **A daily interactive AI art newsletter featuring bleeding-edge generative AI art** | [↗](https://randomdailyart.ai/) | Art delivered straight to your inbox every day for free. Discover amazing art and artists from around the world. | Varies |
 | **A Detector Score Is a Classifier Output, Not a Verdict: Reading AI Detection Like an Engineer** | [↗](https://codaone-ai.hashnode.dev) | TL;DR: An AI detector score is a classifier output: proxy features (predictability, uniformity, stock... | Varies |
 | **A memory limit shouldn't be an invitation** | [↗](https://nia1503032.substack.com) | A PHP flaw turns a sensible ceiling into an attacker's trigger. Any AI assistant offering to help with the settings needs to understand why. | Varies |
@@ -66,6 +67,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Bitecode** | [↗](https://bitecode.substack.com) | Nobody has time for Python | Varies |
 | **Bitu79** | [↗](https://bitu79.substack.com) | Description unavailable (Blocked by Cloudflare). | Varies |
 | **Blend your data world** | [↗](https://medium.com/blend-your-data) | Blendo helps companies get their data from anywhere into their data warehouse and reduces the time of building full data pipelines in minutes instead of months. https://www.blendo.co | Varies |
+| **Bots Invaded My Newsletter. Here's How I Fought Back with ML** | [↗](https://journal.hexmos.com/bots-invaded-my-newsletter-heres-how-i-fought-back-with-ml/) | My newsletter was overrun by bots! I decided to try a machine learning solution. It was my first ML experiment and I learned a lot. Want to know how I built a bot detector and gained some ML skills along the way? The bot invasion I have a free newsletter | Varies |
 | **Braddelong** | [↗](https://braddelong.substack.com) | Working, making, apportioning, talking, taking, & more. What I know and can learn about it & related things. | Varies |
 | **Bruceeckel** | [↗](https://bruceeckel.substack.com) | Essays in search of a book. | Varies |
 | **Build a Runnable MCP Loop in Python (stdio streamable-http LLM tool choice)** | [↗](https://yongboyu.hashnode.dev) | Build a Runnable MCP Loop in Python (stdio → streamable-http → LLM tool... | Varies |
@@ -147,6 +149,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Google Cloud: Machine learning for everyone** | [↗](https://cloud.google.com/products/machine-learning/?utm_source=newsletter&utm_medium=email&utm_campaign=2016-April-GCP-newsletter-en) | Easy-to-use scalable AI offerings including Gemini Enterprise Agent Platform, video and image analysis, speech recognition, and vision AI. | Varies |
 | **Google’s Big Generative AI Experiment Is a Test for Humanity** | [↗](https://www.bloomberg.com/news/newsletters/2023-05-12/google-s-googl-big-generative-ai-experiment-is-a-test-for-humanity) | Google’s Big Generative AI Experiment Is a Test for Humanity | Varies |
 | **GPT Is a Nerd, Claude Is a Colleague: Why AI Models Have Personalities (and Why It Matters)** | [↗](https://dimonb19a.hashnode.dev) | I called GPT a nerd on Reddit. Someone replied that GPT is a rogue. We were both right — and... | Varies |
+| **GPT Weekly** | [↗](https://gptweekly.beehiiv.com) | Get essential GPT and AI updates without the fluff with our weekly newsletter. Join our community of AI enthusiasts and stay ahead of the curve. Subscribe now! | Varies |
 | **graalvm** | [↗](https://medium.com/graalvm) | GraalVM team blog - https://www.graalvm.org | Varies |
 | **Graph Traversal: solving the 8-puzzle with basic A.I.** | [↗](http://6brand.com/solving-8-puzzle-with-artificial-intelligence.html?utm_source=Coder+Weekly&utm_campaign=e7b2434acd-Coder_Weekly_Issue_49&utm_medium=email) | Iâve been working through Peter Norvig and Stuart Russelâs Artificial Intelligence, A Modern Approach (thanks to the Square engineering library) and one of the most helpful chapters involved methodically demonstrating basic graph traversal algorithms for problem solving. If that sounds heady, itâs not â I think youâll enjoy it. First, letâs talk about graphs. A graph is any set of points (nodes) and the lines (edges) between those points. A simple kind of graph is a tree structure. This is where thereâs a single ârootâ which has 1 or more branches that then have their own branches, etc. Many things in computer science can be expressed using some kind of tree structure graph. | Varies |
 | **Grbsh** | [↗](https://grbsh.substack.com) | Speculation on LLMs, software engineering, the future | Varies |
@@ -301,6 +304,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Show HN: A daily cybersecurity newsletter that's fun to read** | [↗](https://threatroad.substack.com) | Build real security skills, one lab at a time. Plus the week’s critical intel, curated by a human. | Varies |
 | **Show HN: A free to use, codebase explainer** | [↗](https://www.birdlabs.ai) | Birdlabs get you your customised solutions 10x faster, 10x cheaper. | Varies |
 | **Show HN: AI Bingo – weekly challenges to practice AI** | [↗](https://madethat.com/ai-bingo) | Connect with AI enthusiasts, share knowledge, and build together | Varies |
+| **Show HN: AI for analyzing developer skill level** | [↗](https://www.rankode.ai) | Show HN: AI for analyzing developer skill level | Varies |
 | **Show HN: AI Perks – A curated list of free AI credits and deals for developers** | [↗](https://www.getaiperks.com/en) | Get up to $7M in AI credits from 220+ tools including OpenAI ($50K), Anthropic ($25K), Cursor ($1.2K). Free for startups. Join 10,000+ founders saving on AI. | Varies |
 | **Show HN: AI Security Newsletter** | [↗](https://hackstery.com/2023/08/15/real-threats-of-artificial-intelligence-ai-security-newsletter-3-august-23/) | This is the third release of my newsletter. I've collected some papers, articles and vulnerabilities that were released more or less in last two weeks. If you are not a mail subscriber yet, feel invited to subscribe: https://hackstery.com/newsletter/. Order of the resources is random. Any feedback on this newsletter is welcome - you can mail | Varies |
 | **Show HN: AI trading platform with 34% returns (3 months) – seeking acquisition** | [↗](https://acis-trading.com/) | AI portfolio manager that picks stocks and tells you when to rebalance. 8 ML strategies, no AUM fees, 30-day free trial. Better than robo-advisors. | Varies |
@@ -333,6 +337,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Show HN: I built a secure AI mediator to handle my own marital conflicts** | [↗](https://ashti.ai) | Secure, AI-guided dispute resolution and alignment for startup co-founders, business partners, and couples. | Varies |
 | **Show HN: I built an AI that finds Substack newsletters you'll read** | [↗](https://www.mynewsletterguide.com/) | Show HN: I built an AI that finds Substack newsletters you'll read | Varies |
 | **Show HN: I built free Slack app that remembers every incident for on-call heroes** | [↗](https://www.robinrelay.ai) | AI on-call copilot for Slack that cuts MTTR by 75%. Reduce alert noise, recall past incident fixes, and save thousands of engineering hours yearly. | Varies |
+| **Show HN: I made a tool that writes your launch pack from a URL** | [↗](https://marquee.app) | Seal is a small AI that runs entirely on the device. No cloud, no account. Ask out loud and it gets things done on your phone. Join the waitlist. | Varies |
 | **Show HN: I made an AI that turn live lecture into structured notes,mind-maps,PDF** | [↗](https://www.notorium.app) | Show HN: I made an AI that turn live lecture into structured notes,mind-maps,PDF | Varies |
 | **Show HN: I made an AI-digested news to help you survive information overload** | [↗](https://tailored.news) | Show HN: I made an AI-digested news to help you survive information overload | Varies |
 | **Show HN: I made Dailygram so you stop social-media doomscrolling** | [↗](https://dailygram.me?via=hn) | Track any Instagram, TikTok, X or LinkedIn profile and get a daily email digest. Monitor influencers, brands or competitors — AI summarizes every post so you never miss an update. | Varies |

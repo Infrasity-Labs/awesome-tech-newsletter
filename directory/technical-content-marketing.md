@@ -2,13 +2,14 @@
 
 Writing, documentation and content strategy for technical products.
 
-[← Back to the directory](../README.md) · **11 newsletters**
+[← Back to the directory](../README.md) · **12 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
 | **Abraham Dahunsi Blog** | [↗](https://abrahamd.hashnode.dev) | I enjoy solving problems by writing code and breakdown technical contents by writing. | Varies |
 | **Big Mistakes I Made Writing Technical Articles** | [↗](https://maximilianocontieri.com/5-big-mistakes-i-made-writing-technical-articles?source=newsletter) | TL;DR: Read your articles on a mobile device. Today Davide Bellone mentioned one of my articles on Twitter. https://twitter.com/BelloneDavide/status/1392135734518325249 I frequently read my articles again and make small adjustments. To my surprise,... | Varies |
 | **Digesting Technical Content** | [↗](https://abyteofcoding.com/blog/digesting-technical-content/) | An article on how to learn and retain technical knowledge. | Varies |
+| **Expansion on Paul Graham's: Are software patents evil?** | [↗](http://convmediatips.wordpress.com/2010/04/13/thoughts-on-patents-and-by-extension-software-patents/) | Expansion on Paul Graham's: Are software patents evil? | Varies |
 | **Making Your Writing Work Harder For You** | [↗](https://training.kalzumeus.com/newsletters/archive/content-marketing-strategy) | Using teaching -- via writing, speaking, and the like -- to sell more software. | Varies |
 | **Should you write blog posts or email newsletters?** | [↗](http://customer.io/blog/Blog-post-or-newsletter-content-marketing.html) | Stay ahead with the latest tips, best practices, updates, and expert insights to optimize your messaging strategy. | Varies |
 | **Show HN: Engineering.fyi – Search across tech engineering blogs in one place** | [↗](https://engineering.fyi/) | Show HN: Engineering.fyi – Search across tech engineering blogs in one place | Varies |

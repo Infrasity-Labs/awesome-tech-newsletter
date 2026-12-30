@@ -2,7 +2,7 @@
 
 Go-to-market for technical products: positioning, sales, growth and revenue.
 
-[← Back to the directory](../README.md) · **130 newsletters**
+[← Back to the directory](../README.md) · **131 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -75,6 +75,7 @@ Go-to-market for technical products: positioning, sales, growth and revenue.
 | **Peter Shankman HARO: The Email Newsletter That Grosses $1+ Mil A Year** | [↗](http://mixergy.com/haro-peter-shankman/) | His business model is pretty basic. Reporters fill out a form on Peter Shankman’s web site describing the source they’d like to interview. Three times a day, he collects those requests and emails them to 100,000 people who want to generate publicity for themselves, their companies or... | Varies |
 | **PJ Hagerty** | [↗](https://medium.com/@aspleenic) | Read writing from PJ Hagerty on Medium. Developer, writer, speaker, musician, and Community Advocate, PJ is the founder of DevRelate.io. He is known to travel the world speaking about programming. | Varies |
 | **Product market fit isn't a destination** | [↗](https://www.gtmdigest.com/post/product-market-fit-isnt-a-destination) | Product market fit isn't a destination | Varies |
+| **Projects to Know Newsletter – Discover OSS Projects and Papers in ML and Data** | [↗](https://blog.amplifypartners.com/announcing-projects-to-know/) | Projects to Know Newsletter – Discover OSS Projects and Papers in ML and Data | Varies |
 | **Quantifying Private Company Growth for Startup Investors** | [↗](https://mattermark.com/mattermark-weekly-11-graphs-exploring-vc-portfolio-composition-traction-metrics/) | This is an excerpt from Mattermark Weekly, our free weekly newsletter bringing news and insights from the startup community. If you like what you've read | Varies |
 | **Quick rewrite of a rather dull marketing newsletter email** | [↗](http://wynst.com/blog/2012/04/06/soul-ify-thumbalizer-newsletter-email/) | Quick rewrite of a rather dull marketing newsletter email | Varies |
 | **Rewiring: A Screenless Future** | [↗](https://www.konvoy.vc/newsletters/rewiring-a-screenless-future) | The future of personal computing could be fewer interactions with technology | Varies |
