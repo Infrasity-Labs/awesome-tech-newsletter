@@ -36,16 +36,16 @@
 
 | Category | Newsletters | New | |
 |:--|--:|--:|:--|
-| [General Software Engineering](#general-software-engineering) | **305** | +3 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/general-software-engineering-dark.svg">   <img alt="305 newsletters" src="./.github/assets/bars/general-software-engineering-light.svg"> </picture> |
+| [General Software Engineering](#general-software-engineering) | **308** | +3 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/general-software-engineering-dark.svg">   <img alt="308 newsletters" src="./.github/assets/bars/general-software-engineering-light.svg"> </picture> |
 | [Backend Development](#backend-development) | **234** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/backend-development-dark.svg">   <img alt="234 newsletters" src="./.github/assets/bars/backend-development-light.svg"> </picture> |
 | [System Design & Architecture](#system-design--architecture) | **81** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/system-design-architecture-dark.svg">   <img alt="81 newsletters" src="./.github/assets/bars/system-design-architecture-light.svg"> </picture> |
 | [Language Specific](#language-specific) | **263** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/language-specific-dark.svg">   <img alt="263 newsletters" src="./.github/assets/bars/language-specific-light.svg"> </picture> |
 | [DevOps & Cloud](#devops--cloud) | **225** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/devops-cloud-dark.svg">   <img alt="225 newsletters" src="./.github/assets/bars/devops-cloud-light.svg"> </picture> |
-| [GTM](#gtm) | **131** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/gtm-dark.svg">   <img alt="131 newsletters" src="./.github/assets/bars/gtm-light.svg"> </picture> |
+| [GTM](#gtm) | **132** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/gtm-dark.svg">   <img alt="132 newsletters" src="./.github/assets/bars/gtm-light.svg"> </picture> |
 | [Developer Marketing](#developer-marketing) | **43** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/developer-marketing-dark.svg">   <img alt="43 newsletters" src="./.github/assets/bars/developer-marketing-light.svg"> </picture> |
-| [Technical Content Marketing](#technical-content-marketing) | **12** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/technical-content-marketing-dark.svg">   <img alt="12 newsletters" src="./.github/assets/bars/technical-content-marketing-light.svg"> </picture> |
-| [Frontend Development](#frontend-development) | **283** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/frontend-development-dark.svg">   <img alt="283 newsletters" src="./.github/assets/bars/frontend-development-light.svg"> </picture> |
-| [Data Science & AI](#data-science--ai) | **489** | +4 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/data-science-ai-dark.svg">   <img alt="489 newsletters" src="./.github/assets/bars/data-science-ai-light.svg"> </picture> |
+| [Technical Content Marketing](#technical-content-marketing) | **12** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/technical-content-marketing-dark.svg">   <img alt="12 newsletters" src="./.github/assets/bars/technical-content-marketing-light.svg"> </picture> |
+| [Frontend Development](#frontend-development) | **284** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/frontend-development-dark.svg">   <img alt="284 newsletters" src="./.github/assets/bars/frontend-development-light.svg"> </picture> |
+| [Data Science & AI](#data-science--ai) | **490** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/data-science-ai-dark.svg">   <img alt="490 newsletters" src="./.github/assets/bars/data-science-ai-light.svg"> </picture> |
 
 <sub>Bars share one scale. Each category links to its full list.</sub>
 
@@ -61,13 +61,13 @@
 ## General Software Engineering
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.<br>
-<sub><b>305</b> newsletters · <b>3</b> new since the last run · <a href="directory/general-software-engineering.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>308</b> newsletters · <b>3</b> new since the last run · <a href="directory/general-software-engineering.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Tracing in .NET: Microsoft vs OpenTelemetry** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://divanchik.hashnode.dev) | Tracing allows you to monitor the path of any incoming request, which is useful for tracking errors... | Varies |
-| **Expire WordPress Posts on a Date, and Who Still Sees Them After It** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://mewpexpert.hashnode.dev) | WordPress has post_date for the start of a post and nothing for the end. This tutorial adds an end... | Varies |
-| **Why your unique email column still allows duplicate accounts** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://akosian.substack.com) | Your users table has email text UNIQUE. Someone signs up as Sam@example.com. Later the same person... | Varies |
+| **How to tell if your Immich backup actually has your photos** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://sarmaasis.substack.com) | The restored album showed five photos. One original still returned an HTTP 404. The count was right,... | Varies |
+| **How to Track Instagram, TikTok, X, and YouTube in Google Search Console** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://evergreenposts.substack.com) | Google Search Console platform properties let creators add Instagram, TikTok, X, and YouTube accounts... | Varies |
+| **Turning a 25-Page Exam Notification into a Single-Source JSON Spec, JPEG Validator, and A4 Cheat Sheet** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://filetoolslab.hashnode.dev) | Most government exam guides drift out of date in the same predictable way: a blog posts a table, a... | Varies |
 | **3AM Files: Merged Before Coffee** | [↗](https://honeykiran.substack.com) | Hypothetical Tuesday. None of this happened — which is exactly why it keeps happening. Nothing... | Varies |
 | **A 7M-Param Model Just Beat GPT on ARC. Now What?** | [↗](https://interestingengineering.substack.com) | Samsung's tiny recursive model outscored frontier LLMs on ARC-AGI while GitHub's minimind hit 57k stars. What this means for builders. | Varies |
 | **A Case for Monolith** | [↗](https://charlesfonseca.substack.com) | I write because I can't stop. Systems, Programming, Database, Cloud. | Varies |
@@ -94,7 +94,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 
 </details>
 
-**[View all 305 newsletters in General Software Engineering →](directory/general-software-engineering.md)**
+**[View all 308 newsletters in General Software Engineering →](directory/general-software-engineering.md)**
 
 ## Backend Development
 
@@ -251,11 +251,11 @@ Infrastructure, CI/CD, containers, observability and the major cloud platforms.<
 ## GTM
 
 Go-to-market for technical products: positioning, sales, growth and revenue.<br>
-<sub><b>131</b> newsletters · <b>1</b> new since the last run · <a href="directory/gtm.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>132</b> newsletters · <b>1</b> new since the last run · <a href="directory/gtm.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Projects to Know Newsletter – Discover OSS Projects and Papers in ML and Data** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://blog.amplifypartners.com/announcing-projects-to-know/) | Projects to Know Newsletter – Discover OSS Projects and Papers in ML and Data | Varies |
+| **What WebGPU means for games and ML** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://digest.browsertech.com/archive/browsertech-digest-what-webgpu-means-for-games/) | What WebGPU means for games and ML | Varies |
 | **7 Great Newsletters for Startup Founders** | [↗](https://www.jitbit.com/maxblog/20-7-weekly-newsletters-for-startup-founders/) | 7 Great Newsletters for Startup Founders - Wednesday, 28 January 2015 - Max's blog | Varies |
 | **A marketing newsletter for SaaS startups** | [↗](https://www.copyroundup.com/newsletter) | A marketing newsletter for SaaS startups | Varies |
 | **A Young VC** | [↗](https://ayoungvc.substack.com) | A junior VC sharing his perspective on a range of topics: life, psychology, politics, tech, music & investing | Varies |
@@ -284,7 +284,7 @@ Go-to-market for technical products: positioning, sales, growth and revenue.<br>
 
 </details>
 
-**[View all 131 newsletters in GTM →](directory/gtm.md)**
+**[View all 132 newsletters in GTM →](directory/gtm.md)**
 
 ## Developer Marketing
 
@@ -327,15 +327,15 @@ Marketing to developers: content, community, developer relations and brand for t
 ## Technical Content Marketing
 
 Writing, documentation and content strategy for technical products.<br>
-<sub><b>12</b> newsletters · <b>1</b> new since the last run · <a href="directory/technical-content-marketing.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>12</b> newsletters · <a href="directory/technical-content-marketing.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Expansion on Paul Graham's: Are software patents evil?** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](http://convmediatips.wordpress.com/2010/04/13/thoughts-on-patents-and-by-extension-software-patents/) | Expansion on Paul Graham's: Are software patents evil? | Varies |
 | **Abraham Dahunsi Blog** | [↗](https://abrahamd.hashnode.dev) | I enjoy solving problems by writing code and breakdown technical contents by writing. | Varies |
 | **Big Mistakes I Made Writing Technical Articles** | [↗](https://maximilianocontieri.com/5-big-mistakes-i-made-writing-technical-articles?source=newsletter) | TL;DR: Read your articles on a mobile device. Today Davide Bellone mentioned one of my articles on Twitter. https://twitter.com/BelloneDavide/status/1392135734518325249 I frequently read my articles again and make small adjustments. To my surprise,... | Varies |
 | **Digesting Technical Content** | [↗](https://abyteofcoding.com/blog/digesting-technical-content/) | An article on how to learn and retain technical knowledge. | Varies |
 | **Making Your Writing Work Harder For You** | [↗](https://training.kalzumeus.com/newsletters/archive/content-marketing-strategy) | Using teaching -- via writing, speaking, and the like -- to sell more software. | Varies |
+| **Expansion on Paul Graham's: Are software patents evil?** | [↗](http://convmediatips.wordpress.com/2010/04/13/thoughts-on-patents-and-by-extension-software-patents/) | Expansion on Paul Graham's: Are software patents evil? | Varies |
 | **Should you write blog posts or email newsletters?** | [↗](http://customer.io/blog/Blog-post-or-newsletter-content-marketing.html) | Stay ahead with the latest tips, best practices, updates, and expert insights to optimize your messaging strategy. | Varies |
 | **Show HN: Engineering.fyi – Search across tech engineering blogs in one place** | [↗](https://engineering.fyi/) | Show HN: Engineering.fyi – Search across tech engineering blogs in one place | Varies |
 | **Show HN: I built a site to find the best newsletters** | [↗](https://inboxworld.io/) | Play Snake instantly in your browser at Arcade.now. Free, with no download or signup. | Varies |
@@ -357,10 +357,11 @@ Writing, documentation and content strategy for technical products.<br>
 ## Frontend Development
 
 Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser platform news.<br>
-<sub><b>283</b> newsletters · <a href="directory/frontend-development.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>284</b> newsletters · <b>1</b> new since the last run · <a href="directory/frontend-development.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
+| **Retro Fonts, Modern CSS: Recreating Vintage Poster Lettering with Text Effects and Variable Fonts** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://koplexsstudio.substack.com) | Disclosure: this article was written with AI assistance. The example fonts mentioned below come from... | Varies |
 | **20+ newsletters for web developers and designers** | [↗](https://usersnap.com/blog/web-development-newsletters/) | Receive awesome development content to your inbox with 20+ web development newsletters & emails. Check them out. | Varies |
 | **20+ web development newsletter to read** | [↗](http://usersnap.com/blog/web-development-newsletters/) | Receive awesome development content to your inbox with 20+ web development newsletters & emails. Check them out. | Varies |
 | **5 Must Read React Newsletters** | [↗](https://hackernoon.com/5-must-read-react-newsletters-8092926fb298) | React is one of the most popular frameworks in modern day javascript. Every week there’s new updates, libraries and tools released to improve your workflow and your skills. These 5 newsletters are a great way to keep up with it all. | Varies |
@@ -368,13 +369,13 @@ Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser 
 | **5 Steps for a Successful Website Design** | [↗](https://www.codementor.io/design/tutorial/how-to-design-website-ui-ux-steps?utm_source=Codementor+Newsletter&utm_campaign=6f19fffe42-Jan_23_2015_January_01_23_2015&utm_medium=email&utm_term=0_6f522b3384-6f19fffe42-99233517) | 5 Steps for a Successful Website Design | Varies |
 | **7 Weekly Newsletters for Front-end Developers** | [↗](http://codecondo.com/weekly-newsletters-front-end-developers/#ww) | 7 Weekly Newsletters for Front-end Developers | Varies |
 | **A Better JavaScript Newsletter** | [↗](https://esguy.com/one) | A Better JavaScript Newsletter | Varies |
-| **A Gutenburg-Powered Newsletter – CSS-Tricks** | [↗](https://css-tricks.com/a-gutenburg-powered-newsletter/) | I like Gutenberg, the new WordPress editor. I'm not oblivious to all the conversation around accessibility, UX, and readiness, but I know how hard it is to | Varies |
 
 <details>
 <summary><b>Show 12 more</b></summary>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
+| **A Gutenburg-Powered Newsletter – CSS-Tricks** | [↗](https://css-tricks.com/a-gutenburg-powered-newsletter/) | I like Gutenberg, the new WordPress editor. I'm not oblivious to all the conversation around accessibility, UX, and readiness, but I know how hard it is to | Varies |
 | **A JavaScript Developer's Newsletter – Issue #8** | [↗](https://www.getrevue.co/profile/rwieruch/issues/robin-wieruch-a-developer-s-newsletter-issue-8-91425) | A JavaScript Developer's Newsletter – Issue #8 | Varies |
 | **A tiny JavaScript newsletter, dispatched weekly** | [↗](http://tinyjs.email) | A tiny JavaScript newsletter, dispatched weekly | Varies |
 | **Alik Chebotar** | [↗](https://medium.com/@alik.chebotar) | Read writing from Alik Chebotar on Medium. Software Engineer, Hacker, Traveler. https://ochebotar.github.io/ | Varies |
@@ -386,36 +387,32 @@ Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser 
 | **Daily and Weekly Front-End Dev Resources** | [↗](http://freshbrewedcode.com/elijahmanor/2012/01/19/daily-and-weekly-front-end-dev-resources/) | This domain may be for sale! | Varies |
 | **Designing & Coding Your Own HTML Newsletters** | [↗](http://blog.templatemonster.com/2013/03/11/designing-coding-html-newsletters/) | The process of creating your own newsletter is not easy. If you do not have a lot of experience then you will need to put aside time devoted solely to studying these techniques. So check out the tutorial on how to code an HTML newsletter. | Varies |
 | **Disqus Email Digests: A Rant** | [↗](http://diggingintwo.blogspot.com/2013/05/disqus-digests.html#comment-891133693) | Disqus Email Digests: A Rant | Varies |
-| **Diving into Webpack** | [↗](http://web-design-weekly.com/2014/09/24/diving-webpack/) | Of late there has been a little bit of hype around this “webpack” thing. Hopefully this post gives you an overview of what it is, how to use it and if it’s worth all the hype. | Varies |
 
 </details>
 
-**[View all 283 newsletters in Frontend Development →](directory/frontend-development.md)**
+**[View all 284 newsletters in Frontend Development →](directory/frontend-development.md)**
 
 ## Data Science & AI
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.<br>
-<sub><b>489</b> newsletters · <b>4</b> new since the last run · <a href="directory/data-science-ai.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
+<sub><b>490</b> newsletters · <b>1</b> new since the last run · <a href="directory/data-science-ai.md">view all</a> · <a href="#browse-by-category">back to top ↑</a></sub>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **GPT Weekly** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://gptweekly.beehiiv.com) | Get essential GPT and AI updates without the fluff with our weekly newsletter. Join our community of AI enthusiasts and stay ahead of the curve. Subscribe now! | Varies |
-| **Show HN: AI for analyzing developer skill level** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://www.rankode.ai) | Show HN: AI for analyzing developer skill level | Varies |
-| **5 Oracle APEX Interview Questions, Answered in 30 Seconds Each** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://interviewsprintkit.hashnode.dev) | Drafted with AI assistance and reviewed before publishing. APEX interviews rarely fail people on... | Varies |
-| **Bots Invaded My Newsletter. Here's How I Fought Back with ML** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://journal.hexmos.com/bots-invaded-my-newsletter-heres-how-i-fought-back-with-ml/) | My newsletter was overrun by bots! I decided to try a machine learning solution. It was my first ML experiment and I learned a lot. Want to know how I built a bot detector and gained some ML skills along the way? The bot invasion I have a free newsletter | Varies |
+| **Show HN: An iOS app for data-driven football analysis focused on a single club** <img src="./.github/assets/new.svg" height="16" alt="new"> | [↗](https://apps.apple.com/us/app/sportingcp-ai/id6756529940) | Download SportingCP.ai by Sam Hannan on the App Store. See screenshots, ratings and reviews, user tips, and more apps like SportingCP.ai. | Varies |
 | **A memory limit shouldn't be an invitation** | [↗](https://nia1503032.substack.com) | A PHP flaw turns a sensible ceiling into an attacker's trigger. Any AI assistant offering to help with the settings needs to understand why. | Varies |
 | **A Secure Azure Landing Zone for AI Workloads** | [↗](https://gisli78.substack.com) | Before the first model call, I lock down the platform: Azure AI Foundry (AIServices) behind a private... | Varies |
 | **ActiveWizards — AI & ML for startups** | [↗](https://medium.com/activewizards-machine-learning-company) | Helping organizations to implement AI, engineering and data science initiatives | Varies |
 | **Adam Geitgey** | [↗](https://medium.com/@ageitgey) | Read writing from Adam Geitgey on Medium. Interested in computers and machine learning. Likes to write about it. | Varies |
+| **Adamtornhill** | [↗](https://adamtornhill.substack.com) | Description unavailable (Blocked by Cloudflare). | Varies |
+| **Addyo** | [↗](https://addyo.substack.com) | Addy Osmani's newsletter on elevating your effectiveness. Join his community of 600,000 readers across social media. | Varies |
+| **AgentWallex: Content Day (Articles going live)** | [↗](https://agentwallex.hashnode.dev) | The $65M Question: Why AI Agents Shouldn't Hold Private Keys Two weeks. $65M in funding.... | Varies |
 
 <details>
 <summary><b>Show 12 more</b></summary>
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
-| **Adamtornhill** | [↗](https://adamtornhill.substack.com) | Description unavailable (Blocked by Cloudflare). | Varies |
-| **Addyo** | [↗](https://addyo.substack.com) | Addy Osmani's newsletter on elevating your effectiveness. Join his community of 600,000 readers across social media. | Varies |
-| **AgentWallex: Content Day (Articles going live)** | [↗](https://agentwallex.hashnode.dev) | The $65M Question: Why AI Agents Shouldn't Hold Private Keys Two weeks. $65M in funding.... | Varies |
 | **Ahmed Fessi** | [↗](https://medium.com/@AhmedF) | Read writing from Ahmed Fessi on Medium. Author \| FinTech Chief Information Officer \| Data & Digital Leader \| Enterprise Architect \| https://www.linkedin.com/in/ahmedfessi/ | Varies |
 | **AI & Marketing with Annika Helendi** | [↗](https://annikahelendi.substack.com) | Rooting for the underdog. I want small teams to do big things and win. Join me in replacing AI overwhelm with AI advantage - https://www.aimarketingmasters.com/ | Varies |
 | **AI Agent Circuit Breakers** | [↗](https://agenticmotion.hashnode.dev) | AI Agent Circuit Breakers You deploy your shiny new autonomous research agent on Friday... | Varies |
@@ -425,10 +422,13 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **AI Senpai** | [↗](https://medium.com/@devops_senpai) | Read writing from AI Senpai on Medium. | Varies |
 | **AI Weekly 12 Jan 2018** | [↗](https://www.facebook.com/aiweeklynews/photos/a.543424732667101.1073741828.537875713222003/585592695116971/?type=3) | Hi! Looks like we are back on track with AI News. This week you can read about turning design mockups directly into code and how Google implemented continuous low-power music recognition in Pixel 2.... | Varies |
 | **AI Weekly 22 Dec 2017** | [↗](https://www.facebook.com/aiweeklynews/photos/a.543424732667101.1073741828.537875713222003/575946442748263/?type=3) | Hi, new week and new AI weekly goes straight to you. This week brought us couple summaries of ending 2017 and it turns out that... this was great year in AI! Enjoy your weekend reading summaries and... | Varies |
+| **AI-Aggregated Newsletter from 50 Sources** | [↗](https://www.neuraltimes.org/newsletter) | TONGKATWIN bekerja sama dengan Neural Times sebagai agen Slot777 terpercaya yang menawarkan kemudahan penarikan dana hari ini melalui system aman dan professional. | Varies |
+| **AIFeed (A GPT-3 augmented content generator)** | [↗](https://aifeed.substack.com) | Viral articles generated purely by AI | Varies |
+| **Alvin** | [↗](https://medium.com/alvin-ai) | Alvin provides a range of tools that help you cut cloud costs, reduce complexity, and produce the high quality data you need to power complex AI and analytics use cases. | Varies |
 
 </details>
 
-**[View all 489 newsletters in Data Science & AI →](directory/data-science-ai.md)**
+**[View all 490 newsletters in Data Science & AI →](directory/data-science-ai.md)**
 
 <!-- DIRECTORY:END -->
 

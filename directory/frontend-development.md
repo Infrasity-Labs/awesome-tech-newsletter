@@ -2,7 +2,7 @@
 
 Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser platform news.
 
-[← Back to the directory](../README.md) · **283 newsletters**
+[← Back to the directory](../README.md) · **284 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -170,6 +170,7 @@ Web and UI engineering: JavaScript, frameworks, CSS, design systems and browser 
 | **Recovery Act: How Obama's Stimulus Is Changing America** | [↗](http://www.time.com/time/nation/article/0,8599,2013683,00.html?xid=newsletter-weekly) | Breaking news and analysis from time.com. Politics, world news, photos, video, tech reviews, health, science, and entertainment news. | Varies |
 | **Resources that will help you build awesome websites and apps** | [↗](https://web-development.zeef.com/eduardo.bilk?utm_source=ZEEF+users&utm_campaign=a2af8037af-2016_01_19_Weekly+digest&utm_medium=email&utm_term=0_c1105d1db3-a2af8037af-120813441) | Resources that will help you build awesome websites and apps | Varies |
 | **Restangular on Angular \| ng-newsletter** | [↗](http://www.ng-newsletter.com/posts/restangular.html) | Restangular on Angular \| ng-newsletter | Varies |
+| **Retro Fonts, Modern CSS: Recreating Vintage Poster Lettering with Text Effects and Variable Fonts** | [↗](https://koplexsstudio.substack.com) | Disclosure: this article was written with AI assistance. The example fonts mentioned below come from... | Varies |
 | **Review my job board** | [↗](http://gowork.at) | This website is for sale! gowork.at is your first and best source for information about gowork. Here you will also find topics relating to issues of general interest. We hope you find what you are looking for! | Varies |
 | **Serverless Stack: Step-by-step tutorials for creating serverless React.js apps** | [↗](http://serverless-stack.com/?utm_campaign=React%2BNewsletter&utm_medium=email&utm_source=React_Newsletter_70) | Serverless Stack: Step-by-step tutorials for creating serverless React.js apps | Varies |
 | **Set Up Your Beautiful HTML Newsletter in Seconds** | [↗](https://itemsy.com/share) | Set Up Your Beautiful HTML Newsletter in Seconds | Varies |

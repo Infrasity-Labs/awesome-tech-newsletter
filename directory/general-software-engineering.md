@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **305 newsletters**
+[← Back to the directory](../README.md) · **308 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -110,6 +110,8 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **How to get a daily alert for new YouTube videos about your brand (no server needed)** | [↗](https://makemoneyonline.substack.com) | Watch YouTube for new videos that mention your brand, product, competitors or topic, get only the videos you have not seen before, and post them to Slack or a sheet, without running your own server. | Varies |
 | **How to launch on Hacker News: a Show HN playbook for first-time founders** | [↗](https://startupwiki.substack.com) | Everyone talks about launching on Product Hunt. Almost nobody talks about Hacker News, and that's... | Varies |
 | **How to ship a release when the macOS build never gets a runner** | [↗](https://sachinwarp.hashnode.dev) | A release workflow that waits for every platform can be stopped by one macOS job that never gets a... | Varies |
+| **How to tell if your Immich backup actually has your photos** | [↗](https://sarmaasis.substack.com) | The restored album showed five photos. One original still returned an HTTP 404. The count was right,... | Varies |
+| **How to Track Instagram, TikTok, X, and YouTube in Google Search Console** | [↗](https://evergreenposts.substack.com) | Google Search Console platform properties let creators add Instagram, TikTok, X, and YouTube accounts... | Varies |
 | **How We Built the Real-Time Sync Layer for Team App Building** | [↗](https://fami-blog.hashnode.dev) | A Socket.IO server beside Next.js, a two-stage auth handshake, and the tabId envelope that stops a client applying its own echoes. | Varies |
 | **How we deliver voice only to people nearby in a 2D virtual office (SFU subscription permissions, not mixing)** | [↗](https://hotoriplace.hashnode.dev) | In our 2D virtual office, voice reaches only nearby people because the media server refuses to... | Varies |
 | **How we got three WordPress plugins translated into Croatian in one evening** | [↗](https://hiperlinkdigital.hashnode.dev) | We publish three free WordPress plugins: Hiperlink Security, Hiperlink HUB3 Barcode and Hiperlink... | Varies |
@@ -270,6 +272,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Transfer Orbit Newsletter** | [↗](https://transfer-orbit.ghost.io) | A newsletter about science fiction, books, and the future | Varies |
 | **Tres proyectos, tres formas distintas de romperme la cabeza** | [↗](https://gmarinelly.hashnode.dev) | Publicado originalmente en mi blog. Soy estudiante de Ingeniería en Computación y desarrollador.... | Varies |
 | **Trying Inkling 2 Mini and Bonsai 2 27B on my laptop** | [↗](https://bretkerr.substack.com) | I set up two open-weight models on my MacBook Pro in a few minutes, then ran speed tests and three coding tasks. | Varies |
+| **Turning a 25-Page Exam Notification into a Single-Source JSON Spec, JPEG Validator, and A4 Cheat Sheet** | [↗](https://filetoolslab.hashnode.dev) | Most government exam guides drift out of date in the same predictable way: a blog posts a table, a... | Varies |
 | **Two read-only open-source tools from SolWhale Labs** | [↗](https://solwhalelabs.hashnode.dev) | SolWhale Labs has published two new open-source command-line tools. Both are read-only. They do not... | Varies |
 | **Técnicas de resiliência: o que realmente segura o sistema quando algo quebra** | [↗](https://alexpimenta.hashnode.dev) | Sistema distribuído falha. A pergunta útil não é se vai falhar. É o que acontece quando... | Varies |
 | **Uncensored Qwen4 copies obey injected instructions up to 10x more often** | [↗](https://maslennikov.substack.com) | Removing refusals also removes resistance to prompt injection. 8,568 agent episodes: original Qwen4-35B-A3B vs two popular uncensored copies. | Varies |

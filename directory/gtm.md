@@ -2,7 +2,7 @@
 
 Go-to-market for technical products: positioning, sales, growth and revenue.
 
-[← Back to the directory](../README.md) · **131 newsletters**
+[← Back to the directory](../README.md) · **132 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -132,6 +132,7 @@ Go-to-market for technical products: positioning, sales, growth and revenue.
 | **Weekly VC Recap** | [↗](http://s.pitchbook.com/1KvwQms) | Weekly VC Recap | Varies |
 | **What I learned bootstrapping a 6-figure business from school** | [↗](http://danshipper.com/what-i-learned-bootstrapping-a-6-figure-business-from-school?utm_source=Dan%27s+Blog+List&utm_campaign=dfc66cbced-Newsletter_nice_design_17_8_11_2013&utm_medium=email&utm_term=0_c18fe7384e-dfc66cbced-107279409) | When I got to college three years ago I set two goals for myself. By the time I graduated I wanted to: Be well read Learn how to build a real software busi | Varies |
 | **What is Growth Engineering? A deep dive with MasterClass's former Head of Growth** | [↗](https://newsletter.pragmaticengineer.com/p/what-is-growth-engineering) | A deep dive into the field of growth engineering, which is often positioned between product engineering and marketing. With former head of growth engineering at MasterClass, Alexey Komissarouk | Varies |
+| **What WebGPU means for games and ML** | [↗](https://digest.browsertech.com/archive/browsertech-digest-what-webgpu-means-for-games/) | What WebGPU means for games and ML | Varies |
 | **What’s Better for Online Marketing: Newsletters or Social Media?** | [↗](https://tuepe.com/whats-better-for-online-marketing-newsletters-or-social-media/) | What’s Better for Online Marketing: Newsletters or Social Media? | Varies |
 | **WISErg Digests $11M to Help Tackle Food Waste** | [↗](http://blogs.wsj.com/venturecapital/2015/03/24/wiserg-digests-11-million-to-help-tackle-food-waste/) | WISErg Digests $11M to Help Tackle Food Waste | Varies |
 | **Your Backups Don't Exist Until You've Restored One: A Monthly Drill for a Solo SaaS** | [↗](https://praneetbrar.hashnode.dev) | Ask a solo SaaS founder about backups and you usually get the same answer. "Yeah, the host does daily... | Varies |

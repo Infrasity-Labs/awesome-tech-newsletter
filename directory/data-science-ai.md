@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **489 newsletters**
+[← Back to the directory](../README.md) · **490 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -313,6 +313,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **Show HN: Alba – Earn and bid on unique software using idle AI credits** | [↗](https://alba-run.vercel.app/) | A Claude Code plugin that builds micro-MVPs autonomously. Earn tokens for every task, trade projects in live auctions. | Varies |
 | **Show HN: An AI marketing tool for non-marketing people** | [↗](https://markebility.com/) | We get local service businesses found on Google and make the phone ring. Google Business Profile management, local SEO, and fast websites for the trades. | Varies |
 | **Show HN: An extension for transforming website content into bilingual text** | [↗](https://www.biread.com) | Biread: Language learning tool offer free AI translates web pages between English and over 100 other languages. Learn from native materials, including YouTube. | Varies |
+| **Show HN: An iOS app for data-driven football analysis focused on a single club** | [↗](https://apps.apple.com/us/app/sportingcp-ai/id6756529940) | Download SportingCP.ai by Sam Hannan on the App Store. See screenshots, ratings and reviews, user tips, and more apps like SportingCP.ai. | Varies |
 | **Show HN: Apricot – because RSS won't come back unless we move it forward** | [↗](https://app.theapricot.io) | Use Apricot's AI-powered web app to find the best content for any occasion. | Varies |
 | **Show HN: Are AI competitor newsletters useful?** | [↗](https://newsletrix.com/) | Newsletrix is an AI newsletter analytics dashboard that checks competitor newsletters, detects ESPs, scores subject lines, and delivers SWOT insights. Free plan, no credit card. | Varies |
 | **Show HN: blaze.email - semantic search & AI curated digests of dev blogs** | [↗](https://getblaze.email) | Show HN: blaze.email - semantic search & AI curated digests of dev blogs | Varies |
