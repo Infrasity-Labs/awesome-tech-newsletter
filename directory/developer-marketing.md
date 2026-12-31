@@ -49,3 +49,4 @@ Marketing to developers: content, community, developer relations and brand for t
 | **The Developer’s Journey** | [↗](https://medium.com/the-developers-journey) | Feedback & tips for helping you to enjoy your job as a developer | Varies |
 | **The Quiet Part Out Loud** | [↗](https://amychanta.beehiiv.com) | Reflections and musings from 17+ years in the tech start-up space | Varies |
 | **What is RIM's target market?** | [↗](http://online.wsj.com/article/SB10001424052970204422404576597061591715344.html?mod=WSJ_hp_LEFTTopStories) | What is RIM's target market? | Varies |
+| **OffMedian Daily Digest** | [↗](https://offmedian.com/daily) | A daily email on what people discuss on X, with developer tool mentions, reach comparisons and links to the original posts. | Daily |
