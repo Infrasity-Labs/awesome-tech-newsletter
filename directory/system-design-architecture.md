@@ -2,7 +2,7 @@
 
 Distributed systems, scalability and software architecture, from first principles to real-world case studies.
 
-[← Back to the directory](../README.md) · **81 newsletters**
+[← Back to the directory](../README.md) · **82 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -10,6 +10,7 @@ Distributed systems, scalability and software architecture, from first principle
 | **A curated weekly newsletter on web development and software architecture** | [↗](https://www.fullstackexpress.io/) | Become a better full stack developer. A newsletter dedicated to web development and software architecture. | Varies |
 | **Animesh Gaitonde** | [↗](https://medium.com/@animeshgaitonde) | Read writing from Animesh Gaitonde on Medium. SDE-3/Tech Lead @ Amazon\| ex-Airbnb \| ex-Microsoft. Writes about Distributed Systems, Programming Languages & Tech Interviews | Varies |
 | **Architecture Weekly** | [↗](https://www.architecture-weekly.com/) | Weekly Software Architecture resources to boost your knowledge and developer skills. Click to read Architecture Weekly, by Oskar Dudycz, a Substack publication with tens of thousands of subscribers. | Varies |
+| **Back-of-the-Envelope Estimation in System Design Interviews** | [↗](https://sandy100.hashnode.dev) | If an interviewer asks me to estimate traffic, I'd first want to know what decision the number will... | Varies |
 | **Building a Polymarket Arbitrage Bot: Architecture, Challenges, and Execution Strategies** | [↗](https://guskarls.substack.com) | When people hear the phrase Polymarket arbitrage bot, they usually imagine finding pricing... | Varies |
 | **ByteByteGo System Design Alliance** | [↗](https://medium.com/bytebytego-system-design-alliance) | Explain complex systems with simple term. | Varies |
 | **Coffee☕ And Code💚** | [↗](https://medium.com/techtrends-digest) | Where coding meets caffeine. Fueling developers with code, creativity, and a dash of inspiration | Varies |

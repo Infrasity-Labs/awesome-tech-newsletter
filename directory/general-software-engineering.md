@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **308 newsletters**
+[← Back to the directory](../README.md) · **311 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -88,6 +88,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Figma-to-code: the real shift happening** | [↗](https://christinevallaure.substack.com) | If you're shipping static sites, or building on a standard design system, the Figma MCP server is... | Varies |
 | **Filip K: Freedom Newsletter** | [↗](https://filipk.beehiiv.com) | Merging technology, economics and self-improvement in the pursuit of freedom | Varies |
 | **Fine-tuning a 1.7B model at 3.2 GB VRAM — building FineTune Studio** | [↗](https://pranjulrathour.hashnode.dev) | How FineTune Studio runs QLoRA fine-tuning end to end in a browser, on hardware a student can actually afford, with honest base-vs-tuned evaluation. | Varies |
+| **Five more tools in Blood: certwatch, linkrot, envdoctor, dupcheck and loglens** | [↗](https://frpboy.hashnode.dev) | Each one only exists because it needs declared effects, structured concurrency or fake-service... | Varies |
 | **Five ways Claude prompt caching quietly breaks on Amazon Bedrock** | [↗](https://harisfarooq.substack.com) | Requests still return 200. You just pay full price again. Five causes from this quarter's bug reports, and a limit I measured: 21 blocks hit, 22 miss. | Varies |
 | **From pixels to centimetres: calibrating a behaviour video without fooling yourself** | [↗](https://videotracking.hashnode.dev) | Every distance, speed and zone time that comes out of a video tracker is only as good as the... | Varies |
 | **Getting Started with Clojure** | [↗](https://itsvinayak.hashnode.dev) | Introduction Clojure is a functional programming language and dialect of the Lisp... | Varies |
@@ -109,6 +110,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **How to Draw a Circle in Minecraft Blocks: the Math Behind a Pixel Circle Generator** | [↗](https://pixelcircles.hashnode.dev) | A circle in Minecraft is a grid problem: every block is either placed or not. We build PixelCircles,... | Varies |
 | **How to get a daily alert for new YouTube videos about your brand (no server needed)** | [↗](https://makemoneyonline.substack.com) | Watch YouTube for new videos that mention your brand, product, competitors or topic, get only the videos you have not seen before, and post them to Slack or a sheet, without running your own server. | Varies |
 | **How to launch on Hacker News: a Show HN playbook for first-time founders** | [↗](https://startupwiki.substack.com) | Everyone talks about launching on Product Hunt. Almost nobody talks about Hacker News, and that's... | Varies |
+| **How to roll out a new look without redrawing every screen** | [↗](https://framyy.hashnode.dev) | The redesign is approved. New screens use it, old screens don't, and the product now has two... | Varies |
 | **How to ship a release when the macOS build never gets a runner** | [↗](https://sachinwarp.hashnode.dev) | A release workflow that waits for every platform can be stopped by one macOS job that never gets a... | Varies |
 | **How to tell if your Immich backup actually has your photos** | [↗](https://sarmaasis.substack.com) | The restored album showed five photos. One original still returned an HTTP 404. The count was right,... | Varies |
 | **How to Track Instagram, TikTok, X, and YouTube in Google Search Console** | [↗](https://evergreenposts.substack.com) | Google Search Console platform properties let creators add Instagram, TikTok, X, and YouTube accounts... | Varies |
@@ -161,6 +163,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **My Exact Cognizant GenC Interview Experience & Hiring Process (2025–2026)** | [↗](https://rajdivyanshu.hashnode.dev) | Well, if you are preparing for Cognizant On-Campus drive, chances are that you already know that it’s... | Varies |
 | **My LiveKit phone agent kept cutting me off when I paused** | [↗](https://mohammed-usmani.hashnode.dev) | I sometimes stop halfway through a sentence because I can’t find the word I want. When I was testing... | Varies |
 | **My model scored perfect and that was the problem** | [↗](https://davidmashiahletter.substack.com) | A perfect held-out score measured one thing: whether the model could repeat what it had seen. Of 30 cross-family tests, 20 fell below a crude baseline. | Varies |
+| **My model's first loss was 56. It should have been 6.9.** | [↗](https://yashksingh.hashnode.dev) | The first time I ran my decoder-only transformer end to end, the loss on the very first batch was... | Varies |
 | **No "Home" link on Home pages** | [↗](https://devieffe.substack.com) | Ever since I read Jakob Nielsen’s Designing Web Usability, I’ve tried to mix usability with... | Varies |
 | **No Kill Switch** | [↗](https://no-kill-switch.ghost.io) | There's no kill switch on awesome. The personal blog of Sebastian Gebski. | Varies |
 | **Nobuteru’s Substack** | [↗](https://nobuteru.substack.com) | My personal Substack | Varies |

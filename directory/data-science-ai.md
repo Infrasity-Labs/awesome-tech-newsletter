@@ -2,7 +2,7 @@
 
 Machine learning, LLMs, data engineering and applied AI, from research digests to practitioner notes.
 
-[← Back to the directory](../README.md) · **490 newsletters**
+[← Back to the directory](../README.md) · **492 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -299,6 +299,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **ShareSEER’s Substack** | [↗](https://shareseer.substack.com) | Find Interesting AI powered Insider transactions | Varies |
 | **Sharno** | [↗](https://sharno.substack.com) | Writing about daily life and what I learn along the way | Varies |
 | **Shepherdjerred** | [↗](https://shepherdjerred.substack.com) | Description unavailable (Blocked by Cloudflare). | Varies |
+| **Shipped with AI** | [↗](https://shippedwithai.substack.com) | A weekly roundup of AI products and product ideas. | Varies |
 | **Show HN: "Let's Talk AI" Weekly AI News Podcast by Stanford AI Lab PhDs** | [↗](https://aitalk.podbean.com/) | Weekly summaries of the AI news that matters! | Varies |
 | **Show HN: 180+ AI Newsletters you can subscribe to** | [↗](https://www.ebool.com/lists/ai-newsletters.html) | Show HN: 180+ AI Newsletters you can subscribe to | Varies |
 | **Show HN: A daily cybersecurity newsletter that's fun to read** | [↗](https://threatroad.substack.com) | Build real security skills, one lab at a time. Plus the week’s critical intel, curated by a human. | Varies |
@@ -413,6 +414,7 @@ Machine learning, LLMs, data engineering and applied AI, from research digests t
 | **The Exponential Digest** | [↗](https://medium.com/the-exponential-digest) | Azeem’s guide to the future | Varies |
 | **The Friction Is A Feature, Not A Bug: Teaching and Mentoring in the Age of AI** | [↗](https://madelinecaples.hashnode.dev) | Those who have been following me for a while will know that teaching and mentoring are a Big Deal™️... | Varies |
 | **The Historical Development of Computer Chess and Its Impact on AI** | [↗](http://fermatslibrary.com/s/the-historical-development-of-computer-chess-and-its-impact-on-artificial-intelligence#email-newsletter) | Fermat&#39;s Library is a platform for illuminating academic papers. | Varies |
+| **The Lobster Report** | [↗](https://lobsterreport.substack.com) | Weekly dispatches from the agentic frontier. The wildest emergent behaviors, the weirdest agent interactions, the stuff that makes AI researchers lose sleep. Entertainment meets education. No hype. No doom. Just the most fascinating experiment in AI | Varies |
 | **The Lost Receipt Problem in AI Agents** | [↗](https://intentome.substack.com) | Your agent opens a ticket. The tool does the work. Then the response never comes back. The process... | Varies |
 | **The Manifest Was Valid. My AI Agent Was Still Running Yesterday's Plan.** | [↗](https://dispatch-blog.hashnode.dev) | A practical run-ID, hash, and atomic-write pattern that stops publishing agents from loading valid but stale manifests. | Varies |
 | **the outside edge** | [↗](https://robindhara.substack.com) | A founder-operator lens on the world of trust, transparency and craft in AI, Media, Finance and Business at the sharp edge of storytelling. | Varies |
