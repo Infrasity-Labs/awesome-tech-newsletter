@@ -2,7 +2,7 @@
 
 Broad engineering newsletters: craft, careers, tools and industry news that cut across stacks.
 
-[← Back to the directory](../README.md) · **311 newsletters**
+[← Back to the directory](../README.md) · **313 newsletters**
 
 | Name | Link | Description | Frequency |
 |------|------|-------------|-----------|
@@ -164,6 +164,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **My LiveKit phone agent kept cutting me off when I paused** | [↗](https://mohammed-usmani.hashnode.dev) | I sometimes stop halfway through a sentence because I can’t find the word I want. When I was testing... | Varies |
 | **My model scored perfect and that was the problem** | [↗](https://davidmashiahletter.substack.com) | A perfect held-out score measured one thing: whether the model could repeat what it had seen. Of 30 cross-family tests, 20 fell below a crude baseline. | Varies |
 | **My model's first loss was 56. It should have been 6.9.** | [↗](https://yashksingh.hashnode.dev) | The first time I ran my decoder-only transformer end to end, the loss on the very first batch was... | Varies |
+| **My own Gemma 4 inference loop** | [↗](https://aravindsekar.substack.com) | Load the real Gemma 4 26B weights on a Mac, size the KV cache, and generate text one token at a time in MLX | Varies |
 | **No "Home" link on Home pages** | [↗](https://devieffe.substack.com) | Ever since I read Jakob Nielsen’s Designing Web Usability, I’ve tried to mix usability with... | Varies |
 | **No Kill Switch** | [↗](https://no-kill-switch.ghost.io) | There's no kill switch on awesome. The personal blog of Sebastian Gebski. | Varies |
 | **Nobuteru’s Substack** | [↗](https://nobuteru.substack.com) | My personal Substack | Varies |
@@ -194,6 +195,7 @@ Broad engineering newsletters: craft, careers, tools and industry news that cut 
 | **Reading static verification evidence: three exit codes, three review decisions** | [↗](https://zofengineering.hashnode.dev) | A passing command is useful evidence only when its meaning is clear. A static checker can complete... | Varies |
 | **Recomendo** | [↗](https://duckduckgo.com/?q=!ducky+%22Recomendo%22+newsletter) | 6 brief recommendations of cool stuff | Varies |
 | **Recomendo** | [↗](https://duckduckgo.com/?q=!ducky+"Recomendo"+newsletter) | 6 brief recommendations of cool stuff | Varies |
+| **Reconciliation is not settlement: the buckets your payment team has to staff** | [↗](https://finteche2e.hashnode.dev) | Settlement and reconciliation get used as if they were one job. They are two, they are done by... | Varies |
 | **Recording Two Tick Feeds on One Clock: The Setup Behind a Latency Arbitrage Study** | [↗](https://hft-latency-arbitrage.hashnode.dev) | Originally published on my Hashnode blog. "Latency arbitrage windows in retail FX are 50–200 ms" is... | Varies |
 | **Rent a GPU by the Second: A vLLM Runbook With a Hard Spend Ceiling (2026)** | [↗](https://signalsilicon.substack.com) | Inference on rented GPUs has a billing shape most tutorials leave out, and it is not the per-second... | Varies |
 | **Reverse Engineering Netflix: What Actually Happens When We Click Play?** | [↗](https://sravanyadev.hashnode.dev) | Why I Started This A few days ago, while watching Netflix, I caught myself wondering about... | Varies |
